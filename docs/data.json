@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:45:32Z",
+  "updated": "2026-11-28T22:00:56Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0169,
           "beat": 0.6517,
           "challenges": 0.688,
-          "traits": 3,
-          "score": 29.37
+          "traits": 4,
+          "score": 31.37
         },
         {
           "who": "lizard",
@@ -545,7 +545,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 15615,
+  "credits_left": 15613,
   "last_scan": "2026-11-28@21",
   "strategies": {
     "lizard": {
@@ -590,7 +590,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 501.29,
+      "fund": 499.04,
       "lessons": [
         {
           "kind": "avoid",
@@ -604,12 +604,12 @@
         }
       ],
       "bets": 175,
-      "open": 28,
+      "open": 27,
       "won": 49,
-      "lost": 98,
-      "staked": 499.87,
-      "profit": 1.29,
-      "roi": 0.0026,
+      "lost": 99,
+      "staked": 502.12,
+      "profit": -0.96,
+      "roi": -0.0019,
       "avg_edge": 0.0318,
       "avg_clv": 0.0105,
       "beat_close": 0.6233,
@@ -1206,6 +1206,10 @@
         {
           "t": "2026-11-28T21:45:32Z",
           "fund": 501.29
+        },
+        {
+          "t": "2026-11-28T22:00:56Z",
+          "fund": 499.04
         }
       ],
       "by_league": [
@@ -1293,8 +1297,8 @@
         {
           "name": "La Liga 2 (Spain 2)",
           "bets": 16,
-          "profit": 5.26,
-          "roi": 0.1255,
+          "profit": 3.01,
+          "roi": 0.0682,
           "avg_clv": 0.0059,
           "beat_close": 0.7333,
           "clv_count": 15
@@ -1358,8 +1362,8 @@
         {
           "name": "Winner",
           "bets": 139,
-          "profit": -32.2,
-          "roi": -0.0886,
+          "profit": -34.45,
+          "roi": -0.0942,
           "avg_clv": 0.0087,
           "beat_close": 0.592,
           "clv_count": 125
@@ -1369,8 +1373,8 @@
         {
           "name": "Football",
           "bets": 175,
-          "profit": 1.29,
-          "roi": 0.0026,
+          "profit": -0.96,
+          "roi": -0.0019,
           "avg_clv": 0.0105,
           "beat_close": 0.6233,
           "clv_count": 146
@@ -1903,7 +1907,7 @@
         ],
         "rules": 0,
         "studied": 398,
-        "resolved": 320
+        "resolved": 324
       }
     },
     "quant": {
@@ -3017,6 +3021,17 @@
           "on": 0.058,
           "off": 0.014,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-28T22:00:56Z",
+          "on": 0.0391,
+          "off": 0.0209,
+          "bets": 3
         }
       ],
       "mind": {
@@ -7835,12 +7850,12 @@
       "fair_odds": 3.341,
       "edge": 0.0178,
       "stake": 2.25,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.313,
       "clv": 0.0261,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.25,
+      "score": "Albacete 4 - 0 Tenerife",
+      "settled_at": "2026-11-28T22:00:56Z",
       "thoughts": [
         "🧭 Exploring. I've only made 7 bets like this (La Liga 2 (Spain 2) winner bets at middle odds).",
         "Draw at 3.40 is +1.78% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -11949,14 +11964,6 @@
   "log": [
     {
       "t": "2026-11-28T19:15:33Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-28T19:15:33Z",
-      "text": "🧬 🦈 The Shark dropped the 🧘 Disciplined trait: it stopped working (+1.1% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T19:15:33Z",
       "text": "🧬 🦈 The Shark made New ground part of its character: 🗺️ Versatile. It completed the challenge on 2026-11-24 and its bets beat the market by +3.3%. Keeps trying every bet type (+1 scout bet a day)."
     },
     {
@@ -12066,6 +12073,14 @@
     {
       "t": "2026-11-28T21:45:32Z",
       "text": "Results:\n- Lost -6.94: Northampton Town (Winner) in Walsall vs Northampton Town (Walsall 3 - 0 Northampton Town)\n- Lost -2.50: Under 2.5 (Total) in Port Vale vs Newport County (Port Vale 3 - 2 Newport County)\n- Lost -2.50: Under 2.5 (Total) in Shrewsbury Town vs Cheltenham Town (Shrewsbury Town 1 - 3 Cheltenham Town)\n- Won +6.28: Colchester United (Winner) in Colchester United vs York City (Colchester United 2 - 1 York City)\n- Lost -2.35: Under 2.5 (Total) in Rotherham United vs Oldham Athletic (Rotherham United 5 - 0 Oldham Athletic)\n- Lost -11.16: Barnsley (Winner) in Wimbledon vs Barnsley (Wimbledon 2 - 0 Barnsley)\n- Won +9.80: Burton Albion (Winner) in Bromley FC vs Burton Albion (Bromley FC 0 - 3 Burton Albion)\n- Won +8.24: Reading (Winner) in Sheffield Wednesday vs Reading (Sheffield Wednesday 1 - 4 Reading)\n- Lost -4.22: Blackpool (Winner) in Stevenage vs Blackpool (Stevenage 0 - 0 Blackpool)\n- Lost -2.30: Wycombe Wanderers (Winner) in Wycombe Wanderers vs Bradford City (Wycombe Wanderers 2 - 2 Bradford City)\n- Won +2.49: Leyton Orient +1.25 (Spread) in Stockport County FC vs Leyton Orient (Stockport County FC 1 - 2 Leyton Orient)\n- Won +5.29: Under 2.5 (Total) in Derby County vs Watford (Derby County 0 - 0 Watford)\n- Lost -2.60: Stoke City (Winner) in West Ham United vs Stoke City (West Ham United 1 - 0 Stoke City)\n- Won +2.53: Under 2.5 (Total) in Queens Park Rangers vs Sheffield United (Queens Park Rangers 1 - 1 Sheffield United)\n- Won +2.76: Bolton Wanderers +1 (Spread) in Birmingham City vs Bolton Wanderers (Birmingham City 2 - 4 Bolton Wanderers)"
+    },
+    {
+      "t": "2026-11-28T22:00:56Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-28T22:00:56Z",
+      "text": "Results:\n- Lost -2.25: Draw (Winner) in Albacete vs Tenerife (Albacete 4 - 0 Tenerife)"
     }
   ]
 }
