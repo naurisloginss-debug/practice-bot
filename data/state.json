@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-28@21",
-  "credits_left": 15601,
+  "credits_left": 15599,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -48,17 +48,9 @@
     "soccer_argentina_primera_division": "2026-11-28T18:01:00Z",
     "soccer_mexico_ligamx": "2026-11-23T08:15:35Z",
     "americanfootball_ncaaf_fcs": "2026-11-22T08:30:53Z",
-    "soccer_germany_bundesliga": "2026-11-28T17:30:47Z"
+    "soccer_germany_bundesliga": "2026-11-28T23:45:32Z"
   },
   "log": [
-    {
-      "t": "2026-11-28T20:45:30Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.1% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T20:45:30Z",
-      "text": "🏁 🦈 The Shark now leads the race to go live (6 days to selection)."
-    },
     {
       "t": "2026-11-28T21:00:56Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
@@ -170,6 +162,14 @@
     {
       "t": "2026-11-28T23:30:45Z",
       "text": "🏁 🧮 The Quant now leads the race to go live (6 days to selection)."
+    },
+    {
+      "t": "2026-11-28T23:45:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-28T23:45:32Z",
+      "text": "🏁 🦈 The Shark now leads the race to go live (6 days to selection)."
     }
   ],
   "levels": {
@@ -3185,26 +3185,20 @@
       "precision": {
         "since": "2026-11-23T18:30:49Z",
         "on": 0.0324,
-        "off": 0.0171,
+        "off": 0.0176,
         "bets": 24
       },
       "study": {
         "since": "2026-11-25T23:45:38Z",
         "on": 0.0291,
-        "off": 0.0189,
+        "off": 0.0193,
         "bets": 17
       },
       "new_ground": {
         "since": "2026-11-26T21:30:45Z",
         "on": 0.058,
-        "off": 0.014,
+        "off": 0.0145,
         "bets": 16
-      },
-      "underdog": {
-        "since": "2026-11-28T23:30:45Z",
-        "on": 0.0135,
-        "off": 0.0238,
-        "bets": 10
       }
     },
     "shark": {
@@ -3234,7 +3228,7 @@
       }
     }
   },
-  "race_leader": "quant",
+  "race_leader": "shark",
   "self_rules": {
     "lizard": {
       "min_edge": 0.02,
