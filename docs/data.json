@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:45:36Z",
+  "updated": "2026-11-28T23:00:56Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -9,29 +9,29 @@
   "arena": {
     "ranking": [
       "quant",
-      "shark",
-      "lizard"
+      "lizard",
+      "shark"
     ],
     "grower": "lizard",
     "talk": [
       {
         "who": "quant",
-        "text": "The data put me first. The Shark, check your model. 6 days until selection. Regression to the mean is coming for the leader."
-      },
-      {
-        "who": "shark",
-        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money. Smell that? It's me."
+        "text": "The data put me first. The Lizard, check your model. 6 days until selection. Regression to the mean is coming for the leader."
       },
       {
         "who": "lizard",
         "text": "The Quant can enjoy the view. I'm patient, and I'm coming. Only one of us goes live in 6 days. I'll be the one still standing."
+      },
+      {
+        "who": "shark",
+        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money. Smell that? It's me."
       }
     ],
     "chars": {
       "lizard": {
-        "iq": 135,
-        "iq_gain": 10,
-        "streak": 1,
+        "iq": 143,
+        "iq_gain": 18,
+        "streak": 4,
         "best_streak": 8,
         "achievements": [
           {
@@ -142,17 +142,17 @@
           {
             "text": "Bets checked against the market",
             "target": 37,
-            "now": 77
+            "now": 80
           },
           {
             "text": "Beat the market on",
             "target": 69,
-            "now": 60,
+            "now": 61,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 214,
+        "score": 222,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -211,8 +211,8 @@
         ]
       },
       "quant": {
-        "iq": 151,
-        "iq_gain": 8,
+        "iq": 155,
+        "iq_gain": 12,
         "streak": 1,
         "best_streak": 9,
         "achievements": [
@@ -334,7 +334,7 @@
             "pending": false
           }
         ],
-        "score": 249,
+        "score": 253,
         "trophies": [
           {
             "kind": "grower",
@@ -357,9 +357,9 @@
         ]
       },
       "shark": {
-        "iq": 129,
-        "iq_gain": 2,
-        "streak": 1,
+        "iq": 131,
+        "iq_gain": 4,
+        "streak": 2,
         "best_streak": 4,
         "achievements": [
           {
@@ -470,17 +470,17 @@
           {
             "text": "Bets checked against the market",
             "target": 54,
-            "now": 43
+            "now": 44
           },
           {
             "text": "Beat the market on",
             "target": 55,
-            "now": 56,
+            "now": 57,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 215,
+        "score": 217,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -521,20 +521,20 @@
           "cautious": 0.0169,
           "beat": 0.6517,
           "challenges": 0.688,
-          "traits": 3,
-          "score": 29.37
+          "traits": 4,
+          "score": 31.37
         },
         {
           "who": "lizard",
           "eligible": true,
-          "measured": 74,
+          "measured": 77,
           "need": 0,
-          "clv": 0.0105,
-          "cautious": 0.0014,
-          "beat": 0.6216,
+          "clv": 0.0119,
+          "cautious": 0.003,
+          "beat": 0.6364,
           "challenges": 0.533,
           "traits": 4,
-          "score": 14.5
+          "score": 16.43
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 15609,
+  "credits_left": 15605,
   "last_scan": "2026-11-28@21",
   "strategies": {
     "lizard": {
@@ -558,14 +558,14 @@
       "motto": "Patience is a weapon.",
       "backtest": "all",
       "risk": {
-        "kelly": 0.5,
-        "max_stake_pct": 7,
+        "kelly": 0.71,
+        "max_stake_pct": 10,
         "min_edge": 0.02,
         "odds": [
           1.6,
           3.5
         ],
-        "stop_below": 250
+        "stop_below": 100
       },
       "leagues": [
         "Serie B (Italy 2)",
@@ -601,6 +601,31 @@
           "kind": "avoid",
           "text": "Stopped: Championship (England 2) · winner",
           "detail": "-0.6% vs the market over 19 bets"
+        },
+        {
+          "kind": "avoid",
+          "text": "Stopped: League One (England 3) · winner",
+          "detail": "-3.5% vs the market over 8 bets"
+        },
+        {
+          "kind": "avoid",
+          "text": "Stopped: Ligue 1 (France) · winner",
+          "detail": "-0.8% vs the market over 9 bets"
+        },
+        {
+          "kind": "avoid",
+          "text": "Stopped: Serie B (Italy 2) · winner",
+          "detail": "-0.6% vs the market over 10 bets"
+        },
+        {
+          "kind": "favour",
+          "text": "Backing harder: all leagues · total · middle odds",
+          "detail": "+4.1% vs the market, beat it on 89% of 9 bets"
+        },
+        {
+          "kind": "favour",
+          "text": "Backing harder: La Liga 2 (Spain 2) · winner · middle odds",
+          "detail": "+2.6% vs the market, beat it on 88% of 8 bets"
         }
       ],
       "bets": 175,
@@ -611,9 +636,9 @@
       "profit": -0.96,
       "roi": -0.0019,
       "avg_edge": 0.0318,
-      "avg_clv": 0.0105,
-      "beat_close": 0.6233,
-      "clv_count": 146,
+      "avg_clv": 0.0112,
+      "beat_close": 0.6309,
+      "clv_count": 149,
       "history": [
         {
           "t": "2026-11-04T12:49:24Z",
@@ -1227,9 +1252,9 @@
           "bets": 15,
           "profit": 45.31,
           "roi": 0.9744,
-          "avg_clv": 0.0446,
-          "beat_close": 0.7143,
-          "clv_count": 7
+          "avg_clv": 0.0445,
+          "beat_close": 0.8,
+          "clv_count": 10
         },
         {
           "name": "Primera División (Argentina)",
@@ -1346,27 +1371,27 @@
           "bets": 8,
           "profit": 5.25,
           "roi": 0.1155,
-          "avg_clv": 0.0387,
+          "avg_clv": 0.0355,
           "beat_close": 1.0,
-          "clv_count": 4
+          "clv_count": 5
         },
         {
           "name": "Total",
           "bets": 28,
           "profit": 28.24,
           "roi": 0.3111,
-          "avg_clv": 0.0177,
-          "beat_close": 0.7647,
-          "clv_count": 17
+          "avg_clv": 0.0204,
+          "beat_close": 0.7778,
+          "clv_count": 18
         },
         {
           "name": "Winner",
           "bets": 139,
           "profit": -34.45,
           "roi": -0.0942,
-          "avg_clv": 0.0087,
-          "beat_close": 0.592,
-          "clv_count": 125
+          "avg_clv": 0.0089,
+          "beat_close": 0.5952,
+          "clv_count": 126
         }
       ],
       "by_sport": [
@@ -1375,9 +1400,9 @@
           "bets": 175,
           "profit": -0.96,
           "roi": -0.0019,
-          "avg_clv": 0.0105,
-          "beat_close": 0.6233,
-          "clv_count": 146
+          "avg_clv": 0.0112,
+          "beat_close": 0.6309,
+          "clv_count": 149
         }
       ],
       "gut": {
@@ -1398,7 +1423,7 @@
         "profit": -6.11,
         "best": 7.5,
         "avg_clv": 0.0352,
-        "appetite": 0.45
+        "appetite": 0.65
       },
       "pounce": {
         "bets": 8,
@@ -1508,9 +1533,9 @@
         "badge": "⚡",
         "stake": 1.15,
         "perk": "Stakes +15%. Consistently beats the market.",
-        "measured": 74,
-        "clv": 0.0105,
-        "beat": 0.6216,
+        "measured": 77,
+        "clv": 0.0119,
+        "beat": 0.6364,
         "cold": false,
         "next": {
           "title": "Mastermind",
@@ -1520,20 +1545,20 @@
             {
               "text": "100 measured bets",
               "done": false,
-              "now": "74"
+              "now": "77"
             },
             {
               "text": "beat the market on 57%+",
               "done": true,
-              "now": "62%"
+              "now": "64%"
             },
             {
               "text": "average price +1.5%+ vs market",
               "done": false,
-              "now": "+1.1%"
+              "now": "+1.2%"
             }
           ],
-          "progress": 0.74
+          "progress": 0.77
         }
       },
       "explorer": {
@@ -1714,9 +1739,15 @@
           "bets": 13
         }
       ],
+      "self_rules": {
+        "min_edge": 0.02,
+        "max_odds": 4.5,
+        "kelly_fraction": 0.71,
+        "max_bets_per_day": 999
+      },
       "mind": {
-        "iq": 135,
-        "iq_week": 13,
+        "iq": 143,
+        "iq_week": 21,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -1816,7 +1847,7 @@
           },
           {
             "d": "2026-11-28",
-            "iq": 135
+            "iq": 143
           }
         ],
         "facts": [
@@ -1920,14 +1951,14 @@
       "motto": "The scoreboard is just data.",
       "backtest": null,
       "risk": {
-        "kelly": 0.6,
-        "max_stake_pct": 7,
-        "min_edge": 0.02,
+        "kelly": 1.0,
+        "max_stake_pct": 10,
+        "min_edge": 0.015,
         "odds": [
           1.6,
           3.5
         ],
-        "stop_below": 250
+        "stop_below": 100
       },
       "leagues": [
         "NBA",
@@ -1942,6 +1973,21 @@
       "start_fund": 500,
       "fund": 488.06,
       "lessons": [
+        {
+          "kind": "avoid",
+          "text": "Stopped: all leagues · winner · favourites",
+          "detail": "-2.1% vs the market over 8 bets"
+        },
+        {
+          "kind": "avoid",
+          "text": "Stopped: all leagues · total · favourites",
+          "detail": "-2.9% vs the market over 10 bets"
+        },
+        {
+          "kind": "avoid",
+          "text": "Stopped: College basketball (US) · total",
+          "detail": "-2.9% vs the market over 10 bets"
+        },
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
@@ -2723,7 +2769,7 @@
         "profit": -4.69,
         "best": 4.7,
         "avg_clv": 0.0302,
-        "appetite": 0.35
+        "appetite": 0.55
       },
       "pounce": {
         "bets": 1,
@@ -3021,11 +3067,28 @@
           "on": 0.058,
           "off": 0.014,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-28T23:00:56Z",
+          "on": 0.0391,
+          "off": 0.0209,
+          "bets": 3
         }
       ],
+      "self_rules": {
+        "min_edge": 0.01,
+        "max_odds": 4.5,
+        "kelly_fraction": 1.0,
+        "max_bets_per_day": 999
+      },
       "mind": {
-        "iq": 151,
-        "iq_week": 21,
+        "iq": 155,
+        "iq_week": 25,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3125,7 +3188,7 @@
           },
           {
             "d": "2026-11-28",
-            "iq": 151
+            "iq": 155
           }
         ],
         "facts": [
@@ -3201,14 +3264,14 @@
       "motto": "Get there before the market does.",
       "backtest": null,
       "risk": {
-        "kelly": 0.6,
-        "max_stake_pct": 7,
-        "min_edge": 0.015,
+        "kelly": 0.99,
+        "max_stake_pct": 10,
+        "min_edge": 0.01,
         "odds": [
           1.6,
-          5.0
+          5.5
         ],
-        "stop_below": 250
+        "stop_below": 100
       },
       "leagues": [
         "NFL",
@@ -3222,6 +3285,11 @@
       "start_fund": 500,
       "fund": 472.65,
       "lessons": [
+        {
+          "kind": "avoid",
+          "text": "Stopped: all leagues · winner · favourites",
+          "detail": "-1.1% vs the market over 12 bets"
+        },
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
@@ -3241,9 +3309,9 @@
       "profit": -27.35,
       "roi": -0.0796,
       "avg_edge": 0.0315,
-      "avg_clv": 0.0155,
-      "beat_close": 0.5537,
-      "clv_count": 121,
+      "avg_clv": 0.0158,
+      "beat_close": 0.5574,
+      "clv_count": 122,
       "history": [
         {
           "t": "2026-11-07T16:00:52Z",
@@ -3726,9 +3794,9 @@
           "bets": 111,
           "profit": -66.15,
           "roi": -0.2981,
-          "avg_clv": 0.0148,
-          "beat_close": 0.573,
-          "clv_count": 89
+          "avg_clv": 0.0152,
+          "beat_close": 0.5778,
+          "clv_count": 90
         }
       ],
       "by_market": [
@@ -3737,9 +3805,9 @@
           "bets": 126,
           "profit": -8.38,
           "roi": -0.0333,
-          "avg_clv": 0.0174,
-          "beat_close": 0.5701,
-          "clv_count": 107
+          "avg_clv": 0.0178,
+          "beat_close": 0.5741,
+          "clv_count": 108
         },
         {
           "name": "Spread",
@@ -3766,16 +3834,16 @@
           "bets": 164,
           "profit": -27.35,
           "roi": -0.0796,
-          "avg_clv": 0.0155,
-          "beat_close": 0.5537,
-          "clv_count": 121
+          "avg_clv": 0.0158,
+          "beat_close": 0.5574,
+          "clv_count": 122
         }
       ],
       "gut": {
         "bets": 27,
-        "measured": 19,
-        "avg_clv": 0.0106,
-        "beat": 0.4211,
+        "measured": 20,
+        "avg_clv": 0.0128,
+        "beat": 0.45,
         "trust": 0.75,
         "base": 0.65,
         "won": 6,
@@ -3789,7 +3857,7 @@
         "profit": 0.17,
         "best": 10.5,
         "avg_clv": 0.0209,
-        "appetite": 0.6
+        "appetite": 0.8
       },
       "pounce": {
         "bets": 6,
@@ -4100,9 +4168,15 @@
           "bets": 13
         }
       ],
+      "self_rules": {
+        "min_edge": 0.01,
+        "max_odds": 4.5,
+        "kelly_fraction": 0.99,
+        "max_bets_per_day": 999
+      },
       "mind": {
-        "iq": 129,
-        "iq_week": 5,
+        "iq": 131,
+        "iq_week": 7,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -4202,7 +4276,7 @@
           },
           {
             "d": "2026-11-28",
-            "iq": 129
+            "iq": 131
           }
         ],
         "facts": [
@@ -6090,8 +6164,8 @@
       "edge": 0.0057,
       "stake": 2.46,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 1.661,
+      "clv": 0.0534,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6127,8 +6201,8 @@
       "edge": 0.0312,
       "stake": 6.6,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.155,
+      "clv": 0.0442,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6167,8 +6241,8 @@
       "edge": 0.0269,
       "stake": 5.23,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.142,
+      "clv": 0.0224,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6204,8 +6278,8 @@
       "edge": 0.028,
       "stake": 6.58,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.016,
+      "clv": 0.0667,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -11952,22 +12026,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+1.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "🧬 🦈 The Shark made Precision day part of its character: 🎯 Precise. It completed the challenge on 2026-11-14 and its bets beat the market by +3.2%. Always demands +0.5% more edge."
-    },
-    {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "✅ 🧮 The Quant completed 🐶 Underdog hunter: 1 bet beat the market."
-    },
-    {
-      "t": "2026-11-28T20:00:57Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
       "t": "2026-11-28T20:00:57Z",
       "text": "🧬 🦈 The Shark dropped the 🎯 Precise trait: it stopped working (+1.0% vs the market on those days)."
     },
@@ -12070,6 +12128,22 @@
     {
       "t": "2026-11-28T22:45:36Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (-0.0% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: odds up to 6.0 → 4.5, boldness 0.70 → 0.71."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🧮 The Quant rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 3.5 → 4.5, boldness 0.80 → 1.00."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🦈 The Shark rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 4.0 → 4.5, boldness 0.80 → 0.99."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ]
 }

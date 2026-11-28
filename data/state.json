@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-28@21",
-  "credits_left": 15609,
+  "credits_left": 15605,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -51,22 +51,6 @@
     "soccer_germany_bundesliga": "2026-11-28T17:30:47Z"
   },
   "log": [
-    {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+1.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "🧬 🦈 The Shark made Precision day part of its character: 🎯 Precise. It completed the challenge on 2026-11-14 and its bets beat the market by +3.2%. Always demands +0.5% more edge."
-    },
-    {
-      "t": "2026-11-28T19:45:33Z",
-      "text": "✅ 🧮 The Quant completed 🐶 Underdog hunter: 1 bet beat the market."
-    },
-    {
-      "t": "2026-11-28T20:00:57Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
     {
       "t": "2026-11-28T20:00:57Z",
       "text": "🧬 🦈 The Shark dropped the 🎯 Precise trait: it stopped working (+1.0% vs the market on those days)."
@@ -170,6 +154,22 @@
     {
       "t": "2026-11-28T22:45:36Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (-0.0% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: odds up to 6.0 → 4.5, boldness 0.70 → 0.71."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🧮 The Quant rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 3.5 → 4.5, boldness 0.80 → 1.00."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧠 🦈 The Shark rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 4.0 → 4.5, boldness 0.80 → 0.99."
+    },
+    {
+      "t": "2026-11-28T23:00:56Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ],
   "levels": {
@@ -405,7 +405,7 @@
       },
       {
         "d": "2026-11-28",
-        "iq": 135
+        "iq": 143
       }
     ],
     "quant": [
@@ -507,7 +507,7 @@
       },
       {
         "d": "2026-11-28",
-        "iq": 151
+        "iq": 155
       }
     ],
     "shark": [
@@ -609,7 +609,7 @@
       },
       {
         "d": "2026-11-28",
-        "iq": 129
+        "iq": 131
       }
     ]
   },
@@ -3199,6 +3199,12 @@
         "on": 0.058,
         "off": 0.014,
         "bets": 16
+      },
+      "discipline": {
+        "since": "2026-11-28T23:00:56Z",
+        "on": 0.0391,
+        "off": 0.0209,
+        "bets": 3
       }
     },
     "shark": {
@@ -3228,5 +3234,25 @@
       }
     }
   },
-  "race_leader": "shark"
+  "race_leader": "shark",
+  "self_rules": {
+    "lizard": {
+      "min_edge": 0.02,
+      "max_odds": 4.5,
+      "kelly_fraction": 0.71,
+      "max_bets_per_day": 999
+    },
+    "quant": {
+      "min_edge": 0.01,
+      "max_odds": 4.5,
+      "kelly_fraction": 1.0,
+      "max_bets_per_day": 999
+    },
+    "shark": {
+      "min_edge": 0.01,
+      "max_odds": 4.5,
+      "kelly_fraction": 0.99,
+      "max_bets_per_day": 999
+    }
+  }
 }
