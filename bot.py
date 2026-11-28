@@ -806,6 +806,21 @@ def place_pounce_bets(bets, pool_by_char, placed, now, today):
             done += 1
 
 
+def self_regulated(bets, strategy, kind, normal):
+    """The character sets how many scout or wild bets it makes from its own record against the market:
+    more when they've been beating it, fewer when they haven't, none when they clearly lose."""
+    R = CONFIG.get("self_regulate", {"min_measured": 8, "good": 0.01})
+    m = [b["clv"] for b in bets if b["strategy"] == strategy and b.get(kind) and b.get("clv") is not None]
+    if len(m) < R["min_measured"]:
+        return normal
+    avg = sum(m) / len(m)
+    if avg >= R["good"]:
+        return normal + 1
+    if avg >= 0:
+        return max(1, normal - 1)
+    return 0
+
+
 def place_scout_bets(bets, scout_pool, placed, now, today):
     E = CONFIG["explore"]
     for strategy, pool in scout_pool.items():
@@ -818,7 +833,7 @@ def place_scout_bets(bets, scout_pool, placed, now, today):
             continue
         # Least-tried kinds of bets first: that's where there is most to learn.
         focus = TODAY_MODS.get(strategy, {}).get("focus_market")
-        cap = E["per_day"] + (2 if focus else 0) + TRAIT_MODS.get(strategy, {}).get("extra_scouts", 0)
+        cap = self_regulated(bets, strategy, "scout", E["per_day"]) + (2 if focus else 0) + TRAIT_MODS.get(strategy, {}).get("extra_scouts", 0)
         for c in sorted(pool, key=lambda c: (c["market"] != focus, c["experience"], -c["edge"])):
             if done >= cap:
                 break
@@ -1352,14 +1367,18 @@ def place_wild_bets(bets, wild_pool, placed, now, today):
         appetite = min(0.9, P(strategy, "wild_appetite") * mult)
         done = sum(1 for b in bets if b["strategy"] == strategy and b.get("wild") and b["placed_at"][:10] == today)
         fund = fund_of(bets, strategy)
-        if done >= W["per_day"]:
+        cap = self_regulated(bets, strategy, "wild", W["per_day"])
+        if cap == 0:
+            choices[strategy] = f"Saw {tempting}. Passed: my wild bets haven't been beating the market, so I've stopped them for now."
+            continue
+        if done >= cap:
             continue
         if fund < P(strategy, "stop_below") or appetite == 0:
             choices[strategy] = f"Saw {tempting}. Tempting. Passed: {why or 'not today.'}"
             continue
         took = []
         for c in pool:
-            if done >= W["per_day"]:
+            if done >= cap:
                 break
             if any(b["event_id"] == c["ev"]["id"] and b["strategy"] == strategy for b in bets):
                 continue
