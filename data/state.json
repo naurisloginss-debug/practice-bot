@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-28@21",
-  "credits_left": 15605,
+  "credits_left": 15603,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -32,7 +32,7 @@
     "soccer_france_ligue_one": "2026-11-28T19:15:33Z",
     "soccer_spain_segunda_division": "2026-11-28T22:00:56Z",
     "americanfootball_nfl": "2026-11-27T23:00:56Z",
-    "soccer_italy_serie_b": "2026-11-28T17:00:58Z",
+    "soccer_italy_serie_b": "2026-11-28T23:15:32Z",
     "basketball_nba": "2026-11-28T09:30:46Z",
     "basketball_euroleague": "2026-11-26T01:15:32Z",
     "americanfootball_ncaaf": "2026-11-28T20:00:57Z",
@@ -51,22 +51,6 @@
     "soccer_germany_bundesliga": "2026-11-28T17:30:47Z"
   },
   "log": [
-    {
-      "t": "2026-11-28T20:00:57Z",
-      "text": "🧬 🦈 The Shark dropped the 🎯 Precise trait: it stopped working (+1.0% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T20:00:57Z",
-      "text": "🧬 🦈 The Shark made New ground part of its character: 🗺️ Versatile. It completed the challenge on 2026-11-24 and its bets beat the market by +3.3%. Keeps trying every bet type (+1 scout bet a day)."
-    },
-    {
-      "t": "2026-11-28T20:15:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T20:15:33Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
     {
       "t": "2026-11-28T20:30:54Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
@@ -170,6 +154,22 @@
     {
       "t": "2026-11-28T23:00:56Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-28T23:15:32Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.71 → 0.73."
+    },
+    {
+      "t": "2026-11-28T23:15:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-28T23:15:32Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-28T23:15:32Z",
+      "text": "Results:\n- Lost -3.88: Cesena FC (Winner) in Vicenza vs Cesena FC (Vicenza 1 - 1 Cesena FC)"
     }
   ],
   "levels": {
@@ -3159,25 +3159,25 @@
       "study": {
         "since": "2026-11-21T14:45:34Z",
         "on": 0.0228,
-        "off": 0.0072,
+        "off": 0.0083,
         "bets": 9
       },
       "sharp_eye": {
         "since": "2026-11-28T12:30:56Z",
-        "on": 0.0243,
-        "off": 0.006,
-        "bets": 15
+        "on": 0.0266,
+        "off": 0.0064,
+        "bets": 17
       },
       "discipline": {
         "since": "2026-11-28T14:00:55Z",
-        "on": 0.0097,
-        "off": 0.0083,
-        "bets": 20
+        "on": 0.0113,
+        "off": 0.0091,
+        "bets": 21
       },
       "news": {
         "since": "2026-11-28T14:45:33Z",
         "on": 0.0103,
-        "off": 0.0083,
+        "off": 0.0094,
         "bets": 13
       }
     },
@@ -3200,11 +3200,11 @@
         "off": 0.014,
         "bets": 16
       },
-      "discipline": {
-        "since": "2026-11-28T23:00:56Z",
-        "on": 0.0391,
+      "sharp_eye": {
+        "since": "2026-11-28T23:15:32Z",
+        "on": 0.0399,
         "off": 0.0209,
-        "bets": 3
+        "bets": 11
       }
     },
     "shark": {
@@ -3239,7 +3239,7 @@
     "lizard": {
       "min_edge": 0.02,
       "max_odds": 4.5,
-      "kelly_fraction": 0.71,
+      "kelly_fraction": 0.73,
       "max_bets_per_day": 999
     },
     "quant": {
