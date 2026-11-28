@@ -87,6 +87,7 @@ class Api:
 
 TODAY_MODS = {}  # per character: today's challenge rules (set each run)
 TRAIT_MODS = {}  # per character: permanent effects of traits it learned from challenges (set each run)
+SELF_RULES = {}  # per character: rules it set for itself from its own record (free will, set each run)
 
 
 def P(strategy, key):
@@ -94,7 +95,7 @@ def P(strategy, key):
     day, trait = TODAY_MODS.get(strategy, {}), TRAIT_MODS.get(strategy, {})
     if key in day:
         return day[key]
-    val = CONFIG["strategies"][strategy].get(key, CONFIG.get(key))
+    val = SELF_RULES.get(strategy, {}).get(key, CONFIG["strategies"][strategy].get(key, CONFIG.get(key)))
     if key in trait:
         val = trait[key](val) if callable(trait[key]) else trait[key]
     if key == "min_edge":
@@ -1237,6 +1238,56 @@ def traits_of(state, strategy):
     return out
 
 
+EDGE_BUCKETS = [(0.005, 0.01), (0.01, 0.02), (0.02, 0.03), (0.03, 0.05), (0.05, 0.10)]
+ODDS_BANDS = [(1.0, 2.0), (2.0, 3.0), (3.0, 4.5), (4.5, 7.0), (7.0, 15.0)]
+
+
+def self_tune(bets, state, now, notes):
+    """Free will: each character sets its own edge bar, odds range and boldness from its own record against the
+    market's final price. Two laws stay: a serious bet needs some edge (it picks how much, 0.5% or more), and
+    the fund can't drop below the loss stop."""
+    F = CONFIG["free_will"]
+    rules_all = state.setdefault("self_rules", {})
+    for s, c in CONFIG["strategies"].items():
+        mine = [b for b in bets if b["strategy"] == s and b.get("clv") is not None and not b.get("wild")]
+        base = {"min_edge": c.get("min_edge", CONFIG["min_edge"]), "max_odds": c.get("max_odds", CONFIG["max_odds"]),
+                "kelly_fraction": c.get("kelly_fraction", CONFIG["kelly_fraction"])}
+        new = dict(base)
+        # Edge bar: the smallest edge size that has actually beaten the market for me.
+        for lo, hi in EDGE_BUCKETS:
+            g = [b["clv"] for b in mine if lo <= b["edge"] < hi]
+            if len(g) >= F["min_bets"] and sum(g) / len(g) >= F["good_clv"]:
+                new["min_edge"] = lo
+                break
+        # Odds range: as high as I've proven I can go.
+        top = None
+        for lo, hi in ODDS_BANDS:
+            g = [b["clv"] for b in mine if lo <= b["odds"] < hi]
+            if len(g) >= F["min_bets"] and sum(g) / len(g) > 0:
+                top = hi
+        if top:
+            new["max_odds"] = max(F["min_max_odds"], top)
+        # Boldness: more when my record proves I'm sharp, less when I'm struggling.
+        m = [b["clv"] for b in mine if not b.get("gut") and not b.get("scout") and not b.get("pounce")]
+        if len(m) >= F["min_bets"]:
+            mean = sum(m) / len(m)
+            sd = math.sqrt(sum((x - mean) ** 2 for x in m) / (len(m) - 1)) if len(m) > 1 else 0.05
+            cautious = mean - sd / math.sqrt(len(m))
+            new["kelly_fraction"] = round(max(F["kelly_min"], min(F["kelly_max"], base["kelly_fraction"] * (1 + 15 * cautious))), 2)
+        new["max_bets_per_day"] = 999
+        old = rules_all.get(s, {})
+        changes = []
+        for key, label, fmt in (("min_edge", "edge bar", lambda v: f"{v*100:.1f}%"), ("max_odds", "odds up to", lambda v: f"{v:.1f}"),
+                                ("kelly_fraction", "boldness", lambda v: f"{v:.2f}")):
+            before = old.get(key, base[key])
+            if abs(before - new[key]) > 1e-9:
+                changes.append(f"{label} {fmt(before)} → {fmt(new[key])}")
+        if changes:
+            notes.append(f"🧠 {c['emoji']} {c['name']} rewrote its own rules: " + ", ".join(changes) + ".")
+        rules_all[s] = new
+        SELF_RULES[s] = new
+
+
 def challenge_stats(state, strategy):
     hist = state.get("challenges", {}).get(strategy, [])
     done = [c for c in hist if c["status"] == "done"]
@@ -1780,6 +1831,7 @@ def write_dashboard(bets, state, now, notes, arena=None):
                                               "explorer": explorer_of(s, bets, state),
                                               "challenge": challenge_stats(state, s),
                                               "traits": traits_of(state, s),
+                                              "self_rules": state.get("self_rules", {}).get(s),
                                               "mind": mind_of(s, bets, state, now)} for s in CONFIG["strategies"]},
         "bets": sorted(bets, key=lambda b: b["start"], reverse=True)[:200],
         "log": (state.get("log", []) + [{"t": iso(now), "text": n} for n in notes])[-30:],
@@ -1814,6 +1866,7 @@ def main():
         ex = state.get("exploring", {}).get(s_)
         EXTRA_LEAGUES[s_] = state.get("adopted", {}).get(s_, []) + ([ex["key"]] if ex else [])
     explore_update(sports_list, state, bets, now, notes)
+    self_tune(bets, state, now, notes)
     update_traits(bets, state, now, notes)
     run_challenges(bets, state, now, notes)
     scan(api, bets, state, now, notes)

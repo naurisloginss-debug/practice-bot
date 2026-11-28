@@ -375,6 +375,7 @@ function render() {
     <dt>Gut feeling</dt><dd>Sometimes a character follows a hunch its rules don't accept: a price that's almost good enough, or sharp money moving. Hunches are small, rare, marked 💭 and graded. A gut that beats the market earns more trust.</dd>
     <dt>Daily challenge</dt><dd>Every morning each character gets a challenge aimed at its weak spot: precision, discipline, new bet types, sharp edges, study, exploring, using the news, or underdogs. Challenges reward skill, never risk. Completed ones count in the Arena.</dd>
     <dt>Race to go live</dt><dd>After the test only one character continues with real money. It's chosen on proven skill: a cautious measure of how reliably it beats the market's final price (at least 30 measured bets), plus a little for challenges and traits. Profit and lucky streaks don't decide it.</dd>
+    <dt>Free will</dt><dd>Each character sets its own edge bar, odds range and boldness every day from its own record against the market. Only two laws remain: a serious bet needs some edge, and the fund can't drop below 100.</dd>
     <dt>Character traits</dt><dd>As soon as a character completes a daily challenge and its bets that day beat the market, that strength becomes a trait that changes how it bets. If later bets show the trait doesn't hold up, it's dropped. Up to 4 at a time.</dd>
     <dt>Pounce</dt><dd>A price 10–25% above fair is either a slow bookmaker or a trap. Characters test these with small stakes (⚡) and the market's final price shows which it was.</dd>
     <dt>Explorer</dt><dd>Each character keeps trying new things in small amounts: 🧭 scout bets on kinds of bets it has barely tried, and one new competition each week. What works, it keeps; what doesn't, it drops.</dd>
@@ -485,6 +486,7 @@ function character(s) {
       : `<div class="xp-head"><span>👑 <b>Top level reached.</b></span><span class="sub">${esc(lv.perk || '')}</span></div>`}
       ${lv.perk && nx ? `<div class="sub" style="margin-top:6px">Now: ${esc(lv.perk)}</div>` : ''}
     </div>
+    ${ownRules(s)}
     ${traitsBlock(s)}
     ${explorerLine(s)}
     ${gutMeter(s)}
@@ -515,6 +517,14 @@ function challengeCard(s) {
     <div class="ch-row"><span class="sub">Last days:</span>${c.recent.slice(1).map(x => `<span class="ch-dot ${x.status}" title="${esc(x.day)}: ${esc(x.title)}${x.detail ? ' · ' + esc(x.detail) : ''}">${esc(x.emoji)}<i>${icon[x.status] || '•'}</i></span>`).join('') || '<span class="sub">first day</span>'}
       <span class="sub" style="margin-left:auto">${c.done} of ${c.judged} completed${c.streak >= 2 ? ` · 🔥 ${c.streak} in a row` : ''}</span></div>
   </section>`;
+}
+
+function ownRules(s) {
+  const r = s.self_rules;
+  if (!r) return '';
+  return `<div class="gut"><div class="xp-head"><span>🧠 <b>Its own rules</b></span><span class="sub">set by itself from its record, every day</span></div>
+    <div class="chips" style="margin-top:8px"><span class="pchip">edge bar <b>${(r.min_edge * 100).toFixed(1)}%</b></span><span class="pchip">odds up to <b>${Number(r.max_odds).toFixed(1)}</b></span>
+      <span class="pchip">boldness <b>${Number(r.kelly_fraction).toFixed(2)}</b></span><span class="pchip">daily limit <b>none</b></span></div></div>`;
 }
 
 function traitsBlock(s) {

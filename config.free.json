@@ -257,5 +257,12 @@
     "max_edge": 0.25,
     "stake_pct": 1.0,
     "per_day": 2
+  },
+  "free_will": {
+    "min_bets": 8,
+    "good_clv": 0.005,
+    "min_max_odds": 3.0,
+    "kelly_min": 0.3,
+    "kelly_max": 1.0
   }
 }
