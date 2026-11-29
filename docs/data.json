@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T17:30:46Z",
+  "updated": "2026-11-29T17:45:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15313,
+  "credits_left": 15312,
   "last_scan": "2026-11-29@17",
   "strategies": {
     "lizard": {
@@ -2018,7 +2018,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -3157,7 +3157,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0178,
+          "off": 0.0191,
           "bets": 24
         },
         {
@@ -3168,7 +3168,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0195,
+          "off": 0.0207,
           "bets": 17
         },
         {
@@ -3178,20 +3178,20 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.058,
+          "on": 0.0622,
           "off": 0.0147,
-          "bets": 16
+          "bets": 17
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-29T17:30:46Z",
-          "on": 0.0399,
-          "off": 0.0214,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-29T17:45:33Z",
+          "on": 0.0035,
+          "off": 0.0249,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -3375,7 +3375,7 @@
       "motto": "Get there before the market does.",
       "backtest": null,
       "risk": {
-        "kelly": 1.0,
+        "kelly": 0.99,
         "max_stake_pct": 10,
         "min_edge": 0.01,
         "odds": [
@@ -4384,7 +4384,7 @@
           "from": "Read and react",
           "since": "2026-11-21T17:45:33Z",
           "on": 0.0888,
-          "off": 0.0123,
+          "off": 0.0131,
           "bets": 2
         },
         {
@@ -4395,7 +4395,7 @@
           "from": "Study day",
           "since": "2026-11-22T17:45:32Z",
           "on": 0.0329,
-          "off": 0.0141,
+          "off": 0.0147,
           "bets": 1
         },
         {
@@ -4405,9 +4405,9 @@
           "effect": "Allows underdogs at odds up to 1.0 higher.",
           "from": "Underdog hunter",
           "since": "2026-11-28T16:45:32Z",
-          "on": 0.0172,
-          "off": 0.0132,
-          "bets": 22
+          "on": 0.0189,
+          "off": 0.0134,
+          "bets": 23
         },
         {
           "id": "new_ground",
@@ -4416,15 +4416,15 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-28T20:00:57Z",
-          "on": 0.0205,
-          "off": 0.013,
-          "bets": 14
+          "on": 0.0243,
+          "off": 0.0129,
+          "bets": 15
         }
       ],
       "self_rules": {
         "min_edge": 0.01,
         "max_odds": 4.5,
-        "kelly_fraction": 1.0,
+        "kelly_fraction": 0.99,
         "max_bets_per_day": 999
       },
       "mind": {
@@ -12315,18 +12315,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T14:00:56Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T14:00:56Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-29T14:15:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T14:30:47Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -12433,6 +12421,18 @@
     {
       "t": "2026-11-29T17:30:46Z",
       "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T17:45:33Z",
+      "text": "🧠 🦈 The Shark rewrote its own rules: boldness 1.00 → 0.99."
+    },
+    {
+      "t": "2026-11-29T17:45:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T17:45:33Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ]
 }
