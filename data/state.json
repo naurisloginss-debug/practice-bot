@@ -52,10 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T02:30:46Z",
-      "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
-    },
-    {
       "t": "2026-11-29T02:45:31Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -170,6 +166,10 @@
     {
       "t": "2026-11-29T06:30:45Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T06:45:32Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ],
   "levels": {
@@ -3230,6 +3230,12 @@
         "on": 0.058,
         "off": 0.0147,
         "bets": 16
+      },
+      "discipline": {
+        "since": "2026-11-29T06:45:32Z",
+        "on": 0.0391,
+        "off": 0.0214,
+        "bets": 3
       }
     },
     "shark": {
