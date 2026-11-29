@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:45:31Z",
+  "updated": "2026-11-29T10:01:00Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -1491,7 +1491,7 @@
         "measured": 7
       },
       "reading": {
-        "week": 94,
+        "week": 107,
         "latest": [
           {
             "t": "2026-11-28T22:10:58Z",
@@ -2004,7 +2004,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -2880,7 +2880,7 @@
         "measured": 1
       },
       "reading": {
-        "week": 86,
+        "week": 91,
         "latest": [
           {
             "t": "2026-11-29T03:00:00Z",
@@ -3169,15 +3169,15 @@
           "bets": 16
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-29T09:45:31Z",
-          "on": 0.0399,
-          "off": 0.0214,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-29T10:01:00Z",
+          "on": 0.0035,
+          "off": 0.0238,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -4109,8 +4109,15 @@
         "measured": 6
       },
       "reading": {
-        "week": 420,
+        "week": 402,
         "latest": [
+          {
+            "t": "2026-11-29T07:08:50Z",
+            "title": "Matt Leinart declares Alabama ‘doesn’t deserve spot’ in CFP after Auburn loss",
+            "link": "https://sports.yahoo.com/college-football/articles/matt-leinart-declares-alabama-doesn-070850050.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-11-29T06:38:44Z",
             "title": "BYU’s playoff case got a big boost on Saturday",
@@ -4143,13 +4150,6 @@
             "t": "2026-11-29T05:44:13Z",
             "title": "Indiana football’s Curt Cignetti gives encouraging update on Josh Hoover’s injury recovery",
             "link": "https://sports.yahoo.com/college-football/articles/indiana-football-curt-cignetti-gives-054413689.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T05:26:29Z",
-            "title": "Tennessee’s George MacIntyre sends ‘next man up’ message after taking down Vanderbilt",
-            "link": "https://sports.yahoo.com/college-football/articles/tennessee-george-macintyre-sends-next-052629552.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12281,14 +12281,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T06:00:53Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T06:15:31Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T06:15:31Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
@@ -12399,6 +12391,14 @@
     {
       "t": "2026-11-29T09:45:31Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-29T10:01:00Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T10:01:00Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ]
 }
