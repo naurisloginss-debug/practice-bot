@@ -52,10 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T05:30:48Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T05:45:31Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -170,6 +166,10 @@
     {
       "t": "2026-11-29T09:15:33Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T09:30:45Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ],
   "levels": {
@@ -3230,6 +3230,12 @@
         "on": 0.058,
         "off": 0.0147,
         "bets": 16
+      },
+      "discipline": {
+        "since": "2026-11-29T09:30:45Z",
+        "on": 0.0391,
+        "off": 0.0214,
+        "bets": 3
       }
     },
     "shark": {
