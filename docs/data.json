@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:00:54Z",
+  "updated": "2026-11-29T09:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 32.04
+          "traits": 3,
+          "score": 30.04
         },
         {
           "who": "lizard",
@@ -2004,7 +2004,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3167,17 +3167,6 @@
           "on": 0.058,
           "off": 0.0147,
           "bets": 16
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-29T09:00:54Z",
-          "on": 0.0035,
-          "off": 0.0238,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -12281,10 +12270,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T05:15:31Z",
-      "text": "✅ 🧮 The Quant completed 🗺️ New ground: Bet Atlanta Hawks +6.5 (spread)."
-    },
-    {
       "t": "2026-11-29T05:30:48Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
@@ -12399,6 +12384,10 @@
     {
       "t": "2026-11-29T09:00:54Z",
       "text": "Placed 11 practice bets:\n- The Lizard: **Draw** (Winner) in Mallorca vs CD Castellón (La Liga 2 (Spain 2)) at 3.45 on Unibet (SE), stake 5.39, edge +2.7%\n- The Lizard: **Under 2.5** (Total) in Coritiba vs Flamengo (Brasileirão (Brazil)) at 2.15 on BetAnything, stake 14.96, edge +3.0%\n- The Lizard: **Atletico Mineiro** (Winner) in Atletico Mineiro vs Vasco da Gama (Brasileirão (Brazil)) at 2.55 on Unibet (SE), stake 7.81, edge +2.5%\n- The Quant: **Orlando Magic** (Winner) in Detroit Pistons vs Orlando Magic (NBA) at 2.82 on Matchbook, stake 6.34, edge +1.6%\n- The Quant: **Dayton Flyers** (Winner) in Dayton Flyers vs Memphis Tigers (College basketball (US)) at 3.7 on Betfair, stake 4.69, edge +1.8%\n- The Quant: **North Dakota Fighting Hawks** (Winner) in Green Bay Phoenix vs North Dakota Fighting Hawks (College basketball (US)) at 5.1 on Unibet (SE), stake 8.00, edge +4.8%\n- The Quant: **South Florida Bulls** (Winner) in Saint Louis Billikens vs South Florida Bulls (College basketball (US)) at 3.0 on Unibet (SE), stake 10.45, edge +3.0%\n- The Lizard 🧭 scout: **Internacional** (Winner) in Internacional vs Bragantino-SP (Brasileirão (Brazil)) at 2.02 on GTbets, stake 2.19, edge +0.5%\n- The Quant 💭 gut: **Los Angeles Clippers** (Winner) in Golden State Warriors vs Los Angeles Clippers (NBA) at 2.36 on Matchbook, stake 2.30, edge +0.1%\n- The Lizard 🎲 wild: **Padova** (Winner) in Modena vs Padova (Serie B (Italy 2)) at 8.4 on Matchbook, stake 1.10, edge +5.6%\n- The Lizard 🎲 wild: **Celta Fortuna** (Winner) in Oviedo vs Celta Fortuna (La Liga 2 (Spain 2)) at 6.5 on Unibet (SE), stake 1.10, edge +4.4%"
+    },
+    {
+      "t": "2026-11-29T09:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     }
   ]
 }
