@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:30:44Z",
+  "updated": "2026-11-29T00:45:32Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -16,7 +16,7 @@
     "talk": [
       {
         "who": "quant",
-        "text": "The data put me first. The Lizard, check your model. 5 days until selection. Regression to the mean is coming for the leader."
+        "text": "The data put me first. The Lizard, check your model. The data says I'm the one going live. 5 days to prove it."
       },
       {
         "who": "lizard",
@@ -24,7 +24,7 @@
       },
       {
         "who": "shark",
-        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money. Smell that? It's me."
+        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money, in 5 days. And I'm hungry."
       }
     ],
     "chars": {
@@ -211,8 +211,8 @@
         ]
       },
       "quant": {
-        "iq": 156,
-        "iq_gain": 13,
+        "iq": 155,
+        "iq_gain": 12,
         "streak": 0,
         "best_streak": 9,
         "achievements": [
@@ -334,7 +334,7 @@
             "pending": false
           }
         ],
-        "score": 254,
+        "score": 253,
         "trophies": [
           {
             "kind": "grower",
@@ -501,6 +501,18 @@
       "min_bets": 30,
       "rows": [
         {
+          "who": "quant",
+          "eligible": true,
+          "measured": 91,
+          "need": 0,
+          "clv": 0.0256,
+          "cautious": 0.0183,
+          "beat": 0.6593,
+          "challenges": 0.688,
+          "traits": 4,
+          "score": 32.92
+        },
+        {
           "who": "shark",
           "eligible": true,
           "measured": 52,
@@ -511,18 +523,6 @@
           "challenges": 0.75,
           "traits": 4,
           "score": 31.65
-        },
-        {
-          "who": "quant",
-          "eligible": true,
-          "measured": 91,
-          "need": 0,
-          "clv": 0.0256,
-          "cautious": 0.0183,
-          "beat": 0.6593,
-          "challenges": 0.688,
-          "traits": 3,
-          "score": 30.92
         },
         {
           "who": "lizard",
@@ -538,11 +538,11 @@
         }
       ],
       "ranking": [
-        "shark",
         "quant",
+        "shark",
         "lizard"
       ],
-      "leader": "shark"
+      "leader": "quant"
     }
   },
   "credits_left": 15593,
@@ -1438,8 +1438,15 @@
         "measured": 7
       },
       "reading": {
-        "week": 130,
+        "week": 125,
         "latest": [
+          {
+            "t": "2026-11-28T22:10:58Z",
+            "title": "Lautaro Martinez: ‘I had a serious injury, Inter must prove strength every day’",
+            "link": "https://football-italia.net/lautaro-martinez-i-had-a-serious-injury-inter/",
+            "source": "football-italia.net",
+            "tone": -1
+          },
           {
             "t": "2026-11-28T20:00:15Z",
             "title": "Pochettino's Man Utd in crisis after Brentford battering",
@@ -1472,13 +1479,6 @@
             "t": "2026-11-28T16:50:04Z",
             "title": "Ancelotti to be inducted into Milan Hall of Fame on Dec 6",
             "link": "https://football-italia.net/ancelotti-to-be-inducted-milan-hall-of-fame/",
-            "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-28T13:57:54Z",
-            "title": "Genoa worry as Ostigard back in hospital after falling ill",
-            "link": "https://football-italia.net/genoa-worry-as-ostigard-back-in-hospital/",
             "source": "football-italia.net",
             "tone": 1
           }
@@ -1962,7 +1962,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -2786,7 +2786,7 @@
         "measured": 1
       },
       "reading": {
-        "week": 91,
+        "week": 67,
         "latest": [
           {
             "t": "2026-11-28T21:08:17Z",
@@ -2821,13 +2821,6 @@
             "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
             "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
             "source": "www.cbssports.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T04:39:24Z",
-            "title": "Grant Nelson making impact amid Nets injuries",
-            "link": "https://sports.yahoo.com/nba/articles/grant-nelson-making-impact-amid-043924040.html",
-            "source": "sports.yahoo.com",
             "tone": -1
           }
         ]
@@ -3047,7 +3040,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0176,
+          "off": 0.0186,
           "bets": 24
         },
         {
@@ -3058,7 +3051,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0193,
+          "off": 0.0203,
           "bets": 17
         },
         {
@@ -3069,8 +3062,19 @@
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
           "on": 0.058,
-          "off": 0.0145,
+          "off": 0.0155,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T00:45:32Z",
+          "on": 0.0391,
+          "off": 0.0221,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -3080,8 +3084,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 156,
-        "iq_week": 24,
+        "iq": 155,
+        "iq_week": 23,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3185,7 +3189,7 @@
           },
           {
             "d": "2026-11-29",
-            "iq": 156
+            "iq": 155
           }
         ],
         "facts": [
@@ -3865,47 +3869,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 379,
+        "week": 408,
         "latest": [
           {
-            "t": "2026-11-28T21:25:22Z",
-            "title": "Seahawks turn to practice squad for backfield depth against 49ers",
-            "link": "https://sports.yahoo.com/nfl/articles/seahawks-turn-practice-squad-backfield-212522738.html",
+            "t": "2026-11-28T23:53:32Z",
+            "title": "UCLA football fans are feeling it during early USC beatdown",
+            "link": "https://sports.yahoo.com/college-football/articles/ucla-football-fans-feeling-during-235332677.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-28T21:21:54Z",
-            "title": "Patriots place A.J. Brown on injured reserve",
-            "link": "https://sports.yahoo.com/nfl/articles/patriots-place-j-brown-injured-212154983.html",
+            "t": "2026-11-28T23:52:22Z",
+            "title": "Bill Belichick to return to North Carolina football for 2027 season",
+            "link": "https://sports.yahoo.com/college-football/articles/bill-belichick-return-north-carolina-235222898.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-28T23:26:39Z",
+            "title": "Buccaneers place CB Morrison on injured reserve",
+            "link": "https://sports.yahoo.com/nfl/articles/buccaneers-place-cb-morrison-injured-232639469.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-28T21:21:46Z",
-            "title": "Patriots activate Alijah Vera-Tucker, place A.J. Brown on injured reserve ahead of Week 12",
-            "link": "https://sports.yahoo.com/nfl/articles/patriots-activate-alijah-vera-tucker-212146997.html",
+            "t": "2026-11-28T22:56:50Z",
+            "title": "Seahawks vs. 49ers: NFL Week 12 TV coverage map and FOX announcers",
+            "link": "https://sports.yahoo.com/nfl/articles/seahawks-vs-49ers-nfl-week-225650839.html",
             "source": "sports.yahoo.com",
-            "tone": -1
+            "tone": 1
           },
           {
-            "t": "2026-11-28T21:12:56Z",
-            "title": "Patriots add WR AJ Brown to IR for the second time this season, sidelining him for at least 4 games",
-            "link": "https://sports.yahoo.com/nfl/breaking-news/article/patriots-add-wr-aj-brown-to-ir-for-the-second-time-this-season-sidelining-him-for-at-least-4-games-211420684.html",
+            "t": "2026-11-28T22:45:00Z",
+            "title": "Chiefs sign WR and return specialist Cam Ross to the practice squad",
+            "link": "https://sports.yahoo.com/nfl/articles/chiefs-sign-wr-return-specialist-224500792.html",
             "source": "sports.yahoo.com",
-            "tone": -1
+            "tone": 1
           },
           {
-            "t": "2026-11-28T20:26:05Z",
-            "title": "NY Giants add 2 defensive backs to injury report for game vs. Colts",
-            "link": "https://sports.yahoo.com/nfl/articles/ny-giants-add-2-defensive-202605317.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T20:13:50Z",
-            "title": "Rookie Max Klare poised to play bigger role amid rash of Rams injuries",
-            "link": "https://sports.yahoo.com/nfl/articles/rookie-max-klare-poised-play-201350897.html",
+            "t": "2026-11-28T22:34:56Z",
+            "title": "Bengals activate Andrei Iosivas, waive Russ Yeast",
+            "link": "https://sports.yahoo.com/nfl/articles/bengals-activate-andrei-iosivas-waive-223456637.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12025,14 +12029,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-28T22:00:56Z",
-      "text": "Results:\n- Lost -2.25: Draw (Winner) in Albacete vs Tenerife (Albacete 4 - 0 Tenerife)"
-    },
-    {
-      "t": "2026-11-28T22:15:31Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
       "t": "2026-11-28T22:15:31Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     },
@@ -12143,6 +12139,14 @@
     {
       "t": "2026-11-29T00:30:44Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T00:45:32Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T00:45:32Z",
+      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
     }
   ]
 }
