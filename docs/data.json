@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:45:32Z",
+  "updated": "2026-11-29T07:00:55Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -1475,7 +1475,7 @@
         "measured": 7
       },
       "reading": {
-        "week": 101,
+        "week": 94,
         "latest": [
           {
             "t": "2026-11-28T22:10:58Z",
@@ -1988,7 +1988,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -2844,8 +2844,22 @@
         "measured": 1
       },
       "reading": {
-        "week": 76,
+        "week": 86,
         "latest": [
+          {
+            "t": "2026-11-29T03:00:00Z",
+            "title": "These 3 players can fix 3 key problems the Warriors have",
+            "link": "https://sports.yahoo.com/nba/articles/3-players-fix-3-key-030000907.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T02:03:31Z",
+            "title": "Phoenix Suns vs. Utah Jazz: Preview, start time, how to watch",
+            "link": "https://sports.yahoo.com/nba/articles/phoenix-suns-vs-utah-jazz-020331877.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-11-29T02:00:00Z",
             "title": "Cavs vs. Heat: Preview, how to watch, odds, and injury report",
@@ -2871,20 +2885,6 @@
             "t": "2026-11-28T18:58:45Z",
             "title": "Knicks udpate Miles McBride’s injury in concerning development",
             "link": "https://sports.yahoo.com/nba/articles/knicks-udpate-miles-mcbride-injury-185845345.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T15:06:44Z",
-            "title": "Sixers sorely shorthanded to finish back-to-back against Rockets",
-            "link": "https://sports.yahoo.com/nba/articles/sixers-sorely-shorthanded-finish-back-142602745.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T15:06:44Z",
-            "title": "Brown out again with hamstring injury for Sixers&#39; last NBA Cup group game",
-            "link": "https://sports.yahoo.com/nba/articles/brown-again-hamstring-injury-sixers-192207841.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -3133,15 +3133,15 @@
           "bets": 16
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-29T06:45:32Z",
-          "on": 0.0391,
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-29T07:00:55Z",
+          "on": 0.0399,
           "off": 0.0214,
-          "bets": 3
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -4036,47 +4036,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 423,
+        "week": 420,
         "latest": [
           {
-            "t": "2026-11-29T03:33:06Z",
-            "title": "6 Tennessee football takeaways from win over Vanderbilt to earn CFP spot",
-            "link": "https://sports.yahoo.com/college-football/articles/6-tennessee-football-takeaways-win-033306870.html",
+            "t": "2026-11-29T06:38:44Z",
+            "title": "BYU’s playoff case got a big boost on Saturday",
+            "link": "https://sports.yahoo.com/college-football/articles/byu-playoff-case-got-big-063844075.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T06:05:33Z",
+            "title": "Indiana will face UCLA for Big Ten championship after Washington upsets Oregon",
+            "link": "https://sports.yahoo.com/college-football/articles/indiana-face-ucla-big-ten-060533783.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T03:05:43Z",
-            "title": "Tristan Smith injury updates: Latest news on Clemson WR after being stretchered off field vs. South Carolina",
-            "link": "https://sports.yahoo.com/college-football/articles/tristan-smith-injury-updates-latest-223243739.html",
+            "t": "2026-11-29T05:58:53Z",
+            "title": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
+            "link": "https://sports.yahoo.com/nfl/articles/mason-taylor-revenge-torching-dolphins-055853741.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T03:03:03Z",
-            "title": "Clemson WR Tristan Smith taken to hospital with apparent neck injury",
-            "link": "https://sports.yahoo.com/college-football/articles/clemson-wr-tristan-smith-taken-030303939.html",
+            "t": "2026-11-29T05:46:29Z",
+            "title": "Will Drew Mestemaker play in Oklahoma State football bowl game? What Cowboys QB said",
+            "link": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-oklahoma-state-054629213.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T05:44:13Z",
+            "title": "Indiana football’s Curt Cignetti gives encouraging update on Josh Hoover’s injury recovery",
+            "link": "https://sports.yahoo.com/college-football/articles/indiana-football-curt-cignetti-gives-054413689.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T02:19:59Z",
-            "title": "Who is Tennessee QB George MacIntyre&#39;s backup with Faizon Brandon injured?",
-            "link": "https://sports.yahoo.com/college-football/articles/tennessee-qb-george-macintyres-backup-021959597.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T02:00:30Z",
-            "title": "David Braun Provides Update on Aidan Chiles&#39; Injury, Long-Term Outlook",
-            "link": "https://sports.yahoo.com/college-football/articles/david-braun-provides-aidan-chiles-020030961.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T01:58:31Z",
-            "title": "Tennessee’s Faizon Brandon suffers injury scare vs. Vanderbilt",
-            "link": "https://sports.yahoo.com/college-football/articles/tennessee-faizon-brandon-suffers-injury-015831624.html",
+            "t": "2026-11-29T05:26:29Z",
+            "title": "Tennessee’s George MacIntyre sends ‘next man up’ message after taking down Vanderbilt",
+            "link": "https://sports.yahoo.com/college-football/articles/tennessee-george-macintyre-sends-next-052629552.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12194,14 +12194,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T02:45:31Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
-      "t": "2026-11-29T02:45:31Z",
-      "text": "Results:\n- Lost -6.60: Nashville SC (Winner) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)\n- Lost -2.58: New England Revolution (Winner) in Philadelphia Union vs New England Revolution (Philadelphia Union 1 - 0 New England Revolution)\n- Lost -7.66: Under 3 (Total) in Houston Dynamo vs San Jose Earthquakes (Houston Dynamo 3 - 2 San Jose Earthquakes)\n- Lost -5.23: Nashville SC -0.5 (Spread) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)\n- Won +7.57: Under 3 (Total) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)"
-    },
-    {
       "t": "2026-11-29T03:00:56Z",
       "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
     },
@@ -12312,6 +12304,14 @@
     {
       "t": "2026-11-29T06:45:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T07:00:55Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T07:00:55Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }
