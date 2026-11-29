@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:30:46Z",
+  "updated": "2026-11-29T02:45:31Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.688,
-          "traits": 3,
-          "score": 29.94
+          "traits": 4,
+          "score": 31.94
         },
         {
           "who": "lizard",
@@ -545,7 +545,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 15531,
+  "credits_left": 15529,
   "last_scan": "2026-11-29@1",
   "strategies": {
     "lizard": {
@@ -590,7 +590,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 474.14,
+      "fund": 459.64,
       "lessons": [
         {
           "kind": "avoid",
@@ -629,12 +629,12 @@
         }
       ],
       "bets": 176,
-      "open": 24,
-      "won": 49,
-      "lost": 103,
-      "staked": 527.02,
-      "profit": -25.86,
-      "roi": -0.0491,
+      "open": 19,
+      "won": 50,
+      "lost": 107,
+      "staked": 555.67,
+      "profit": -40.36,
+      "roi": -0.0726,
       "avg_edge": 0.0317,
       "avg_clv": 0.0112,
       "beat_close": 0.6291,
@@ -1251,6 +1251,26 @@
         {
           "t": "2026-11-29T01:30:44Z",
           "fund": 474.14
+        },
+        {
+          "t": "2026-11-29T02:45:31Z",
+          "fund": 467.54
+        },
+        {
+          "t": "2026-11-29T02:45:31Z",
+          "fund": 464.96
+        },
+        {
+          "t": "2026-11-29T02:45:31Z",
+          "fund": 457.3
+        },
+        {
+          "t": "2026-11-29T02:45:31Z",
+          "fund": 452.07
+        },
+        {
+          "t": "2026-11-29T02:45:31Z",
+          "fund": 459.64
         }
       ],
       "by_league": [
@@ -1275,8 +1295,8 @@
         {
           "name": "MLS (USA)",
           "bets": 15,
-          "profit": 45.31,
-          "roi": 0.9744,
+          "profit": 30.81,
+          "roi": 0.41,
           "avg_clv": 0.0387,
           "beat_close": 0.75,
           "clv_count": 12
@@ -1385,8 +1405,8 @@
         {
           "name": "Spread",
           "bets": 8,
-          "profit": 5.25,
-          "roi": 0.1155,
+          "profit": 0.02,
+          "roi": 0.0004,
           "avg_clv": 0.0355,
           "beat_close": 1.0,
           "clv_count": 5
@@ -1394,8 +1414,8 @@
         {
           "name": "Total",
           "bets": 28,
-          "profit": 16.28,
-          "roi": 0.1585,
+          "profit": 16.19,
+          "roi": 0.1384,
           "avg_clv": 0.0221,
           "beat_close": 0.7895,
           "clv_count": 19
@@ -1403,8 +1423,8 @@
         {
           "name": "Winner",
           "bets": 140,
-          "profit": -47.39,
-          "roi": -0.1251,
+          "profit": -56.57,
+          "roi": -0.1458,
           "avg_clv": 0.0086,
           "beat_close": 0.5906,
           "clv_count": 127
@@ -1414,8 +1434,8 @@
         {
           "name": "Football",
           "bets": 176,
-          "profit": -25.86,
-          "roi": -0.0491,
+          "profit": -40.36,
+          "roi": -0.0726,
           "avg_clv": 0.0112,
           "beat_close": 0.6291,
           "clv_count": 151
@@ -1444,8 +1464,8 @@
       "pounce": {
         "bets": 8,
         "won": 1,
-        "lost": 5,
-        "profit": -3.92,
+        "lost": 6,
+        "profit": -6.5,
         "avg_clv": 0.0915,
         "measured": 7
       },
@@ -1956,7 +1976,7 @@
         ],
         "rules": 0,
         "studied": 398,
-        "resolved": 332
+        "resolved": 335
       }
     },
     "quant": {
@@ -1974,7 +1994,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3075,7 +3095,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0186,
+          "off": 0.0178,
           "bets": 24
         },
         {
@@ -3086,7 +3106,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0203,
+          "off": 0.0195,
           "bets": 17
         },
         {
@@ -3097,8 +3117,19 @@
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
           "on": 0.058,
-          "off": 0.0155,
+          "off": 0.0147,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T02:45:31Z",
+          "on": 0.0391,
+          "off": 0.0214,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -6405,12 +6436,12 @@
       "fair_odds": 2.182,
       "edge": 0.0312,
       "stake": 6.6,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.155,
       "clv": 0.0442,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -6.6,
+      "score": "FC Cincinnati 1 - 0 Nashville SC",
+      "settled_at": "2026-11-29T02:45:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Nashville SC at 45.8%. That makes the fair price 2.18.",
         "LeoVegas (SE) pays 2.25. That is +3.1% above fair. My bar is +2.0%.",
@@ -6445,12 +6476,12 @@
       "fair_odds": 2.133,
       "edge": 0.0269,
       "stake": 5.23,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.142,
       "clv": 0.0224,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -5.23,
+      "score": "FC Cincinnati 1 - 0 Nashville SC",
+      "settled_at": "2026-11-29T02:45:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Nashville SC -0.5 at 46.9%. That makes the fair price 2.13.",
         "BetAnything pays 2.19. That is +2.7% above fair. My bar is +2.0%.",
@@ -6482,12 +6513,12 @@
       "fair_odds": 2.091,
       "edge": 0.028,
       "stake": 6.58,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.016,
       "clv": 0.0667,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 7.57,
+      "score": "FC Cincinnati 1 - 0 Nashville SC",
+      "settled_at": "2026-11-29T02:45:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 3 at 47.8%. That makes the fair price 2.09.",
         "BetAnything pays 2.15. That is +2.8% above fair. My bar is +2.0%.",
@@ -6639,12 +6670,12 @@
       "fair_odds": 5.394,
       "edge": 0.1123,
       "stake": 2.58,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 5.174,
       "clv": 0.1595,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.58,
+      "score": "Philadelphia Union 1 - 0 New England Revolution",
+      "settled_at": "2026-11-29T02:45:31Z",
       "thoughts": [
         "⚡ LeoVegas (SE) pays 6.00 for New England Revolution. Fair is 5.39: +11.2%. That's huge.",
         "Either they're slow to update, or I'm missing something. I'll pounce carefully and let the final price tell me.",
@@ -7458,12 +7489,12 @@
       "fair_odds": 1.906,
       "edge": 0.0284,
       "stake": 7.66,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": null,
       "clv": null,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -7.66,
+      "score": "Houston Dynamo 3 - 2 San Jose Earthquakes",
+      "settled_at": "2026-11-29T02:45:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 3 at 52.5%. That makes the fair price 1.91.",
         "BetAnything pays 1.96. That is +2.8% above fair. My bar is +2.0%.",
@@ -12156,14 +12187,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T00:00:58Z",
-      "text": "🎯 🦈 The Shark's challenge today: 📚 Study day. Study at least 212 games today."
-    },
-    {
-      "t": "2026-11-29T00:00:58Z",
-      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
-    },
-    {
       "t": "2026-11-29T00:03:57Z",
       "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
     },
@@ -12274,6 +12297,14 @@
     {
       "t": "2026-11-29T02:30:46Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T02:45:31Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T02:45:31Z",
+      "text": "Results:\n- Lost -6.60: Nashville SC (Winner) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)\n- Lost -2.58: New England Revolution (Winner) in Philadelphia Union vs New England Revolution (Philadelphia Union 1 - 0 New England Revolution)\n- Lost -7.66: Under 3 (Total) in Houston Dynamo vs San Jose Earthquakes (Houston Dynamo 3 - 2 San Jose Earthquakes)\n- Lost -5.23: Nashville SC -0.5 (Spread) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)\n- Won +7.57: Under 3 (Total) in FC Cincinnati vs Nashville SC (FC Cincinnati 1 - 0 Nashville SC)"
     }
   ]
 }
