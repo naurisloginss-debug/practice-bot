@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:30:45Z",
+  "updated": "2026-11-29T22:42:24Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -211,8 +211,8 @@
         ]
       },
       "quant": {
-        "iq": 156,
-        "iq_gain": 13,
+        "iq": 157,
+        "iq_gain": 14,
         "streak": 0,
         "best_streak": 9,
         "achievements": [
@@ -334,7 +334,7 @@
             "pending": false
           }
         ],
-        "score": 262,
+        "score": 263,
         "trophies": [
           {
             "kind": "grower",
@@ -533,8 +533,8 @@
           "cautious": 0.007,
           "beat": 0.6552,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.94
+          "traits": 4,
+          "score": 20.94
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15245,
+  "credits_left": 15244,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -1528,8 +1528,22 @@
         "measured": 8
       },
       "reading": {
-        "week": 109,
+        "week": 120,
         "latest": [
+          {
+            "t": "2026-11-29T21:16:24Z",
+            "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T19:59:56Z",
+            "title": "Gasperini delivers Malen verdict after Roma thrash Monza",
+            "link": "https://football-italia.net/gasperini-delivers-malen-verdict-roma-monza/",
+            "source": "football-italia.net",
+            "tone": 1
+          },
           {
             "t": "2026-11-29T17:58:44Z",
             "title": "Bayern keeper Neuer to retire at end of season",
@@ -1557,20 +1571,6 @@
             "link": "https://football-italia.net/serie-a-official-line-ups-roma-vs-monza-wk13/",
             "source": "football-italia.net",
             "tone": 1
-          },
-          {
-            "t": "2026-11-29T14:28:48Z",
-            "title": "Thuram celebration for GTA VI and Inter injury crisis",
-            "link": "https://football-italia.net/thuram-celebration-gta-vi-inter-injury-crisis/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T11:54:40Z",
-            "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": -1
           }
         ]
       },
@@ -1667,7 +1667,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1820,6 +1820,17 @@
           "on": 0.0183,
           "off": 0.0104,
           "bets": 27
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-29T22:42:24Z",
+          "on": 0.0093,
+          "off": 0.0158,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2043,7 +2054,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -2923,8 +2934,22 @@
         "measured": 1
       },
       "reading": {
-        "week": 41,
+        "week": 72,
         "latest": [
+          {
+            "t": "2026-11-29T21:00:49Z",
+            "title": "Cavs provide injury update for Evan Mobley",
+            "link": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-210049149.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T19:50:53Z",
+            "title": "Checking in on the Thunder after all their bad injury luck",
+            "link": "https://sports.yahoo.com/nba/articles/checking-thunder-bad-injury-luck-195053817.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-11-29T19:00:00Z",
             "title": "Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper return",
@@ -2933,31 +2958,24 @@
             "tone": 1
           },
           {
-            "t": "2026-11-29T15:00:00Z",
-            "title": "Winners & Sinners, Week 6: Youth Rises",
-            "link": "https://sports.yahoo.com/nba/articles/winners-sinners-week-6-youth-150000221.html",
+            "t": "2026-11-29T16:40:51Z",
+            "title": "Sixers sorely shorthanded to finish back-to-back against Rockets",
+            "link": "https://sports.yahoo.com/nba/articles/sixers-sorely-shorthanded-finish-back-142602745.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T03:00:00Z",
-            "title": "These 3 players can fix 3 key problems the Warriors have",
-            "link": "https://sports.yahoo.com/nba/articles/3-players-fix-3-key-030000907.html",
+            "t": "2026-11-29T16:40:51Z",
+            "title": "Brown out again with hamstring injury for Sixers&#39; last NBA Cup group game",
+            "link": "https://sports.yahoo.com/nba/articles/brown-again-hamstring-injury-sixers-192207841.html",
             "source": "sports.yahoo.com",
-            "tone": 1
+            "tone": -1
           },
           {
-            "t": "2026-11-29T02:03:31Z",
-            "title": "Phoenix Suns vs. Utah Jazz: Preview, start time, how to watch",
-            "link": "https://sports.yahoo.com/nba/articles/phoenix-suns-vs-utah-jazz-020331877.html",
+            "t": "2026-11-29T15:00:00Z",
+            "title": "Winners & Sinners, Week 6: Youth Rises",
+            "link": "https://sports.yahoo.com/nba/articles/winners-sinners-week-6-youth-150000221.html",
             "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-28T13:58:31Z",
-            "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
-            "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
-            "source": "www.cbssports.com",
             "tone": -1
           }
         ]
@@ -3156,7 +3174,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0213,
+          "off": 0.0225,
           "bets": 24
         },
         {
@@ -3167,7 +3185,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0226,
+          "off": 0.0237,
           "bets": 17
         },
         {
@@ -3177,20 +3195,20 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.0554,
+          "on": 0.0551,
           "off": 0.0147,
-          "bets": 26
+          "bets": 30
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-29T22:30:45Z",
-          "on": 0.0399,
-          "off": 0.0241,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-29T22:42:24Z",
+          "on": 0.0035,
+          "off": 0.0275,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -3200,8 +3218,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 156,
-        "iq_week": 24,
+        "iq": 157,
+        "iq_week": 25,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3305,7 +3323,7 @@
           },
           {
             "d": "2026-11-29",
-            "iq": 156
+            "iq": 157
           }
         ],
         "facts": [
@@ -4130,47 +4148,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 450,
+        "week": 408,
         "latest": [
           {
-            "t": "2026-11-29T19:00:00Z",
-            "title": "UCLA Loses to USC 45-10 in Regular Season Finale",
-            "link": "https://sports.yahoo.com/college-football/articles/ucla-loses-usc-45-10-190000493.html",
+            "t": "2026-11-29T22:31:31Z",
+            "title": "Colorado reportedly makes decision on Deion Sanders",
+            "link": "https://sports.yahoo.com/college-football/articles/colorado-reportedly-makes-decision-deion-223131306.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T18:53:35Z",
-            "title": "LSU football remains unranked in US LBM Coaches Poll",
-            "link": "https://sports.yahoo.com/college-football/articles/lsu-football-remains-unranked-us-185335724.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T18:52:55Z",
-            "title": "BREAKING: Luke Fickell to return as HC in 2027",
-            "link": "https://sports.yahoo.com/college-football/articles/breaking-luke-fickell-return-hc-185255187.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T18:16:28Z",
-            "title": "A.J. Brown to injured reserve again: Patriots join list of bad trades for aging receivers",
-            "link": "https://www.cbssports.com/nfl/news/a-j-brown-injured-reserve-patriots-pro-bowl-wr-latest-whiff-aging-receiver-bad-trade/",
-            "source": "www.cbssports.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T18:00:34Z",
-            "title": "Baker Mayfield Reveals Why He Walked Away From Texas Tech For Oklahoma",
-            "link": "https://sports.yahoo.com/college-football/articles/baker-mayfield-reveals-why-walked-180034972.html",
+            "t": "2026-11-29T22:17:15Z",
+            "title": "Tyler Shough says right shoulder is sore, more tests coming Monday",
+            "link": "https://sports.yahoo.com/nfl/articles/tyler-shough-says-shoulder-sore-221715773.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T17:39:44Z",
-            "title": "Josh Jacobs has a chance to play in Week 13",
-            "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-chance-play-week-173944314.html",
+            "t": "2026-11-29T22:13:25Z",
+            "title": "Malachi Toney injury update: Miami gets positive news ahead of ACC Championship Game",
+            "link": "https://sports.yahoo.com/college-football/articles/malachi-toney-injury-miami-gets-221325002.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T22:09:51Z",
+            "title": "Seahawks injury update: Zach Charbonnet returns to 49ers game after injuring shoulder",
+            "link": "https://sports.yahoo.com/nfl/articles/seahawks-injury-zach-charbonnet-returns-220951622.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T22:09:39Z",
+            "title": "49ers get another injury scare as defensive lineman exits against Seahawks",
+            "link": "https://sports.yahoo.com/nfl/articles/49ers-another-injury-scare-defensive-220939560.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T22:08:19Z",
+            "title": "49ers defensive lineman C.J. West potentially injured vs Seahawks",
+            "link": "https://sports.yahoo.com/nfl/articles/49ers-defensive-lineman-c-j-220819522.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12323,18 +12341,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T20:15:33Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
-      "t": "2026-11-29T20:15:33Z",
-      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
-    },
-    {
-      "t": "2026-11-29T20:30:47Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T20:30:47Z",
       "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
     },
@@ -12441,6 +12447,18 @@
     {
       "t": "2026-11-29T22:30:45Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-29T22:42:24Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-29T22:42:24Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:42:24Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ]
 }
