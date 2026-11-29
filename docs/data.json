@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:00:55Z",
+  "updated": "2026-11-29T21:15:34Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -509,8 +509,8 @@
           "cautious": 0.0204,
           "beat": 0.6667,
           "challenges": 0.706,
-          "traits": 3,
-          "score": 33.26
+          "traits": 4,
+          "score": 35.26
         },
         {
           "who": "shark",
@@ -533,8 +533,8 @@
           "cautious": 0.0069,
           "beat": 0.6512,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.72
+          "traits": 4,
+          "score": 20.72
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15254,
+  "credits_left": 15253,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -1647,7 +1647,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1776,7 +1776,7 @@
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
           "on": 0.0228,
-          "off": 0.0117,
+          "off": 0.0112,
           "bets": 9
         },
         {
@@ -1786,9 +1786,9 @@
           "effect": "Bets 15% more when the edge is +3% or bigger.",
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
-          "on": 0.0295,
-          "off": 0.0092,
-          "bets": 20
+          "on": 0.0285,
+          "off": 0.0085,
+          "bets": 22
         },
         {
           "id": "discipline",
@@ -1798,8 +1798,19 @@
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
           "on": 0.0183,
-          "off": 0.0109,
+          "off": 0.0103,
           "bets": 27
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-29T21:15:34Z",
+          "on": 0.0061,
+          "off": 0.0158,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -2023,7 +2034,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3160,6 +3171,17 @@
           "on": 0.0554,
           "off": 0.0147,
           "bets": 26
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T21:15:34Z",
+          "on": 0.0391,
+          "off": 0.024,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -12292,14 +12314,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T18:45:40Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T18:45:40Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
       "t": "2026-11-29T19:01:03Z",
       "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.7% vs the market on those days)."
     },
@@ -12410,6 +12424,14 @@
     {
       "t": "2026-11-29T21:00:55Z",
       "text": "Results:\n- Lost -2.52: Atlanta Falcons (Winner) in Minnesota Vikings vs Atlanta Falcons (Minnesota Vikings 28 - 14 Atlanta Falcons)\n- Lost -5.75: Under 41.5 (Total) in Minnesota Vikings vs Atlanta Falcons (Minnesota Vikings 28 - 14 Atlanta Falcons)\n- Won +12.03: Dayton Flyers (Winner) in Dayton Flyers vs Memphis Tigers (Dayton Flyers 78 - 70 Memphis Tigers)"
+    },
+    {
+      "t": "2026-11-29T21:15:34Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.6%. 15% more curious."
+    },
+    {
+      "t": "2026-11-29T21:15:34Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ]
 }
