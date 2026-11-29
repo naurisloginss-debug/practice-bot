@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:30:48Z",
+  "updated": "2026-11-29T13:45:37Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -1764,7 +1764,7 @@
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
           "on": 0.0228,
-          "off": 0.0102,
+          "off": 0.0099,
           "bets": 9
         },
         {
@@ -1775,7 +1775,7 @@
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
           "on": 0.0306,
-          "off": 0.0073,
+          "off": 0.007,
           "bets": 19
         },
         {
@@ -1785,9 +1785,9 @@
           "effect": "Avoids odds above 3.5.",
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
-          "on": 0.0151,
+          "on": 0.0134,
           "off": 0.0103,
-          "bets": 22
+          "bets": 23
         }
       ],
       "self_rules": {
@@ -2011,7 +2011,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3176,15 +3176,15 @@
           "bets": 16
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-29T13:30:48Z",
-          "on": 0.0391,
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-29T13:45:37Z",
+          "on": 0.0399,
           "off": 0.0214,
-          "bets": 3
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -12287,14 +12287,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T09:00:54Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-29T09:00:54Z",
-      "text": "Placed 11 practice bets:\n- The Lizard: **Draw** (Winner) in Mallorca vs CD Castellón (La Liga 2 (Spain 2)) at 3.45 on Unibet (SE), stake 5.39, edge +2.7%\n- The Lizard: **Under 2.5** (Total) in Coritiba vs Flamengo (Brasileirão (Brazil)) at 2.15 on BetAnything, stake 14.96, edge +3.0%\n- The Lizard: **Atletico Mineiro** (Winner) in Atletico Mineiro vs Vasco da Gama (Brasileirão (Brazil)) at 2.55 on Unibet (SE), stake 7.81, edge +2.5%\n- The Quant: **Orlando Magic** (Winner) in Detroit Pistons vs Orlando Magic (NBA) at 2.82 on Matchbook, stake 6.34, edge +1.6%\n- The Quant: **Dayton Flyers** (Winner) in Dayton Flyers vs Memphis Tigers (College basketball (US)) at 3.7 on Betfair, stake 4.69, edge +1.8%\n- The Quant: **North Dakota Fighting Hawks** (Winner) in Green Bay Phoenix vs North Dakota Fighting Hawks (College basketball (US)) at 5.1 on Unibet (SE), stake 8.00, edge +4.8%\n- The Quant: **South Florida Bulls** (Winner) in Saint Louis Billikens vs South Florida Bulls (College basketball (US)) at 3.0 on Unibet (SE), stake 10.45, edge +3.0%\n- The Lizard 🧭 scout: **Internacional** (Winner) in Internacional vs Bragantino-SP (Brasileirão (Brazil)) at 2.02 on GTbets, stake 2.19, edge +0.5%\n- The Quant 💭 gut: **Los Angeles Clippers** (Winner) in Golden State Warriors vs Los Angeles Clippers (NBA) at 2.36 on Matchbook, stake 2.30, edge +0.1%\n- The Lizard 🎲 wild: **Padova** (Winner) in Modena vs Padova (Serie B (Italy 2)) at 8.4 on Matchbook, stake 1.10, edge +5.6%\n- The Lizard 🎲 wild: **Celta Fortuna** (Winner) in Oviedo vs Celta Fortuna (La Liga 2 (Spain 2)) at 6.5 on Unibet (SE), stake 1.10, edge +4.4%"
-    },
-    {
       "t": "2026-11-29T09:15:33Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
@@ -12405,6 +12397,14 @@
     {
       "t": "2026-11-29T13:30:48Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T13:45:37Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T13:45:37Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }
