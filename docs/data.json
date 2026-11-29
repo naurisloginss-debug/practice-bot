@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:00:56Z",
+  "updated": "2026-11-29T13:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -152,7 +152,7 @@
             "pending": false
           }
         ],
-        "score": 224,
+        "score": 227,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 32.04
+          "traits": 3,
+          "score": 30.04
         },
         {
           "who": "lizard",
@@ -532,9 +532,9 @@
           "clv": 0.0134,
           "cautious": 0.0047,
           "beat": 0.6456,
-          "challenges": 0.533,
+          "challenges": 0.562,
           "traits": 3,
-          "score": 16.32
+          "score": 16.47
         }
       ],
       "ranking": [
@@ -1491,8 +1491,15 @@
         "measured": 7
       },
       "reading": {
-        "week": 107,
+        "week": 116,
         "latest": [
+          {
+            "t": "2026-11-29T11:54:40Z",
+            "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
           {
             "t": "2026-11-28T22:10:58Z",
             "title": "Lautaro Martinez: ‘I had a serious injury, Inter must prove strength every day’",
@@ -1525,13 +1532,6 @@
             "t": "2026-11-28T18:48:42Z",
             "title": "Serie A official line-ups: Inter vs. Genoa",
             "link": "https://football-italia.net/serie-a-official-line-ups-inter-vs-genoa-13/",
-            "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-28T16:50:04Z",
-            "title": "Ancelotti to be inducted into Milan Hall of Fame on Dec 6",
-            "link": "https://football-italia.net/ancelotti-to-be-inducted-milan-hall-of-fame/",
             "source": "football-italia.net",
             "tone": 1
           }
@@ -1642,10 +1642,11 @@
           "emoji": "🧭",
           "title": "Explorer day",
           "text": "Make a bet in Bundesliga - Germany, the competition I'm exploring.",
-          "status": "active",
+          "status": "done",
           "market": "spreads",
           "target": 253,
-          "league": "soccer_germany_bundesliga"
+          "league": "soccer_germany_bundesliga",
+          "detail": "Bet Draw there."
         },
         "recent": [
           {
@@ -1654,10 +1655,11 @@
             "emoji": "🧭",
             "title": "Explorer day",
             "text": "Make a bet in Bundesliga - Germany, the competition I'm exploring.",
-            "status": "active",
+            "status": "done",
             "market": "spreads",
             "target": 253,
-            "league": "soccer_germany_bundesliga"
+            "league": "soccer_germany_bundesliga",
+            "detail": "Bet Draw there."
           },
           {
             "day": "2026-11-28",
@@ -1744,9 +1746,9 @@
             "detail": "1 bet beat the market."
           }
         ],
-        "done": 8,
-        "judged": 15,
-        "streak": 6
+        "done": 9,
+        "judged": 16,
+        "streak": 7
       },
       "traits": [
         {
@@ -2004,7 +2006,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -2880,7 +2882,7 @@
         "measured": 1
       },
       "reading": {
-        "week": 91,
+        "week": 70,
         "latest": [
           {
             "t": "2026-11-29T03:00:00Z",
@@ -3167,17 +3169,6 @@
           "on": 0.058,
           "off": 0.0147,
           "bets": 16
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-29T13:00:56Z",
-          "on": 0.0035,
-          "off": 0.0238,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -4109,47 +4100,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 402,
+        "week": 414,
         "latest": [
           {
-            "t": "2026-11-29T07:08:50Z",
-            "title": "Matt Leinart declares Alabama ‘doesn’t deserve spot’ in CFP after Auburn loss",
-            "link": "https://sports.yahoo.com/college-football/articles/matt-leinart-declares-alabama-doesn-070850050.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T06:38:44Z",
-            "title": "BYU’s playoff case got a big boost on Saturday",
-            "link": "https://sports.yahoo.com/college-football/articles/byu-playoff-case-got-big-063844075.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T06:05:33Z",
-            "title": "Indiana will face UCLA for Big Ten championship after Washington upsets Oregon",
-            "link": "https://sports.yahoo.com/college-football/articles/indiana-face-ucla-big-ten-060533783.html",
+            "t": "2026-11-29T12:40:00Z",
+            "title": "‘Put up or shut up’ – Deion Sanders given stern warning amid Colorado future doubt",
+            "link": "https://sports.yahoo.com/college-football/articles/put-shut-deion-sanders-given-124000618.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T05:58:53Z",
-            "title": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
-            "link": "https://sports.yahoo.com/nfl/articles/mason-taylor-revenge-torching-dolphins-055853741.html",
+            "t": "2026-11-29T12:08:21Z",
+            "title": "Who is DJ Uiagalelei? The Chargers starting quarterback with Justin Herbert out",
+            "link": "https://sports.yahoo.com/nfl/articles/dj-uiagalelei-chargers-starting-quarterback-120821162.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T05:46:29Z",
-            "title": "Will Drew Mestemaker play in Oklahoma State football bowl game? What Cowboys QB said",
-            "link": "https://sports.yahoo.com/college-football/articles/drew-mestemaker-play-oklahoma-state-054629213.html",
+            "t": "2026-11-29T11:55:17Z",
+            "title": "Dabo Swinney sends pointed message about CFP rankings after Clemson’s walk-off win over South Carolina",
+            "link": "https://sports.yahoo.com/college-football/articles/dabo-swinney-sends-pointed-message-115517582.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T11:33:50Z",
+            "title": "Oregon’s CFP chances in serious doubt after stunning OT loss to Washington",
+            "link": "https://sports.yahoo.com/college-football/articles/oregon-cfp-chances-serious-doubt-113350989.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T11:28:15Z",
+            "title": "Kalen DeBoer, Nick Saban stat will have Alabama fans up in arms",
+            "link": "https://sports.yahoo.com/college-football/articles/kalen-deboer-nick-saban-stat-112815918.html",
             "source": "sports.yahoo.com",
             "tone": 1
           },
           {
-            "t": "2026-11-29T05:44:13Z",
-            "title": "Indiana football’s Curt Cignetti gives encouraging update on Josh Hoover’s injury recovery",
-            "link": "https://sports.yahoo.com/college-football/articles/indiana-football-curt-cignetti-gives-054413689.html",
+            "t": "2026-11-29T11:07:23Z",
+            "title": "Why isn&#39;t Brock Purdy playing today? Injury update on 49ers QB",
+            "link": "https://sports.yahoo.com/nfl/articles/why-isnt-brock-purdy-playing-110723816.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12280,14 +12271,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T08:45:32Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T08:45:32Z",
-      "text": "Results:\n- Lost -6.29: FC Dallas (Winner) in Portland Timbers vs FC Dallas (Portland Timbers 2 - 2 FC Dallas)\n- Lost -1.13: Draw (Winner) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)\n- Lost -11.68: Under 3 (Total) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)"
-    },
-    {
       "t": "2026-11-29T09:00:54Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
     },
@@ -12398,6 +12381,14 @@
     {
       "t": "2026-11-29T13:00:56Z",
       "text": "Placed 3 practice bets:\n- The Shark: **Under 41.5** (Total) in Minnesota Vikings vs Atlanta Falcons (NFL) at 1.98 on Matchbook, stake 5.75, edge +1.1%\n- The Quant 💭 gut: **Rice Owls** (Winner) in Arkansas St Red Wolves vs Rice Owls (College basketball (US)) at 3.34 on BetOnline.ag, stake 2.30, edge +0.9%\n- The Lizard 🎲 wild: **Draw** (Winner) in TSG Hoffenheim vs Augsburg (Bundesliga - Germany) at 4.6 on BetOnline.ag, stake 1.10, edge +-2.8%"
+    },
+    {
+      "t": "2026-11-29T13:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T13:15:33Z",
+      "text": "✅ 🦎 The Lizard completed 🧭 Explorer day: Bet Draw there."
     }
   ]
 }

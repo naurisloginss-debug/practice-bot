@@ -52,14 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T08:45:32Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T08:45:32Z",
-      "text": "Results:\n- Lost -6.29: FC Dallas (Winner) in Portland Timbers vs FC Dallas (Portland Timbers 2 - 2 FC Dallas)\n- Lost -1.13: Draw (Winner) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)\n- Lost -11.68: Under 3 (Total) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)"
-    },
-    {
       "t": "2026-11-29T09:00:54Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
     },
@@ -170,6 +162,14 @@
     {
       "t": "2026-11-29T13:00:56Z",
       "text": "Placed 3 practice bets:\n- The Shark: **Under 41.5** (Total) in Minnesota Vikings vs Atlanta Falcons (NFL) at 1.98 on Matchbook, stake 5.75, edge +1.1%\n- The Quant 💭 gut: **Rice Owls** (Winner) in Arkansas St Red Wolves vs Rice Owls (College basketball (US)) at 3.34 on BetOnline.ag, stake 2.30, edge +0.9%\n- The Lizard 🎲 wild: **Draw** (Winner) in TSG Hoffenheim vs Augsburg (Bundesliga - Germany) at 4.6 on BetOnline.ag, stake 1.10, edge +-2.8%"
+    },
+    {
+      "t": "2026-11-29T13:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T13:15:33Z",
+      "text": "✅ 🦎 The Lizard completed 🧭 Explorer day: Bet Draw there."
     }
   ],
   "levels": {
@@ -2410,20 +2410,20 @@
     }
   },
   "skip_note": "2026-11-06@8",
-  "news_at": "2026-11-29T10:01:00Z",
+  "news_at": "2026-11-29T13:15:33Z",
   "feed_status": {
     "https://www.espn.com/espn/rss/nba/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-29T10:01:00Z",
-    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-29T10:01:00Z",
+    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-29T13:15:33Z",
+    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-29T13:15:33Z",
     "https://www.espn.com/espn/rss/nfl/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
     "https://www.espn.com/espn/rss/ncf/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-29T10:01:00Z",
-    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-29T10:01:00Z",
-    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-29T10:01:00Z",
-    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-29T10:01:00Z",
-    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-29T10:01:00Z",
-    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-29T10:01:00Z",
-    "https://football-italia.net/feed/": "ok 2026-11-29T10:01:00Z"
+    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-29T13:15:33Z",
+    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-29T13:15:33Z",
+    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-29T13:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-29T13:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-29T13:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-29T13:15:33Z",
+    "https://football-italia.net/feed/": "ok 2026-11-29T13:15:33Z"
   },
   "exploring": {
     "lizard": {
@@ -2677,10 +2677,11 @@
         "emoji": "🧭",
         "title": "Explorer day",
         "text": "Make a bet in Bundesliga - Germany, the competition I'm exploring.",
-        "status": "active",
+        "status": "done",
         "market": "spreads",
         "target": 253,
-        "league": "soccer_germany_bundesliga"
+        "league": "soccer_germany_bundesliga",
+        "detail": "Bet Draw there."
       }
     ],
     "quant": [
@@ -3230,12 +3231,6 @@
         "on": 0.058,
         "off": 0.0147,
         "bets": 16
-      },
-      "underdog": {
-        "since": "2026-11-29T13:00:56Z",
-        "on": 0.0035,
-        "off": 0.0238,
-        "bets": 12
       }
     },
     "shark": {
