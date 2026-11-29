@@ -52,22 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T00:15:32Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T00:15:32Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-11 and its bets beat the market by +1.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-29T00:30:44Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T00:30:44Z",
-      "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
-    },
-    {
       "t": "2026-11-29T00:45:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -170,6 +154,22 @@
     {
       "t": "2026-11-29T03:00:56Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-29T03:15:32Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.74 → 0.75."
+    },
+    {
+      "t": "2026-11-29T03:15:32Z",
+      "text": "🧬 🦎 The Lizard dropped the 📰 Well-read trait: it stopped working (+1.0% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T03:15:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T03:15:32Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ],
   "levels": {
@@ -3195,26 +3195,20 @@
       "study": {
         "since": "2026-11-21T14:45:34Z",
         "on": 0.0228,
-        "off": 0.0088,
+        "off": 0.0096,
         "bets": 9
       },
       "sharp_eye": {
         "since": "2026-11-28T12:30:56Z",
         "on": 0.0281,
-        "off": 0.0064,
+        "off": 0.0073,
         "bets": 18
       },
       "discipline": {
         "since": "2026-11-28T14:00:55Z",
-        "on": 0.0113,
+        "on": 0.0151,
         "off": 0.0096,
-        "bets": 21
-      },
-      "news": {
-        "since": "2026-11-28T14:45:33Z",
-        "on": 0.0103,
-        "off": 0.0098,
-        "bets": 13
+        "bets": 22
       }
     },
     "quant": {
@@ -3236,11 +3230,11 @@
         "off": 0.0147,
         "bets": 16
       },
-      "sharp_eye": {
-        "since": "2026-11-29T03:00:56Z",
-        "on": 0.0399,
-        "off": 0.0214,
-        "bets": 11
+      "underdog": {
+        "since": "2026-11-29T03:15:32Z",
+        "on": 0.0035,
+        "off": 0.0238,
+        "bets": 12
       }
     },
     "shark": {
@@ -3275,7 +3269,7 @@
     "lizard": {
       "min_edge": 0.02,
       "max_odds": 4.5,
-      "kelly_fraction": 0.74,
+      "kelly_fraction": 0.75,
       "max_bets_per_day": 999
     },
     "quant": {
