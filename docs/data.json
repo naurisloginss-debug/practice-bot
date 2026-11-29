@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:45:36Z",
+  "updated": "2026-11-29T23:00:59Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -31,7 +31,7 @@
       "lizard": {
         "iq": 148,
         "iq_gain": 23,
-        "streak": 1,
+        "streak": 0,
         "best_streak": 8,
         "achievements": [
           {
@@ -142,12 +142,12 @@
           {
             "text": "Bets checked against the market",
             "target": 37,
-            "now": 102
+            "now": 103
           },
           {
             "text": "Beat the market on",
             "target": 69,
-            "now": 63,
+            "now": 62,
             "unit": "%",
             "pending": false
           }
@@ -213,7 +213,7 @@
       "quant": {
         "iq": 157,
         "iq_gain": 14,
-        "streak": 0,
+        "streak": 1,
         "best_streak": 9,
         "achievements": [
           {
@@ -324,7 +324,7 @@
           {
             "text": "Bets checked against the market",
             "target": 49,
-            "now": 93
+            "now": 94
           },
           {
             "text": "Beat the market on",
@@ -509,8 +509,8 @@
           "cautious": 0.0216,
           "beat": 0.6792,
           "challenges": 0.706,
-          "traits": 3,
-          "score": 34.73
+          "traits": 4,
+          "score": 36.73
         },
         {
           "who": "shark",
@@ -527,14 +527,14 @@
         {
           "who": "lizard",
           "eligible": true,
-          "measured": 87,
+          "measured": 88,
           "need": 0,
-          "clv": 0.0151,
-          "cautious": 0.007,
-          "beat": 0.6552,
+          "clv": 0.0143,
+          "cautious": 0.0063,
+          "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.94
+          "traits": 4,
+          "score": 20.09
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15243,
+  "credits_left": 15236,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -590,7 +590,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 437.31,
+      "fund": 446.01,
       "lessons": [
         {
           "kind": "avoid",
@@ -630,7 +630,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · total · middle odds",
-          "detail": "+4.9% vs the market, beat it on 92% of 12 bets"
+          "detail": "+4.1% vs the market, beat it on 85% of 13 bets"
         },
         {
           "kind": "favour",
@@ -639,16 +639,16 @@
         }
       ],
       "bets": 185,
-      "open": 16,
-      "won": 53,
-      "lost": 116,
-      "staked": 610.47,
-      "profit": -62.69,
-      "roi": -0.1027,
+      "open": 13,
+      "won": 55,
+      "lost": 117,
+      "staked": 625.37,
+      "profit": -53.99,
+      "roi": -0.0863,
       "avg_edge": 0.0318,
-      "avg_clv": 0.0143,
-      "beat_close": 0.6374,
-      "clv_count": 171,
+      "avg_clv": 0.014,
+      "beat_close": 0.6337,
+      "clv_count": 172,
       "history": [
         {
           "t": "2026-11-04T12:49:24Z",
@@ -1329,18 +1329,21 @@
         {
           "t": "2026-11-29T22:01:00Z",
           "fund": 437.31
+        },
+        {
+          "t": "2026-11-29T23:00:59Z",
+          "fund": 444.36
+        },
+        {
+          "t": "2026-11-29T23:00:59Z",
+          "fund": 438.17
+        },
+        {
+          "t": "2026-11-29T23:00:59Z",
+          "fund": 446.01
         }
       ],
       "by_league": [
-        {
-          "name": "Primera División (Argentina)",
-          "bets": 5,
-          "profit": -11.32,
-          "roi": -1.0,
-          "avg_clv": 0.0617,
-          "beat_close": 0.75,
-          "clv_count": 4
-        },
         {
           "name": "Bundesliga - Germany",
           "bets": 7,
@@ -1358,6 +1361,15 @@
           "avg_clv": 0.043,
           "beat_close": 0.7692,
           "clv_count": 13
+        },
+        {
+          "name": "Primera División (Argentina)",
+          "bets": 5,
+          "profit": -11.32,
+          "roi": -1.0,
+          "avg_clv": 0.0391,
+          "beat_close": 0.6,
+          "clv_count": 5
         },
         {
           "name": "2. Bundesliga",
@@ -1389,8 +1401,8 @@
         {
           "name": "Ligue 1 (France)",
           "bets": 18,
-          "profit": -35.54,
-          "roi": -0.7403,
+          "profit": -33.89,
+          "roi": -0.5734,
           "avg_clv": 0.0213,
           "beat_close": 0.7333,
           "clv_count": 15
@@ -1425,8 +1437,8 @@
         {
           "name": "Serie B (Italy 2)",
           "bets": 17,
-          "profit": -20.86,
-          "roi": -0.4255,
+          "profit": -13.81,
+          "roi": -0.2614,
           "avg_clv": -0.0002,
           "beat_close": 0.4706,
           "clv_count": 17
@@ -1472,17 +1484,17 @@
         {
           "name": "Total",
           "bets": 29,
-          "profit": -10.31,
-          "roi": -0.0695,
-          "avg_clv": 0.0253,
-          "beat_close": 0.7727,
-          "clv_count": 22
+          "profit": -16.5,
+          "roi": -0.1068,
+          "avg_clv": 0.022,
+          "beat_close": 0.7391,
+          "clv_count": 23
         },
         {
           "name": "Winner",
           "bets": 148,
-          "profit": -52.4,
-          "roi": -0.1273,
+          "profit": -37.51,
+          "roi": -0.0893,
           "avg_clv": 0.0119,
           "beat_close": 0.6042,
           "clv_count": 144
@@ -1492,11 +1504,11 @@
         {
           "name": "Football",
           "bets": 185,
-          "profit": -62.69,
-          "roi": -0.1027,
-          "avg_clv": 0.0143,
-          "beat_close": 0.6374,
-          "clv_count": 171
+          "profit": -53.99,
+          "roi": -0.0863,
+          "avg_clv": 0.014,
+          "beat_close": 0.6337,
+          "clv_count": 172
         }
       ],
       "gut": {
@@ -1627,9 +1639,9 @@
         "badge": "⚡",
         "stake": 1.15,
         "perk": "Stakes +15%. Consistently beats the market.",
-        "measured": 87,
-        "clv": 0.0151,
-        "beat": 0.6552,
+        "measured": 88,
+        "clv": 0.0143,
+        "beat": 0.6477,
         "cold": false,
         "next": {
           "title": "Mastermind",
@@ -1639,20 +1651,20 @@
             {
               "text": "100 measured bets",
               "done": false,
-              "now": "87"
+              "now": "88"
             },
             {
               "text": "beat the market on 57%+",
               "done": true,
-              "now": "66%"
+              "now": "65%"
             },
             {
               "text": "average price +1.5%+ vs market",
-              "done": true,
-              "now": "+1.5%"
+              "done": false,
+              "now": "+1.4%"
             }
           ],
-          "progress": 0.87
+          "progress": 0.88
         }
       },
       "explorer": {
@@ -1667,7 +1679,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1820,6 +1832,17 @@
           "on": 0.0183,
           "off": 0.0104,
           "bets": 27
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-29T23:00:59Z",
+          "on": 0.0093,
+          "off": 0.0158,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2025,7 +2048,7 @@
         ],
         "rules": 0,
         "studied": 404,
-        "resolved": 359
+        "resolved": 363
       }
     },
     "quant": {
@@ -2043,7 +2066,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -2104,9 +2127,9 @@
       "profit": -27.83,
       "roi": -0.0268,
       "avg_edge": 0.0294,
-      "avg_clv": 0.0227,
-      "beat_close": 0.6048,
-      "clv_count": 167,
+      "avg_clv": 0.0226,
+      "beat_close": 0.6071,
+      "clv_count": 168,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -2831,9 +2854,9 @@
           "bets": 127,
           "profit": 18.31,
           "roi": 0.0228,
-          "avg_clv": 0.0256,
-          "beat_close": 0.6095,
-          "clv_count": 105
+          "avg_clv": 0.0255,
+          "beat_close": 0.6132,
+          "clv_count": 106
         },
         {
           "name": "NBA",
@@ -2860,9 +2883,9 @@
           "bets": 153,
           "profit": -25.95,
           "roi": -0.0495,
-          "avg_clv": 0.0268,
-          "beat_close": 0.6309,
-          "clv_count": 149
+          "avg_clv": 0.0267,
+          "beat_close": 0.6333,
+          "clv_count": 150
         },
         {
           "name": "Spread",
@@ -2889,17 +2912,17 @@
           "bets": 199,
           "profit": -27.83,
           "roi": -0.0268,
-          "avg_clv": 0.0227,
-          "beat_close": 0.6048,
-          "clv_count": 167
+          "avg_clv": 0.0226,
+          "beat_close": 0.6071,
+          "clv_count": 168
         }
       ],
       "gut": {
         "bets": 31,
-        "measured": 28,
-        "avg_clv": 0.0233,
-        "beat": 0.5714,
-        "trust": 0.75,
+        "measured": 29,
+        "avg_clv": 0.0228,
+        "beat": 0.5862,
+        "trust": 0.742,
         "base": 0.4,
         "won": 12,
         "lost": 15,
@@ -3187,6 +3210,17 @@
           "on": 0.0551,
           "off": 0.0147,
           "bets": 30
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T23:00:59Z",
+          "on": 0.0391,
+          "off": 0.025,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -5083,8 +5117,8 @@
       "edge": 0.0211,
       "stake": 4.89,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.108,
+      "clv": -0.0513,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5121,8 +5155,8 @@
       "edge": 0.0091,
       "stake": 2.3,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.081,
+      "clv": 0.0091,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6054,12 +6088,12 @@
       "fair_odds": 1.965,
       "edge": 0.0282,
       "stake": 6.19,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": null,
       "clv": null,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -6.19,
+      "score": "Lyon 1 - 3 AS Monaco",
+      "settled_at": "2026-11-29T23:00:59Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 2.5 at 50.9%. That makes the fair price 1.97.",
         "Unibet (SE) pays 2.02. That is +2.8% above fair. My bar is +2.0%.",
@@ -6952,12 +6986,12 @@
       "fair_odds": 2.763,
       "edge": 0.0315,
       "stake": 3.81,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.834,
       "clv": 0.0058,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 7.05,
+      "score": "Sampdoria 1 - 2 Cremonese",
+      "settled_at": "2026-11-29T23:00:59Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Cremonese at 36.2%. That makes the fair price 2.76.",
         "Codere (IT) pays 2.85. That is +3.1% above fair. My bar is +2.0%.",
@@ -6989,12 +7023,12 @@
       "fair_odds": 2.515,
       "edge": 0.0338,
       "stake": 4.9,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.308,
       "clv": 0.1265,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 7.84,
+      "score": "Toulouse 3 - 2 Rennes",
+      "settled_at": "2026-11-29T23:00:59Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Toulouse at 39.8%. That makes the fair price 2.52.",
         "Unibet (SE) pays 2.60. That is +3.4% above fair. My bar is +2.0%.",
@@ -12319,18 +12353,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T20:30:47Z",
-      "text": "🧮 The Quant levelled up: Sharp → 👑 Mastermind. Stakes +30%. Proven edge over 100+ bets."
-    },
-    {
-      "t": "2026-11-29T20:30:47Z",
-      "text": "🏅 🧮 The Quant unlocked 👑 Mastermind: Reached the top level."
-    },
-    {
-      "t": "2026-11-29T20:45:37Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +4.1%. 15% more curious."
-    },
-    {
       "t": "2026-11-29T20:45:37Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
     },
@@ -12437,6 +12459,18 @@
     {
       "t": "2026-11-29T22:45:36Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T23:00:59Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-29T23:00:59Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T23:00:59Z",
+      "text": "Results:\n- Won +7.05: Cremonese (Winner) in Sampdoria vs Cremonese (Sampdoria 1 - 2 Cremonese)\n- Lost -6.19: Under 2.5 (Total) in Lyon vs AS Monaco (Lyon 1 - 3 AS Monaco)\n- Won +7.84: Toulouse (Winner) in Toulouse vs Rennes (Toulouse 3 - 2 Rennes)"
     }
   ]
 }
