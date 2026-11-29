@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:15:32Z",
+  "updated": "2026-11-29T07:30:47Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.706,
-          "traits": 3,
-          "score": 30.04
+          "traits": 4,
+          "score": 32.04
         },
         {
           "who": "lizard",
@@ -1988,7 +1988,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3139,6 +3139,17 @@
           "on": 0.058,
           "off": 0.0147,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T07:30:47Z",
+          "on": 0.0391,
+          "off": 0.0214,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -12192,10 +12203,6 @@
   "log": [
     {
       "t": "2026-11-29T03:15:32Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T03:15:32Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
     {
@@ -12309,6 +12316,10 @@
     {
       "t": "2026-11-29T07:15:32Z",
       "text": "Results:\n- Won +4.97: Milwaukee Bucks (Winner) in Milwaukee Bucks vs Oklahoma City Thunder (Milwaukee Bucks 119 - 111 Oklahoma City Thunder)\n- Lost -1.22: Philadelphia 76ers (Winner) in Houston Rockets vs Philadelphia 76ers (Houston Rockets 131 - 93 Philadelphia 76ers)"
+    },
+    {
+      "t": "2026-11-29T07:30:47Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ]
 }
