@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:30:45Z",
+  "updated": "2026-11-29T04:45:30Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.688,
-          "traits": 3,
-          "score": 29.94
+          "traits": 4,
+          "score": 31.94
         },
         {
           "who": "lizard",
@@ -1741,7 +1741,7 @@
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
           "on": 0.0228,
-          "off": 0.0096,
+          "off": 0.0102,
           "bets": 9
         },
         {
@@ -1751,9 +1751,9 @@
           "effect": "Bets 15% more when the edge is +3% or bigger.",
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
-          "on": 0.0281,
+          "on": 0.0306,
           "off": 0.0073,
-          "bets": 18
+          "bets": 19
         },
         {
           "id": "discipline",
@@ -1763,7 +1763,7 @@
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
           "on": 0.0151,
-          "off": 0.0096,
+          "off": 0.0103,
           "bets": 22
         }
       ],
@@ -1988,7 +1988,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3120,6 +3120,17 @@
           "on": 0.058,
           "off": 0.0147,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T04:45:30Z",
+          "on": 0.0391,
+          "off": 0.0214,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -12178,10 +12189,6 @@
   "log": [
     {
       "t": "2026-11-29T01:15:30Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.9%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-29T01:15:30Z",
       "text": "Results:\n- Lost -17.64: Washington Wizards (Winner) in Washington Wizards vs Orlando Magic (Washington Wizards 91 - 116 Orlando Magic)"
     },
     {
@@ -12295,6 +12302,10 @@
     {
       "t": "2026-11-29T04:30:45Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T04:45:30Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ]
 }
