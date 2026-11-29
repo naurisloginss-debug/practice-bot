@@ -52,14 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T19:45:33Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-29T20:00:54Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T20:00:54Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
@@ -170,6 +162,14 @@
     {
       "t": "2026-11-29T22:01:00Z",
       "text": "Results:\n- Won +5.24: Santos (Winner) in Vitoria vs Santos (Vitoria 2 - 3 Santos)\n- Lost -1.15: Coritiba (Winner) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Lost -14.96: Under 2.5 (Total) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Won +2.46: Under 2.5 (Total) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)\n- Won +13.21: Draw (Winner) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)"
+    },
+    {
+      "t": "2026-11-29T22:15:31Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-29T22:15:31Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     }
   ],
   "levels": {
@@ -3208,20 +3208,26 @@
       "study": {
         "since": "2026-11-21T14:45:34Z",
         "on": 0.0228,
-        "off": 0.0112,
+        "off": 0.0113,
         "bets": 9
       },
       "sharp_eye": {
         "since": "2026-11-28T12:30:56Z",
         "on": 0.0285,
-        "off": 0.0085,
+        "off": 0.0086,
         "bets": 22
       },
       "discipline": {
         "since": "2026-11-28T14:00:55Z",
         "on": 0.0183,
-        "off": 0.0103,
+        "off": 0.0104,
         "bets": 27
+      },
+      "explorer": {
+        "since": "2026-11-29T22:15:31Z",
+        "on": 0.0093,
+        "off": 0.0158,
+        "bets": 4
       }
     },
     "quant": {
@@ -3242,6 +3248,12 @@
         "on": 0.0554,
         "off": 0.0147,
         "bets": 26
+      },
+      "discipline": {
+        "since": "2026-11-29T22:15:31Z",
+        "on": 0.0391,
+        "off": 0.024,
+        "bets": 3
       }
     },
     "shark": {
