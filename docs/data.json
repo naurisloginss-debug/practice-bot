@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:30:47Z",
+  "updated": "2026-11-29T08:45:32Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -545,7 +545,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 15466,
+  "credits_left": 15464,
   "last_scan": "2026-11-29@5",
   "strategies": {
     "lizard": {
@@ -590,7 +590,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 457.39,
+      "fund": 438.29,
       "lessons": [
         {
           "kind": "avoid",
@@ -634,12 +634,12 @@
         }
       ],
       "bets": 178,
-      "open": 20,
+      "open": 17,
       "won": 50,
-      "lost": 108,
-      "staked": 557.92,
-      "profit": -42.61,
-      "roi": -0.0764,
+      "lost": 111,
+      "staked": 577.02,
+      "profit": -61.71,
+      "roi": -0.1069,
       "avg_edge": 0.0321,
       "avg_clv": 0.0121,
       "beat_close": 0.634,
@@ -1280,6 +1280,18 @@
         {
           "t": "2026-11-29T08:00:54Z",
           "fund": 457.39
+        },
+        {
+          "t": "2026-11-29T08:45:32Z",
+          "fund": 451.1
+        },
+        {
+          "t": "2026-11-29T08:45:32Z",
+          "fund": 449.97
+        },
+        {
+          "t": "2026-11-29T08:45:32Z",
+          "fund": 438.29
         }
       ],
       "by_league": [
@@ -1295,8 +1307,8 @@
         {
           "name": "MLS (USA)",
           "bets": 15,
-          "profit": 30.81,
-          "roi": 0.41,
+          "profit": 11.71,
+          "roi": 0.1242,
           "avg_clv": 0.043,
           "beat_close": 0.7692,
           "clv_count": 13
@@ -1423,8 +1435,8 @@
         {
           "name": "Total",
           "bets": 28,
-          "profit": 16.19,
-          "roi": 0.1384,
+          "profit": 4.51,
+          "roi": 0.0351,
           "avg_clv": 0.0221,
           "beat_close": 0.7895,
           "clv_count": 19
@@ -1432,8 +1444,8 @@
         {
           "name": "Winner",
           "bets": 142,
-          "profit": -58.82,
-          "roi": -0.1507,
+          "profit": -66.24,
+          "roi": -0.1666,
           "avg_clv": 0.0098,
           "beat_close": 0.5969,
           "clv_count": 129
@@ -1443,8 +1455,8 @@
         {
           "name": "Football",
           "bets": 178,
-          "profit": -42.61,
-          "roi": -0.0764,
+          "profit": -61.71,
+          "roi": -0.1069,
           "avg_clv": 0.0121,
           "beat_close": 0.634,
           "clv_count": 153
@@ -1464,8 +1476,8 @@
       "wild": {
         "bets": 16,
         "won": 1,
-        "lost": 12,
-        "profit": -7.24,
+        "lost": 13,
+        "profit": -8.37,
         "best": 7.5,
         "avg_clv": 0.0303,
         "appetite": 0.65
@@ -1974,7 +1986,7 @@
         ],
         "rules": 0,
         "studied": 399,
-        "resolved": 342
+        "resolved": 344
       }
     },
     "quant": {
@@ -1992,7 +2004,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3157,15 +3169,15 @@
           "bets": 16
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-29T08:30:47Z",
-          "on": 0.0391,
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-29T08:45:32Z",
+          "on": 0.0399,
           "off": 0.0214,
-          "bets": 3
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -6116,12 +6128,12 @@
       "fair_odds": 3.164,
       "edge": 0.0429,
       "stake": 6.29,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.018,
       "clv": 0.0935,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -6.29,
+      "score": "Portland Timbers 2 - 2 FC Dallas",
+      "settled_at": "2026-11-29T08:45:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates FC Dallas at 31.6%. That makes the fair price 3.16.",
         "LeoVegas (SE) pays 3.30. That is +4.3% above fair. My bar is +2.0%.",
@@ -6352,12 +6364,12 @@
       "fair_odds": 4.495,
       "edge": 0.001,
       "stake": 1.13,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 4.657,
       "clv": -0.0337,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -1.13,
+      "score": "Los Angeles FC 4 - 1 St. Louis City SC",
+      "settled_at": "2026-11-29T08:45:32Z",
       "thoughts": [
         "Wild one: Draw at 4.50. The market gives it 22%.",
         "Patience is a weapon, but even lizards sunbathe on a crazy rock now and then.",
@@ -6388,12 +6400,12 @@
       "fair_odds": 1.974,
       "edge": 0.0534,
       "stake": 11.68,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 1.975,
       "clv": 0.0534,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -11.68,
+      "score": "Los Angeles FC 4 - 1 St. Louis City SC",
+      "settled_at": "2026-11-29T08:45:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 3 at 50.6%. That makes the fair price 1.97.",
         "BetAnything pays 2.08. That is +5.3% above fair. My bar is +2.0%.",
@@ -12262,18 +12274,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T04:45:30Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
-      "t": "2026-11-29T05:00:56Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T05:00:56Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
       "t": "2026-11-29T05:00:56Z",
       "text": "Placed 7 practice bets:\n- The Quant: **Sacramento Kings** (Winner) in Sacramento Kings vs Minnesota Timberwolves (NBA) at 3.85 on Matchbook, stake 4.29, edge +1.8%\n- The Quant: **New Mexico Lobos** (Winner) in New Mexico Lobos vs Utah State Aggies (College basketball (US)) at 2.18 on Unibet (NL), stake 11.28, edge +2.0%\n- The Quant: **South Dakota St Jackrabbits** (Winner) in Fresno St Bulldogs vs South Dakota St Jackrabbits (College basketball (US)) at 2.23 on Unibet (NL), stake 9.55, edge +1.7%\n- The Quant 🧭 scout: **Atlanta Hawks +6.5** (Spread) in New York Knicks vs Atlanta Hawks (NBA) at 1.95 on Coolbet, stake 2.27, edge +0.8%\n- The Lizard 🎲 wild: **Sporting Gijón** (Winner) in Almería vs Sporting Gijón (La Liga 2 (Spain 2)) at 6.4 on Matchbook, stake 1.15, edge +7.9%\n- The Lizard 🎲 wild: **Coritiba** (Winner) in Coritiba vs Flamengo (Brasileirão (Brazil)) at 4.7 on Matchbook, stake 1.15, edge +6.0%\n- The Quant 🎲 wild: **Eastern Washington Eagles** (Winner) in Wyoming Cowboys vs Eastern Washington Eagles (College basketball (US)) at 8.09 on BetOnline.ag, stake 1.14, edge +0.3%"
     },
@@ -12380,6 +12380,18 @@
     {
       "t": "2026-11-29T08:30:47Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T08:45:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T08:45:32Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-29T08:45:32Z",
+      "text": "Results:\n- Lost -6.29: FC Dallas (Winner) in Portland Timbers vs FC Dallas (Portland Timbers 2 - 2 FC Dallas)\n- Lost -1.13: Draw (Winner) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)\n- Lost -11.68: Under 3 (Total) in Los Angeles FC vs St. Louis City SC (Los Angeles FC 4 - 1 St. Louis City SC)"
     }
   ]
 }
