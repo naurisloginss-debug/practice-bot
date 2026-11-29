@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:00:53Z",
+  "updated": "2026-11-29T01:15:30Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15542,
+  "credits_left": 15540,
   "last_scan": "2026-11-29@1",
   "strategies": {
     "lizard": {
@@ -558,7 +558,7 @@
       "motto": "Patience is a weapon.",
       "backtest": "all",
       "risk": {
-        "kelly": 0.73,
+        "kelly": 0.74,
         "max_stake_pct": 10,
         "min_edge": 0.02,
         "odds": [
@@ -1704,7 +1704,7 @@
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
           "on": 0.0228,
-          "off": 0.0083,
+          "off": 0.0088,
           "bets": 9
         },
         {
@@ -1714,9 +1714,9 @@
           "effect": "Bets 15% more when the edge is +3% or bigger.",
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
-          "on": 0.0266,
+          "on": 0.0281,
           "off": 0.0064,
-          "bets": 17
+          "bets": 18
         },
         {
           "id": "discipline",
@@ -1726,7 +1726,7 @@
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
           "on": 0.0113,
-          "off": 0.0091,
+          "off": 0.0096,
           "bets": 21
         },
         {
@@ -1737,14 +1737,14 @@
           "from": "Read and react",
           "since": "2026-11-28T14:45:33Z",
           "on": 0.0103,
-          "off": 0.0094,
+          "off": 0.0098,
           "bets": 13
         }
       ],
       "self_rules": {
         "min_edge": 0.02,
         "max_odds": 4.5,
-        "kelly_fraction": 0.73,
+        "kelly_fraction": 0.74,
         "max_bets_per_day": 999
       },
       "mind": {
@@ -1962,7 +1962,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -1977,7 +1977,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 488.06,
+      "fund": 470.42,
       "lessons": [
         {
           "kind": "avoid",
@@ -2016,12 +2016,12 @@
         }
       ],
       "bets": 177,
-      "open": 13,
+      "open": 12,
       "won": 65,
-      "lost": 99,
-      "staked": 948.66,
-      "profit": -11.94,
-      "roi": -0.0126,
+      "lost": 100,
+      "staked": 966.3,
+      "profit": -29.58,
+      "roi": -0.0306,
       "avg_edge": 0.0308,
       "avg_clv": 0.0213,
       "beat_close": 0.5878,
@@ -2686,6 +2686,10 @@
         {
           "t": "2026-11-28T09:30:46Z",
           "fund": 488.06
+        },
+        {
+          "t": "2026-11-29T01:15:30Z",
+          "fund": 470.42
         }
       ],
       "by_league": [
@@ -2701,8 +2705,8 @@
         {
           "name": "NBA",
           "bets": 47,
-          "profit": 24.43,
-          "roi": 0.1762,
+          "profit": 6.79,
+          "roi": 0.0434,
           "avg_clv": 0.0215,
           "beat_close": 0.5682,
           "clv_count": 44
@@ -2721,8 +2725,8 @@
         {
           "name": "Winner",
           "bets": 132,
-          "profit": 0.14,
-          "roi": 0.0003,
+          "profit": -17.5,
+          "roi": -0.038,
           "avg_clv": 0.0259,
           "beat_close": 0.6154,
           "clv_count": 130
@@ -2750,8 +2754,8 @@
         {
           "name": "Basketball",
           "bets": 177,
-          "profit": -11.94,
-          "roi": -0.0126,
+          "profit": -29.58,
+          "roi": -0.0306,
           "avg_clv": 0.0213,
           "beat_close": 0.5878,
           "clv_count": 148
@@ -3057,14 +3061,14 @@
           "bets": 16
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-29T01:00:53Z",
-          "on": 0.0399,
-          "off": 0.0221,
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-29T01:15:30Z",
+          "on": 0.0087,
+          "off": 0.0238,
           "bets": 11
         }
       ],
@@ -3214,24 +3218,24 @@
           },
           {
             "conf": "solid",
-            "n": 157,
+            "n": 158,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 157 games"
+            "detail": "48% happened, 50% priced, 158 games"
           },
           {
             "conf": "solid",
-            "n": 127,
+            "n": 128,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "50% happened, 54% priced, 127 games"
+            "detail": "50% happened, 54% priced, 128 games"
           },
           {
             "conf": "solid",
-            "n": 127,
+            "n": 128,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "50% happened, 46% priced, 127 games"
+            "detail": "50% happened, 46% priced, 128 games"
           },
           {
             "conf": "solid",
@@ -3243,7 +3247,7 @@
         ],
         "rules": 0,
         "studied": 1061,
-        "resolved": 1000
+        "resolved": 1001
       }
     },
     "shark": {
@@ -6464,12 +6468,12 @@
       "fair_odds": 2.695,
       "edge": 0.0766,
       "stake": 17.64,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.953,
       "clv": -0.0174,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -17.64,
+      "score": "Washington Wizards 91 - 116 Orlando Magic",
+      "settled_at": "2026-11-29T01:15:30Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Washington Wizards at 37.1%. That makes the fair price 2.69.",
         "Matchbook pays 2.94 (2.90 after the exchange fee). That is +7.7% above fair. My bar is +2.0%.",
@@ -12023,22 +12027,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-28T22:45:36Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (-0.0% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🦎 The Lizard rewrote its own rules: odds up to 6.0 → 4.5, boldness 0.70 → 0.71."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🧮 The Quant rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 3.5 → 4.5, boldness 0.80 → 1.00."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🦈 The Shark rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 4.0 → 4.5, boldness 0.80 → 0.99."
-    },
-    {
       "t": "2026-11-28T23:00:56Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -12141,6 +12129,22 @@
     {
       "t": "2026-11-29T01:00:53Z",
       "text": "Placed 2 practice bets:\n- The Shark: **New Orleans Saints** (Winner) in Cincinnati Bengals vs New Orleans Saints (NFL) at 5.5 on Unibet (NL), stake 3.43, edge +2.2%\n- The Lizard 🧭 scout: **Newport County** (Winner) in Newport County vs Walsall (League Two (England 4)) at 2.5 on Unibet (SE), stake 2.48, edge +1.6%"
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.73 → 0.74."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.9%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "Results:\n- Lost -17.64: Washington Wizards (Winner) in Washington Wizards vs Orlando Magic (Washington Wizards 91 - 116 Orlando Magic)"
     }
   ]
 }

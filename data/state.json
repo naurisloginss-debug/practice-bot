@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-29@1",
-  "credits_left": 15542,
+  "credits_left": 15540,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -33,7 +33,7 @@
     "soccer_spain_segunda_division": "2026-11-28T22:00:56Z",
     "americanfootball_nfl": "2026-11-27T23:00:56Z",
     "soccer_italy_serie_b": "2026-11-28T23:15:32Z",
-    "basketball_nba": "2026-11-28T09:30:46Z",
+    "basketball_nba": "2026-11-29T01:15:30Z",
     "basketball_euroleague": "2026-11-26T01:15:32Z",
     "americanfootball_ncaaf": "2026-11-28T20:00:57Z",
     "basketball_ncaab": "2026-11-28T20:00:57Z",
@@ -51,22 +51,6 @@
     "soccer_germany_bundesliga": "2026-11-28T23:45:32Z"
   },
   "log": [
-    {
-      "t": "2026-11-28T22:45:36Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (-0.0% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🦎 The Lizard rewrote its own rules: odds up to 6.0 → 4.5, boldness 0.70 → 0.71."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🧮 The Quant rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 3.5 → 4.5, boldness 0.80 → 1.00."
-    },
-    {
-      "t": "2026-11-28T23:00:56Z",
-      "text": "🧠 🦈 The Shark rewrote its own rules: edge bar 1.5% → 1.0%, odds up to 4.0 → 4.5, boldness 0.80 → 0.99."
-    },
     {
       "t": "2026-11-28T23:00:56Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
@@ -170,6 +154,22 @@
     {
       "t": "2026-11-29T01:00:53Z",
       "text": "Placed 2 practice bets:\n- The Shark: **New Orleans Saints** (Winner) in Cincinnati Bengals vs New Orleans Saints (NFL) at 5.5 on Unibet (NL), stake 3.43, edge +2.2%\n- The Lizard 🧭 scout: **Newport County** (Winner) in Newport County vs Walsall (League Two (England 4)) at 2.5 on Unibet (SE), stake 2.48, edge +1.6%"
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.73 → 0.74."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.9%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-29T01:15:30Z",
+      "text": "Results:\n- Lost -17.64: Washington Wizards (Winner) in Washington Wizards vs Orlando Magic (Washington Wizards 91 - 116 Orlando Magic)"
     }
   ],
   "levels": {
@@ -3195,25 +3195,25 @@
       "study": {
         "since": "2026-11-21T14:45:34Z",
         "on": 0.0228,
-        "off": 0.0083,
+        "off": 0.0088,
         "bets": 9
       },
       "sharp_eye": {
         "since": "2026-11-28T12:30:56Z",
-        "on": 0.0266,
+        "on": 0.0281,
         "off": 0.0064,
-        "bets": 17
+        "bets": 18
       },
       "discipline": {
         "since": "2026-11-28T14:00:55Z",
         "on": 0.0113,
-        "off": 0.0091,
+        "off": 0.0096,
         "bets": 21
       },
       "news": {
         "since": "2026-11-28T14:45:33Z",
         "on": 0.0103,
-        "off": 0.0094,
+        "off": 0.0098,
         "bets": 13
       }
     },
@@ -3236,10 +3236,10 @@
         "off": 0.0155,
         "bets": 16
       },
-      "sharp_eye": {
-        "since": "2026-11-29T01:00:53Z",
-        "on": 0.0399,
-        "off": 0.0221,
+      "underdog": {
+        "since": "2026-11-29T01:15:30Z",
+        "on": 0.0087,
+        "off": 0.0238,
         "bets": 11
       }
     },
@@ -3275,7 +3275,7 @@
     "lizard": {
       "min_edge": 0.02,
       "max_odds": 4.5,
-      "kelly_fraction": 0.73,
+      "kelly_fraction": 0.74,
       "max_bets_per_day": 999
     },
     "quant": {
