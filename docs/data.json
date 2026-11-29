@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:15:31Z",
+  "updated": "2026-11-29T22:30:45Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -211,9 +211,9 @@
         ]
       },
       "quant": {
-        "iq": 155,
-        "iq_gain": 12,
-        "streak": 5,
+        "iq": 156,
+        "iq_gain": 13,
+        "streak": 0,
         "best_streak": 9,
         "achievements": [
           {
@@ -324,17 +324,17 @@
           {
             "text": "Bets checked against the market",
             "target": 49,
-            "now": 88
+            "now": 93
           },
           {
             "text": "Beat the market on",
             "target": 55,
-            "now": 68,
+            "now": 69,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 261,
+        "score": 262,
         "trophies": [
           {
             "kind": "grower",
@@ -503,14 +503,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 102,
+          "measured": 106,
           "need": 0,
-          "clv": 0.0273,
-          "cautious": 0.0204,
-          "beat": 0.6667,
+          "clv": 0.0283,
+          "cautious": 0.0216,
+          "beat": 0.6792,
           "challenges": 0.706,
           "traits": 4,
-          "score": 35.26
+          "score": 36.73
         },
         {
           "who": "shark",
@@ -533,8 +533,8 @@
           "cautious": 0.007,
           "beat": 0.6552,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.94
+          "traits": 3,
+          "score": 18.94
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15248,
+  "credits_left": 15245,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -1667,7 +1667,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1820,17 +1820,6 @@
           "on": 0.0183,
           "off": 0.0104,
           "bets": 27
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-29T22:15:31Z",
-          "on": 0.0093,
-          "off": 0.0158,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -2054,7 +2043,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -2094,17 +2083,17 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+2.8% vs the market, beat it on 65% of 75 bets"
+          "detail": "+2.9% vs the market, beat it on 67% of 79 bets"
         },
         {
           "kind": "favour",
           "text": "Backing harder: NBA · winner",
-          "detail": "+2.1% vs the market, beat it on 70% of 27 bets"
+          "detail": "+2.4% vs the market, beat it on 73% of 30 bets"
         },
         {
           "kind": "favour",
           "text": "Backing harder: College basketball (US) · winner",
-          "detail": "+3.6% vs the market, beat it on 68% of 68 bets"
+          "detail": "+3.7% vs the market, beat it on 68% of 69 bets"
         }
       ],
       "bets": 199,
@@ -2115,9 +2104,9 @@
       "profit": -27.83,
       "roi": -0.0268,
       "avg_edge": 0.0294,
-      "avg_clv": 0.0229,
-      "beat_close": 0.5988,
-      "clv_count": 162,
+      "avg_clv": 0.0227,
+      "beat_close": 0.6048,
+      "clv_count": 167,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -2842,18 +2831,18 @@
           "bets": 127,
           "profit": 18.31,
           "roi": 0.0228,
-          "avg_clv": 0.0252,
-          "beat_close": 0.6058,
-          "clv_count": 104
+          "avg_clv": 0.0256,
+          "beat_close": 0.6095,
+          "clv_count": 105
         },
         {
           "name": "NBA",
           "bets": 55,
           "profit": 10.54,
           "roi": 0.0664,
-          "avg_clv": 0.0217,
-          "beat_close": 0.5778,
-          "clv_count": 45
+          "avg_clv": 0.02,
+          "beat_close": 0.5918,
+          "clv_count": 49
         },
         {
           "name": "EuroLeague",
@@ -2871,9 +2860,9 @@
           "bets": 153,
           "profit": -25.95,
           "roi": -0.0495,
-          "avg_clv": 0.0272,
-          "beat_close": 0.625,
-          "clv_count": 144
+          "avg_clv": 0.0268,
+          "beat_close": 0.6309,
+          "clv_count": 149
         },
         {
           "name": "Spread",
@@ -2900,9 +2889,9 @@
           "bets": 199,
           "profit": -27.83,
           "roi": -0.0268,
-          "avg_clv": 0.0229,
-          "beat_close": 0.5988,
-          "clv_count": 162
+          "avg_clv": 0.0227,
+          "beat_close": 0.6048,
+          "clv_count": 167
         }
       ],
       "gut": {
@@ -2922,7 +2911,7 @@
         "lost": 10,
         "profit": -0.94,
         "best": 5.3,
-        "avg_clv": 0.0132,
+        "avg_clv": 0.0015,
         "appetite": 0.55
       },
       "pounce": {
@@ -3026,9 +3015,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 102,
-        "clv": 0.0273,
-        "beat": 0.6667,
+        "measured": 106,
+        "clv": 0.0283,
+        "beat": 0.6792,
         "cold": false
       },
       "explorer": {
@@ -3193,15 +3182,15 @@
           "bets": 26
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-29T22:15:31Z",
-          "on": 0.0391,
-          "off": 0.024,
-          "bets": 3
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-29T22:30:45Z",
+          "on": 0.0399,
+          "off": 0.0241,
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -3211,8 +3200,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 155,
-        "iq_week": 23,
+        "iq": 156,
+        "iq_week": 24,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3316,7 +3305,7 @@
           },
           {
             "d": "2026-11-29",
-            "iq": 155
+            "iq": 156
           }
         ],
         "facts": [
@@ -3364,10 +3353,10 @@
           },
           {
             "conf": "solid",
-            "n": 121,
+            "n": 125,
             "z": 0,
-            "text": "When I find value, the market moves my way before kick-off 63% of the time.",
-            "detail": "121 bets measured"
+            "text": "When I find value, the market moves my way before kick-off 64% of the time.",
+            "detail": "125 bets measured"
           }
         ],
         "rules": 0,
@@ -5212,8 +5201,8 @@
       "edge": 0.0164,
       "stake": 6.34,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.591,
+      "clv": 0.0743,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5253,8 +5242,8 @@
       "edge": 0.0217,
       "stake": 10.64,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.276,
+      "clv": 0.0545,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5294,8 +5283,8 @@
       "edge": 0.0235,
       "stake": 9.63,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.86,
+      "clv": 0.014,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5336,8 +5325,8 @@
       "edge": 0.0089,
       "stake": 1.15,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 5.37,
+      "clv": -0.1385,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5373,8 +5362,8 @@
       "edge": 0.0173,
       "stake": 9.55,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.081,
+      "clv": 0.0716,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -12334,18 +12323,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T20:00:54Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T20:00:54Z",
-      "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
-    },
-    {
-      "t": "2026-11-29T20:15:33Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +4.1%. 15% more curious."
-    },
-    {
       "t": "2026-11-29T20:15:33Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -12452,6 +12429,18 @@
     {
       "t": "2026-11-29T22:15:31Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T22:30:45Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:30:45Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:30:45Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }
