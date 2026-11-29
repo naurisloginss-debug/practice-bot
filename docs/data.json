@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:00:55Z",
+  "updated": "2026-11-29T11:15:32Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -521,8 +521,8 @@
           "cautious": 0.0175,
           "beat": 0.6522,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 32.04
+          "traits": 3,
+          "score": 30.04
         },
         {
           "who": "lizard",
@@ -2004,7 +2004,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3167,17 +3167,6 @@
           "on": 0.058,
           "off": 0.0147,
           "bets": 16
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-29T11:00:55Z",
-          "on": 0.0035,
-          "off": 0.0238,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -12281,10 +12270,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T07:06:26Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
       "t": "2026-11-29T07:15:32Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
@@ -12399,6 +12384,10 @@
     {
       "t": "2026-11-29T11:00:55Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-29T11:15:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     }
   ]
 }
