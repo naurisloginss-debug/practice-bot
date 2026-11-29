@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:30:44Z",
+  "updated": "2026-11-29T01:45:31Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -16,7 +16,7 @@
     "talk": [
       {
         "who": "quant",
-        "text": "The data put me first. The Lizard, check your model. 5 days until selection. Regression to the mean is coming for the leader."
+        "text": "The data put me first. The Lizard, check your model. The data says I'm the one going live. 5 days to prove it."
       },
       {
         "who": "lizard",
@@ -24,7 +24,7 @@
       },
       {
         "who": "shark",
-        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money. Smell that? It's me."
+        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money, in 5 days. And I'm hungry."
       }
     ],
     "chars": {
@@ -501,6 +501,18 @@
       "min_bets": 30,
       "rows": [
         {
+          "who": "quant",
+          "eligible": true,
+          "measured": 91,
+          "need": 0,
+          "clv": 0.0256,
+          "cautious": 0.0183,
+          "beat": 0.6593,
+          "challenges": 0.688,
+          "traits": 4,
+          "score": 32.92
+        },
+        {
           "who": "shark",
           "eligible": true,
           "measured": 52,
@@ -511,18 +523,6 @@
           "challenges": 0.75,
           "traits": 4,
           "score": 31.65
-        },
-        {
-          "who": "quant",
-          "eligible": true,
-          "measured": 91,
-          "need": 0,
-          "clv": 0.0256,
-          "cautious": 0.0183,
-          "beat": 0.6593,
-          "challenges": 0.688,
-          "traits": 3,
-          "score": 30.92
         },
         {
           "who": "lizard",
@@ -538,11 +538,11 @@
         }
       ],
       "ranking": [
-        "shark",
         "quant",
+        "shark",
         "lizard"
       ],
-      "leader": "shark"
+      "leader": "quant"
     }
   },
   "credits_left": 15537,
@@ -1974,7 +1974,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3071,6 +3071,17 @@
           "on": 0.058,
           "off": 0.0155,
           "bets": 16
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T01:45:31Z",
+          "on": 0.0391,
+          "off": 0.0221,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -12028,14 +12039,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-28T23:15:32Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-28T23:15:32Z",
-      "text": "Results:\n- Lost -3.88: Cesena FC (Winner) in Vicenza vs Cesena FC (Vicenza 1 - 1 Cesena FC)"
-    },
-    {
       "t": "2026-11-28T23:30:45Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
     },
@@ -12146,6 +12149,14 @@
     {
       "t": "2026-11-29T01:30:44Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T01:45:31Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T01:45:31Z",
+      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
     }
   ]
 }
