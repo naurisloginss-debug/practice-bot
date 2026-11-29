@@ -52,14 +52,6 @@
   },
   "log": [
     {
-      "t": "2026-11-29T14:45:32Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T15:00:57Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T15:00:57Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
@@ -170,6 +162,14 @@
     {
       "t": "2026-11-29T18:00:56Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T18:15:33Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T18:15:33Z",
+      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
     }
   ],
   "levels": {
@@ -3207,20 +3207,20 @@
       "study": {
         "since": "2026-11-21T14:45:34Z",
         "on": 0.0228,
-        "off": 0.0113,
+        "off": 0.0111,
         "bets": 9
       },
       "sharp_eye": {
         "since": "2026-11-28T12:30:56Z",
         "on": 0.0306,
-        "off": 0.0087,
+        "off": 0.0084,
         "bets": 19
       },
       "discipline": {
         "since": "2026-11-28T14:00:55Z",
-        "on": 0.0196,
+        "on": 0.0183,
         "off": 0.0101,
-        "bets": 26
+        "bets": 27
       }
     },
     "quant": {
@@ -3241,6 +3241,12 @@
         "on": 0.0622,
         "off": 0.0147,
         "bets": 17
+      },
+      "discipline": {
+        "since": "2026-11-29T18:15:33Z",
+        "on": 0.0391,
+        "off": 0.0224,
+        "bets": 3
       }
     },
     "shark": {
@@ -3270,7 +3276,7 @@
       }
     }
   },
-  "race_leader": "shark",
+  "race_leader": "quant",
   "self_rules": {
     "lizard": {
       "min_edge": 0.02,
