@@ -24417,7 +24417,10 @@
       "point": 41.5,
       "over": 0.5
     },
-    "result": null
+    "result": [
+      28.0,
+      14.0
+    ]
   },
   "81a8fee5b649a3ad5ad59e9528f2f376": {
     "league": "americanfootball_nfl",
@@ -32238,7 +32241,10 @@
       "point": 139.5,
       "over": 0.4895
     },
-    "result": null
+    "result": [
+      85.0,
+      84.0
+    ]
   },
   "5acf62e5e9eebcb6ac0156a08a866933": {
     "league": "basketball_ncaab",
@@ -32253,7 +32259,10 @@
       "point": 152.5,
       "over": 0.5066
     },
-    "result": null
+    "result": [
+      78.0,
+      70.0
+    ]
   },
   "44c302a7e1d52172cd67f507935fd583": {
     "league": "basketball_ncaab",
@@ -32268,7 +32277,10 @@
       "point": 143.5,
       "over": 0.5066
     },
-    "result": null
+    "result": [
+      66.0,
+      62.0
+    ]
   },
   "4569596013a2a881d7eea9f7fc92783c": {
     "league": "basketball_ncaab",
@@ -32280,7 +32292,10 @@
       "point": 138.0,
       "over": 0.4921
     },
-    "result": null
+    "result": [
+      83.0,
+      66.0
+    ]
   },
   "1d2966e3aefcf699170091faaea6c2f2": {
     "league": "basketball_ncaab",
@@ -32325,7 +32340,10 @@
       "point": 149.0,
       "over": 0.4934
     },
-    "result": null
+    "result": [
+      67.0,
+      75.0
+    ]
   },
   "80408e77ca89916ab5ef55f35855750f": {
     "league": "basketball_ncaab",
@@ -32355,7 +32373,10 @@
       "point": 141.5,
       "over": 0.4974
     },
-    "result": null
+    "result": [
+      63.0,
+      56.0
+    ]
   },
   "bd343dceed9452762724af245793d0d5": {
     "league": "basketball_ncaab",
@@ -32370,7 +32391,10 @@
       "point": 152.0,
       "over": 0.4934
     },
-    "result": null
+    "result": [
+      88.0,
+      68.0
+    ]
   },
   "aecfab9514f9020c9efd6acfdf0cec30": {
     "league": "basketball_ncaab",
@@ -32591,7 +32615,10 @@
       "point": 133.5,
       "over": 0.4869
     },
-    "result": null
+    "result": [
+      71.0,
+      46.0
+    ]
   },
   "deef3786f2abac69866f66a985112e21": {
     "league": "basketball_ncaab",
@@ -32621,7 +32648,10 @@
       "point": 139.5,
       "over": 0.5066
     },
-    "result": null
+    "result": [
+      64.0,
+      70.0
+    ]
   },
   "5476e4e7231b422fb650fdff973114ed": {
     "league": "basketball_ncaab",
@@ -32989,6 +33019,54 @@
     "tot": {
       "point": 52.0,
       "over": 0.4987
+    },
+    "result": null
+  },
+  "daee481cabfc5ccc30c777d18e2bda08": {
+    "league": "soccer_brazil_campeonato",
+    "start": "2026-12-03T00:30:00Z",
+    "home": "Santos",
+    "away": "Botafogo",
+    "h2h": {
+      "away": 0.2856,
+      "home": 0.4589,
+      "draw": 0.2555
+    },
+    "tot": {
+      "point": 3.0,
+      "over": 0.5079
+    },
+    "result": null
+  },
+  "b7cfd6b3b43668980874ccc787032ae2": {
+    "league": "soccer_brazil_campeonato",
+    "start": "2026-12-03T00:30:00Z",
+    "home": "Flamengo",
+    "away": "Chapecoense",
+    "h2h": {
+      "away": 0.046,
+      "home": 0.8832,
+      "draw": 0.0708
+    },
+    "tot": {
+      "point": 4.25,
+      "over": 0.4841
+    },
+    "result": null
+  },
+  "2feedbf9bb8b37087910d1a2b6037955": {
+    "league": "soccer_brazil_campeonato",
+    "start": "2026-12-03T00:30:00Z",
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "h2h": {
+      "away": 0.3073,
+      "home": 0.44,
+      "draw": 0.2526
+    },
+    "tot": {
+      "point": 2.75,
+      "over": 0.5252
     },
     "result": null
   }
