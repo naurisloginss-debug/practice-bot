@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-29@21",
-  "credits_left": 15253,
+  "credits_left": 15248,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -30,7 +30,7 @@
     "soccer_efl_champ": "2026-11-29T15:00:57Z",
     "soccer_germany_bundesliga2": "2026-11-29T15:30:46Z",
     "soccer_france_ligue_one": "2026-11-29T17:00:57Z",
-    "soccer_spain_segunda_division": "2026-11-29T16:00:55Z",
+    "soccer_spain_segunda_division": "2026-11-29T22:01:00Z",
     "americanfootball_nfl": "2026-11-29T21:00:55Z",
     "soccer_italy_serie_b": "2026-11-29T17:00:57Z",
     "basketball_nba": "2026-11-29T07:15:32Z",
@@ -40,7 +40,7 @@
     "basketball_nbl": "2026-11-15T13:15:30Z",
     "soccer_england_league2": "2026-11-28T21:45:32Z",
     "soccer_england_league1": "2026-11-28T21:45:32Z",
-    "soccer_brazil_campeonato": "2026-11-29T03:00:56Z",
+    "soccer_brazil_campeonato": "2026-11-29T22:01:00Z",
     "americanfootball_cfl": "2026-11-16T08:01:11Z",
     "soccer_usa_mls": "2026-11-29T08:45:32Z",
     "soccer_australia_aleague": "2026-11-28T11:45:35Z",
@@ -51,18 +51,6 @@
     "soccer_germany_bundesliga": "2026-11-29T17:30:46Z"
   },
   "log": [
-    {
-      "t": "2026-11-29T19:30:47Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T19:45:33Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +4.1%. 15% more curious."
-    },
-    {
-      "t": "2026-11-29T19:45:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
     {
       "t": "2026-11-29T19:45:33Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
@@ -170,6 +158,18 @@
     {
       "t": "2026-11-29T21:45:33Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-2.1% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "Results:\n- Won +5.24: Santos (Winner) in Vitoria vs Santos (Vitoria 2 - 3 Santos)\n- Lost -1.15: Coritiba (Winner) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Lost -14.96: Under 2.5 (Total) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Won +2.46: Under 2.5 (Total) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)\n- Won +13.21: Draw (Winner) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)"
     }
   ],
   "levels": {
@@ -3222,12 +3222,6 @@
         "on": 0.0183,
         "off": 0.0103,
         "bets": 27
-      },
-      "explorer": {
-        "since": "2026-11-29T21:45:33Z",
-        "on": 0.0061,
-        "off": 0.0158,
-        "bets": 3
       }
     },
     "quant": {
@@ -3248,12 +3242,6 @@
         "on": 0.0554,
         "off": 0.0147,
         "bets": 26
-      },
-      "underdog": {
-        "since": "2026-11-29T21:45:33Z",
-        "on": 0.0035,
-        "off": 0.0265,
-        "bets": 12
       }
     },
     "shark": {

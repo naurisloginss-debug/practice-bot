@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:45:33Z",
+  "updated": "2026-11-29T22:01:00Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -31,7 +31,7 @@
       "lizard": {
         "iq": 148,
         "iq_gain": 23,
-        "streak": 0,
+        "streak": 1,
         "best_streak": 8,
         "achievements": [
           {
@@ -142,12 +142,12 @@
           {
             "text": "Bets checked against the market",
             "target": 37,
-            "now": 101
+            "now": 102
           },
           {
             "text": "Beat the market on",
             "target": 69,
-            "now": 62,
+            "now": 63,
             "unit": "%",
             "pending": false
           }
@@ -509,8 +509,8 @@
           "cautious": 0.0204,
           "beat": 0.6667,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 35.26
+          "traits": 3,
+          "score": 33.26
         },
         {
           "who": "shark",
@@ -527,14 +527,14 @@
         {
           "who": "lizard",
           "eligible": true,
-          "measured": 86,
+          "measured": 87,
           "need": 0,
-          "clv": 0.015,
-          "cautious": 0.0069,
-          "beat": 0.6512,
+          "clv": 0.0151,
+          "cautious": 0.007,
+          "beat": 0.6552,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.72
+          "traits": 3,
+          "score": 18.94
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15253,
+  "credits_left": 15248,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -590,7 +590,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 432.51,
+      "fund": 437.31,
       "lessons": [
         {
           "kind": "avoid",
@@ -625,7 +625,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+1.5% vs the market, beat it on 60% of 75 bets"
+          "detail": "+1.5% vs the market, beat it on 61% of 76 bets"
         },
         {
           "kind": "favour",
@@ -639,16 +639,16 @@
         }
       ],
       "bets": 185,
-      "open": 21,
-      "won": 50,
-      "lost": 114,
-      "staked": 582.8,
-      "profit": -67.49,
-      "roi": -0.1158,
+      "open": 16,
+      "won": 53,
+      "lost": 116,
+      "staked": 610.47,
+      "profit": -62.69,
+      "roi": -0.1027,
       "avg_edge": 0.0318,
       "avg_clv": 0.0143,
-      "beat_close": 0.6353,
-      "clv_count": 170,
+      "beat_close": 0.6374,
+      "clv_count": 171,
       "history": [
         {
           "t": "2026-11-04T12:49:24Z",
@@ -1309,6 +1309,26 @@
         {
           "t": "2026-11-29T17:30:46Z",
           "fund": 432.51
+        },
+        {
+          "t": "2026-11-29T22:01:00Z",
+          "fund": 437.75
+        },
+        {
+          "t": "2026-11-29T22:01:00Z",
+          "fund": 440.21
+        },
+        {
+          "t": "2026-11-29T22:01:00Z",
+          "fund": 439.06
+        },
+        {
+          "t": "2026-11-29T22:01:00Z",
+          "fund": 452.27
+        },
+        {
+          "t": "2026-11-29T22:01:00Z",
+          "fund": 437.31
         }
       ],
       "by_league": [
@@ -1378,17 +1398,17 @@
         {
           "name": "Brasileirão (Brazil)",
           "bets": 15,
-          "profit": -6.31,
-          "roi": -0.2078,
-          "avg_clv": 0.0146,
-          "beat_close": 0.7143,
-          "clv_count": 14
+          "profit": -17.18,
+          "roi": -0.3414,
+          "avg_clv": 0.0149,
+          "beat_close": 0.7333,
+          "clv_count": 15
         },
         {
           "name": "La Liga 2 (Spain 2)",
           "bets": 19,
-          "profit": 3.01,
-          "roi": 0.0682,
+          "profit": 18.68,
+          "roi": 0.3601,
           "avg_clv": 0.0138,
           "beat_close": 0.7222,
           "clv_count": 18
@@ -1452,8 +1472,8 @@
         {
           "name": "Total",
           "bets": 29,
-          "profit": 2.19,
-          "roi": 0.0167,
+          "profit": -10.31,
+          "roi": -0.0695,
           "avg_clv": 0.0253,
           "beat_close": 0.7727,
           "clv_count": 22
@@ -1461,22 +1481,22 @@
         {
           "name": "Winner",
           "bets": 148,
-          "profit": -69.7,
-          "roi": -0.1738,
+          "profit": -52.4,
+          "roi": -0.1273,
           "avg_clv": 0.0119,
-          "beat_close": 0.6014,
-          "clv_count": 143
+          "beat_close": 0.6042,
+          "clv_count": 144
         }
       ],
       "by_sport": [
         {
           "name": "Football",
           "bets": 185,
-          "profit": -67.49,
-          "roi": -0.1158,
+          "profit": -62.69,
+          "roi": -0.1027,
           "avg_clv": 0.0143,
-          "beat_close": 0.6353,
-          "clv_count": 170
+          "beat_close": 0.6374,
+          "clv_count": 171
         }
       ],
       "gut": {
@@ -1493,8 +1513,8 @@
       "wild": {
         "bets": 19,
         "won": 1,
-        "lost": 14,
-        "profit": -9.47,
+        "lost": 15,
+        "profit": -10.62,
         "best": 7.5,
         "avg_clv": 0.0407,
         "appetite": 0.65
@@ -1607,9 +1627,9 @@
         "badge": "⚡",
         "stake": 1.15,
         "perk": "Stakes +15%. Consistently beats the market.",
-        "measured": 86,
-        "clv": 0.015,
-        "beat": 0.6512,
+        "measured": 87,
+        "clv": 0.0151,
+        "beat": 0.6552,
         "cold": false,
         "next": {
           "title": "Mastermind",
@@ -1619,12 +1639,12 @@
             {
               "text": "100 measured bets",
               "done": false,
-              "now": "86"
+              "now": "87"
             },
             {
               "text": "beat the market on 57%+",
               "done": true,
-              "now": "65%"
+              "now": "66%"
             },
             {
               "text": "average price +1.5%+ vs market",
@@ -1632,7 +1652,7 @@
               "now": "+1.5%"
             }
           ],
-          "progress": 0.86
+          "progress": 0.87
         }
       },
       "explorer": {
@@ -1647,7 +1667,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1800,17 +1820,6 @@
           "on": 0.0183,
           "off": 0.0103,
           "bets": 27
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-29T21:45:33Z",
-          "on": 0.0061,
-          "off": 0.0158,
-          "bets": 3
         }
       ],
       "self_rules": {
@@ -2016,7 +2025,7 @@
         ],
         "rules": 0,
         "studied": 404,
-        "resolved": 354
+        "resolved": 359
       }
     },
     "quant": {
@@ -2034,7 +2043,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3171,17 +3180,6 @@
           "on": 0.0554,
           "off": 0.0147,
           "bets": 26
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-29T21:45:33Z",
-          "on": 0.0035,
-          "off": 0.0265,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -5392,8 +5390,8 @@
       "edge": 0.0246,
       "stake": 7.81,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.503,
+      "clv": 0.0189,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6086,12 +6084,12 @@
       "fair_odds": 2.308,
       "edge": 0.0226,
       "stake": 3.85,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.343,
       "clv": 0.0074,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 5.24,
+      "score": "Vitoria 2 - 3 Santos",
+      "settled_at": "2026-11-29T22:01:00Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Santos at 43.3%. That makes the fair price 2.31.",
         "GTbets pays 2.36. That is +2.3% above fair. My bar is +2.0%.",
@@ -6163,12 +6161,12 @@
       "fair_odds": 4.365,
       "edge": 0.0598,
       "stake": 1.15,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 4.622,
       "clv": 0.0009,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -1.15,
+      "score": "Coritiba 2 - 2 Flamengo",
+      "settled_at": "2026-11-29T22:01:00Z",
       "thoughts": [
         "Wild one: Coritiba at 4.70. The market gives it 23%.",
         "Feeling sharp after beating the market 3 times in a row.",
@@ -6200,12 +6198,12 @@
       "fair_odds": 2.086,
       "edge": 0.0304,
       "stake": 14.96,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 1.974,
       "clv": 0.089,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -14.96,
+      "score": "Coritiba 2 - 2 Flamengo",
+      "settled_at": "2026-11-29T22:01:00Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 2.5 at 47.9%. That makes the fair price 2.09.",
         "BetAnything pays 2.15. That is +3.0% above fair. My bar is +2.0%.",
@@ -7022,12 +7020,12 @@
       "fair_odds": 2.043,
       "edge": 0.0085,
       "stake": 2.32,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.926,
       "clv": 0.0697,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 2.46,
+      "score": "Mallorca 0 - 0 CD Castellón",
+      "settled_at": "2026-11-29T22:01:00Z",
       "thoughts": [
         "🧭 Exploring. I've only made 0 bets like this (La Liga 2 (Spain 2) total bets at middle odds).",
         "Under 2.5 at 2.06 is +0.85% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -7058,12 +7056,12 @@
       "fair_odds": 3.36,
       "edge": 0.0269,
       "stake": 5.39,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 3.473,
       "clv": -0.0066,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 13.21,
+      "score": "Mallorca 0 - 0 CD Castellón",
+      "settled_at": "2026-11-29T22:01:00Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Draw at 29.8%. That makes the fair price 3.36.",
         "Unibet (SE) pays 3.45. That is +2.7% above fair. My bar is +2.0%.",
@@ -12314,18 +12312,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T19:30:47Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T19:45:33Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +4.1%. 15% more curious."
-    },
-    {
-      "t": "2026-11-29T19:45:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T19:45:33Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
@@ -12432,6 +12418,18 @@
     {
       "t": "2026-11-29T21:45:33Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-2.1% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T22:01:00Z",
+      "text": "Results:\n- Won +5.24: Santos (Winner) in Vitoria vs Santos (Vitoria 2 - 3 Santos)\n- Lost -1.15: Coritiba (Winner) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Lost -14.96: Under 2.5 (Total) in Coritiba vs Flamengo (Coritiba 2 - 2 Flamengo)\n- Won +2.46: Under 2.5 (Total) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)\n- Won +13.21: Draw (Winner) in Mallorca vs CD Castellón (Mallorca 0 - 0 CD Castellón)"
     }
   ]
 }
