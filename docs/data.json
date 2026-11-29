@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:00:54Z",
+  "updated": "2026-11-29T20:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -16,7 +16,7 @@
     "talk": [
       {
         "who": "quant",
-        "text": "The data put me first. The Lizard, check your model. 5 days until selection. Regression to the mean is coming for the leader."
+        "text": "The data put me first. The Lizard, check your model. The data says I'm the one going live. 5 days to prove it."
       },
       {
         "who": "lizard",
@@ -24,7 +24,7 @@
       },
       {
         "who": "shark",
-        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money. Smell that? It's me."
+        "text": "I smell The Quant's lead from here. Closing in. Only one of us gets real money, in 5 days. And I'm hungry."
       }
     ],
     "chars": {
@@ -501,6 +501,18 @@
       "min_bets": 30,
       "rows": [
         {
+          "who": "quant",
+          "eligible": true,
+          "measured": 98,
+          "need": 0,
+          "clv": 0.0256,
+          "cautious": 0.0186,
+          "beat": 0.6531,
+          "challenges": 0.706,
+          "traits": 4,
+          "score": 33.16
+        },
+        {
           "who": "shark",
           "eligible": true,
           "measured": 58,
@@ -513,18 +525,6 @@
           "score": 32.13
         },
         {
-          "who": "quant",
-          "eligible": true,
-          "measured": 98,
-          "need": 0,
-          "clv": 0.0256,
-          "cautious": 0.0186,
-          "beat": 0.6531,
-          "challenges": 0.706,
-          "traits": 3,
-          "score": 31.16
-        },
-        {
           "who": "lizard",
           "eligible": true,
           "measured": 85,
@@ -533,16 +533,16 @@
           "cautious": 0.0067,
           "beat": 0.6471,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.42
+          "traits": 4,
+          "score": 20.42
         }
       ],
       "ranking": [
-        "shark",
         "quant",
+        "shark",
         "lizard"
       ],
-      "leader": "shark"
+      "leader": "quant"
     }
   },
   "credits_left": 15300,
@@ -1642,7 +1642,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 44,
         "scout_clv": 0.0071,
         "scout_measured": 37
@@ -1795,6 +1795,17 @@
           "on": 0.0183,
           "off": 0.0109,
           "bets": 27
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-29T20:15:33Z",
+          "on": 0.0412,
+          "off": 0.0158,
+          "bets": 2
         }
       ],
       "self_rules": {
@@ -2018,7 +2029,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          3.5
         ],
         "stop_below": 100
       },
@@ -3150,7 +3161,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0201,
+          "off": 0.0192,
           "bets": 24
         },
         {
@@ -3161,7 +3172,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0215,
+          "off": 0.0207,
           "bets": 17
         },
         {
@@ -3171,9 +3182,20 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.0584,
+          "on": 0.0531,
           "off": 0.0147,
-          "bets": 21
+          "bets": 22
+        },
+        {
+          "id": "discipline",
+          "emoji": "🧘",
+          "title": "Disciplined",
+          "effect": "Avoids odds above 3.5.",
+          "from": "Discipline day",
+          "since": "2026-11-29T20:15:33Z",
+          "on": 0.0391,
+          "off": 0.0224,
+          "bets": 3
         }
       ],
       "self_rules": {
@@ -12298,18 +12320,6 @@
   "log": [
     {
       "t": "2026-11-29T17:30:46Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T17:30:46Z",
-      "text": "Results:\n- Lost -2.36: RB Leipzig (Winner) in SC Freiburg vs RB Leipzig (SC Freiburg 2 - 2 RB Leipzig)"
-    },
-    {
-      "t": "2026-11-29T17:30:46Z",
-      "text": "🏅 🦈 The Shark unlocked 🔥 On Fire: Beat the market 5 bets in a row."
-    },
-    {
-      "t": "2026-11-29T17:30:46Z",
       "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
     },
     {
@@ -12415,6 +12425,18 @@
     {
       "t": "2026-11-29T20:00:54Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (5 days to selection)."
+    },
+    {
+      "t": "2026-11-29T20:15:33Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +4.1%. 15% more curious."
+    },
+    {
+      "t": "2026-11-29T20:15:33Z",
+      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T20:15:33Z",
+      "text": "🏁 🧮 The Quant now leads the race to go live (5 days to selection)."
     }
   ]
 }
