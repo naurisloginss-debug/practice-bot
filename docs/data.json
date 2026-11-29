@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:15:32Z",
+  "updated": "2026-11-29T19:30:47Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -29,9 +29,9 @@
     ],
     "chars": {
       "lizard": {
-        "iq": 145,
-        "iq_gain": 20,
-        "streak": 3,
+        "iq": 146,
+        "iq_gain": 21,
+        "streak": 5,
         "best_streak": 8,
         "achievements": [
           {
@@ -142,17 +142,17 @@
           {
             "text": "Bets checked against the market",
             "target": 37,
-            "now": 96
+            "now": 98
           },
           {
             "text": "Beat the market on",
             "target": 69,
-            "now": 61,
+            "now": 62,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 227,
+        "score": 228,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -211,8 +211,8 @@
         ]
       },
       "quant": {
-        "iq": 156,
-        "iq_gain": 13,
+        "iq": 155,
+        "iq_gain": 12,
         "streak": 0,
         "best_streak": 9,
         "achievements": [
@@ -324,17 +324,17 @@
           {
             "text": "Bets checked against the market",
             "target": 49,
-            "now": 81
+            "now": 82
           },
           {
             "text": "Beat the market on",
             "target": 55,
-            "now": 68,
+            "now": 67,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 257,
+        "score": 256,
         "trophies": [
           {
             "kind": "grower",
@@ -533,8 +533,8 @@
           "cautious": 0.0067,
           "beat": 0.6471,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.42
+          "traits": 3,
+          "score": 18.42
         }
       ],
       "ranking": [
@@ -545,7 +545,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15305,
+  "credits_left": 15301,
   "last_scan": "2026-11-29@17",
   "strategies": {
     "lizard": {
@@ -641,9 +641,9 @@
       "profit": -67.49,
       "roi": -0.1158,
       "avg_edge": 0.0318,
-      "avg_clv": 0.0135,
-      "beat_close": 0.6303,
-      "clv_count": 165,
+      "avg_clv": 0.0147,
+      "beat_close": 0.6347,
+      "clv_count": 167,
       "history": [
         {
           "t": "2026-11-04T12:49:24Z",
@@ -1308,6 +1308,15 @@
       ],
       "by_league": [
         {
+          "name": "Primera División (Argentina)",
+          "bets": 5,
+          "profit": -11.32,
+          "roi": -1.0,
+          "avg_clv": 0.0617,
+          "beat_close": 0.75,
+          "clv_count": 4
+        },
+        {
           "name": "Bundesliga - Germany",
           "bets": 7,
           "profit": -3.46,
@@ -1324,15 +1333,6 @@
           "avg_clv": 0.043,
           "beat_close": 0.7692,
           "clv_count": 13
-        },
-        {
-          "name": "Primera División (Argentina)",
-          "bets": 5,
-          "profit": -11.32,
-          "roi": -1.0,
-          "avg_clv": 0.0393,
-          "beat_close": 0.6667,
-          "clv_count": 3
         },
         {
           "name": "2. Bundesliga",
@@ -1380,6 +1380,15 @@
           "clv_count": 11
         },
         {
+          "name": "La Liga 2 (Spain 2)",
+          "bets": 19,
+          "profit": 3.01,
+          "roi": 0.0682,
+          "avg_clv": 0.0138,
+          "beat_close": 0.7222,
+          "clv_count": 18
+        },
+        {
           "name": "Championship (England 2)",
           "bets": 32,
           "profit": -17.47,
@@ -1387,15 +1396,6 @@
           "avg_clv": 0.01,
           "beat_close": 0.5938,
           "clv_count": 32
-        },
-        {
-          "name": "La Liga 2 (Spain 2)",
-          "bets": 19,
-          "profit": 3.01,
-          "roi": 0.0682,
-          "avg_clv": 0.0089,
-          "beat_close": 0.7059,
-          "clv_count": 17
         },
         {
           "name": "Serie B (Italy 2)",
@@ -1458,9 +1458,9 @@
           "bets": 148,
           "profit": -69.7,
           "roi": -0.1738,
-          "avg_clv": 0.0109,
-          "beat_close": 0.5942,
-          "clv_count": 138
+          "avg_clv": 0.0123,
+          "beat_close": 0.6,
+          "clv_count": 140
         }
       ],
       "by_sport": [
@@ -1469,9 +1469,9 @@
           "bets": 185,
           "profit": -67.49,
           "roi": -0.1158,
-          "avg_clv": 0.0135,
-          "beat_close": 0.6303,
-          "clv_count": 165
+          "avg_clv": 0.0147,
+          "beat_close": 0.6347,
+          "clv_count": 167
         }
       ],
       "gut": {
@@ -1491,7 +1491,7 @@
         "lost": 14,
         "profit": -9.47,
         "best": 7.5,
-        "avg_clv": 0.0374,
+        "avg_clv": 0.0407,
         "appetite": 0.65
       },
       "pounce": {
@@ -1499,12 +1499,33 @@
         "won": 1,
         "lost": 6,
         "profit": -6.5,
-        "avg_clv": 0.0915,
-        "measured": 7
+        "avg_clv": 0.0962,
+        "measured": 8
       },
       "reading": {
-        "week": 63,
+        "week": 109,
         "latest": [
+          {
+            "t": "2026-11-29T17:58:44Z",
+            "title": "Bayern keeper Neuer to retire at end of season",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T17:18:09Z",
+            "title": "Raspadori joins Atalanta injury list for trip to Lecce",
+            "link": "https://football-italia.net/raspadori-joins-atalanta-injury-list-lecce/",
+            "source": "football-italia.net",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T16:48:06Z",
+            "title": "Rose delights in 'remarkable' Bournemouth winning run",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": 1
+          },
           {
             "t": "2026-11-29T15:56:59Z",
             "title": "Serie A official line-ups: Roma vs. Monza",
@@ -1523,27 +1544,6 @@
             "t": "2026-11-29T11:54:40Z",
             "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
             "link": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T22:10:58Z",
-            "title": "Lautaro Martinez: ‘I had a serious injury, Inter must prove strength every day’",
-            "link": "https://football-italia.net/lautaro-martinez-i-had-a-serious-injury-inter/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T10:07:21Z",
-            "title": "Does another derby moment beckon for Williams?",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c61wr845l1e0o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-26T17:12:45Z",
-            "title": "Germany's Freigang given 16-month ban over drugs test issues",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
           }
@@ -1642,7 +1642,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 44,
         "scout_clv": 0.0071,
         "scout_measured": 37
@@ -1795,17 +1795,6 @@
           "on": 0.0183,
           "off": 0.0109,
           "bets": 27
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-29T19:15:32Z",
-          "on": 0.0412,
-          "off": 0.0158,
-          "bets": 2
         }
       ],
       "self_rules": {
@@ -1815,8 +1804,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 145,
-        "iq_week": 20,
+        "iq": 146,
+        "iq_week": 21,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -1920,7 +1909,7 @@
           },
           {
             "d": "2026-11-29",
-            "iq": 145
+            "iq": 146
           }
         ],
         "facts": [
@@ -2029,7 +2018,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -2090,9 +2079,9 @@
       "profit": -39.86,
       "roi": -0.0385,
       "avg_edge": 0.0297,
-      "avg_clv": 0.0225,
-      "beat_close": 0.5935,
-      "clv_count": 155,
+      "avg_clv": 0.0223,
+      "beat_close": 0.5897,
+      "clv_count": 156,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -2813,9 +2802,9 @@
           "bets": 126,
           "profit": 6.28,
           "roi": 0.0078,
-          "avg_clv": 0.0248,
-          "beat_close": 0.602,
-          "clv_count": 98
+          "avg_clv": 0.0245,
+          "beat_close": 0.596,
+          "clv_count": 99
         },
         {
           "name": "NBA",
@@ -2842,9 +2831,9 @@
           "bets": 150,
           "profit": -37.98,
           "roi": -0.0731,
-          "avg_clv": 0.027,
-          "beat_close": 0.6204,
-          "clv_count": 137
+          "avg_clv": 0.0268,
+          "beat_close": 0.6159,
+          "clv_count": 138
         },
         {
           "name": "Spread",
@@ -2871,9 +2860,9 @@
           "bets": 196,
           "profit": -39.86,
           "roi": -0.0385,
-          "avg_clv": 0.0225,
-          "beat_close": 0.5935,
-          "clv_count": 155
+          "avg_clv": 0.0223,
+          "beat_close": 0.5897,
+          "clv_count": 156
         }
       ],
       "gut": {
@@ -2893,7 +2882,7 @@
         "lost": 10,
         "profit": -0.94,
         "best": 5.3,
-        "avg_clv": 0.015,
+        "avg_clv": 0.0132,
         "appetite": 0.55
       },
       "pounce": {
@@ -2905,8 +2894,22 @@
         "measured": 1
       },
       "reading": {
-        "week": 85,
+        "week": 41,
         "latest": [
+          {
+            "t": "2026-11-29T19:00:00Z",
+            "title": "Week 7 Fantasy Basketball Week Ahead: NBA Cup group stage concludes; Reaves and Harper return",
+            "link": "https://sports.yahoo.com/fantasy/articles/week-7-fantasy-basketball-week-190000523.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T15:00:00Z",
+            "title": "Winners & Sinners, Week 6: Youth Rises",
+            "link": "https://sports.yahoo.com/nba/articles/winners-sinners-week-6-youth-150000221.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-11-29T03:00:00Z",
             "title": "These 3 players can fix 3 key problems the Warriors have",
@@ -2922,31 +2925,10 @@
             "tone": 1
           },
           {
-            "t": "2026-11-29T02:00:00Z",
-            "title": "Cavs vs. Heat: Preview, how to watch, odds, and injury report",
-            "link": "https://sports.yahoo.com/nba/articles/cavs-vs-heat-preview-watch-020000533.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-28T23:28:42Z",
-            "title": "Barrett to miss fifth consecutive game vs. Nuggets",
-            "link": "https://sports.yahoo.com/nba/articles/barrett-miss-fifth-consecutive-game-232842380.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-28T21:08:17Z",
-            "title": "Austin Reaves shakes off rust in return to Lakers’ lineup vs Spurs",
-            "link": "https://sports.yahoo.com/nba/articles/austin-reaves-shakes-off-rust-210817469.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-28T18:58:45Z",
-            "title": "Knicks udpate Miles McBride’s injury in concerning development",
-            "link": "https://sports.yahoo.com/nba/articles/knicks-udpate-miles-mcbride-injury-185845345.html",
-            "source": "sports.yahoo.com",
+            "t": "2026-11-28T13:58:31Z",
+            "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
+            "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/",
+            "source": "www.cbssports.com",
             "tone": -1
           }
         ]
@@ -3194,15 +3176,15 @@
           "bets": 21
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-29T19:15:32Z",
-          "on": 0.0391,
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-29T19:30:47Z",
+          "on": 0.0399,
           "off": 0.0232,
-          "bets": 3
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -3212,8 +3194,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 156,
-        "iq_week": 24,
+        "iq": 155,
+        "iq_week": 23,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3317,7 +3299,7 @@
           },
           {
             "d": "2026-11-29",
-            "iq": 156
+            "iq": 155
           }
         ],
         "facts": [
@@ -4134,47 +4116,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 452,
+        "week": 450,
         "latest": [
           {
-            "t": "2026-11-29T15:22:38Z",
-            "title": "Sunday Patriots Notes: Drake Maye staying engaged despite injury",
-            "link": "https://sports.yahoo.com/nfl/articles/sunday-patriots-notes-drake-maye-152238629.html",
+            "t": "2026-11-29T19:00:00Z",
+            "title": "UCLA Loses to USC 45-10 in Regular Season Finale",
+            "link": "https://sports.yahoo.com/college-football/articles/ucla-loses-usc-45-10-190000493.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T15:00:00Z",
-            "title": "Jackson Powers-Johnson to injured reserve amid several roster moves",
-            "link": "https://sports.yahoo.com/nfl/articles/jackson-powers-johnson-injured-amid-150000227.html",
+            "t": "2026-11-29T18:53:35Z",
+            "title": "LSU football remains unranked in US LBM Coaches Poll",
+            "link": "https://sports.yahoo.com/college-football/articles/lsu-football-remains-unranked-us-185335724.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T18:52:55Z",
+            "title": "BREAKING: Luke Fickell to return as HC in 2027",
+            "link": "https://sports.yahoo.com/college-football/articles/breaking-luke-fickell-return-hc-185255187.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-29T18:16:28Z",
+            "title": "A.J. Brown to injured reserve again: Patriots join list of bad trades for aging receivers",
+            "link": "https://www.cbssports.com/nfl/news/a-j-brown-injured-reserve-patriots-pro-bowl-wr-latest-whiff-aging-receiver-bad-trade/",
+            "source": "www.cbssports.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T18:00:34Z",
+            "title": "Baker Mayfield Reveals Why He Walked Away From Texas Tech For Oklahoma",
+            "link": "https://sports.yahoo.com/college-football/articles/baker-mayfield-reveals-why-walked-180034972.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-29T14:00:00Z",
-            "title": "Week 12 NFL live updates, injury news, schedule: Jaguars&#39; Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns",
-            "link": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-12-schedule-inactives-highlights-stats-where-to-watch-140000921.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T12:40:00Z",
-            "title": "‘Put up or shut up’ – Deion Sanders given stern warning amid Colorado future doubt",
-            "link": "https://sports.yahoo.com/college-football/articles/put-shut-deion-sanders-given-124000618.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T12:08:21Z",
-            "title": "Who is DJ Uiagalelei? The Chargers starting quarterback with Justin Herbert out",
-            "link": "https://sports.yahoo.com/nfl/articles/dj-uiagalelei-chargers-starting-quarterback-120821162.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T11:55:17Z",
-            "title": "Dabo Swinney sends pointed message about CFP rankings after Clemson’s walk-off win over South Carolina",
-            "link": "https://sports.yahoo.com/college-football/articles/dabo-swinney-sends-pointed-message-115517582.html",
+            "t": "2026-11-29T17:39:44Z",
+            "title": "Josh Jacobs has a chance to play in Week 13",
+            "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-chance-play-week-173944314.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -5794,8 +5776,8 @@
       "edge": 0.1406,
       "stake": 2.04,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 7.953,
+      "clv": 0.1291,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5833,8 +5815,8 @@
       "edge": 0.0789,
       "stake": 1.15,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 5.736,
+      "clv": 0.097,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -5871,8 +5853,8 @@
       "edge": 0.0033,
       "stake": 1.14,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 8.145,
+      "clv": -0.0068,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -12326,18 +12308,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T16:30:46Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T16:30:46Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T16:45:38Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-29T16:45:38Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
@@ -12444,6 +12414,18 @@
     {
       "t": "2026-11-29T19:15:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-11-29@17",
-  "credits_left": 15305,
+  "credits_left": 15301,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -51,18 +51,6 @@
     "soccer_germany_bundesliga": "2026-11-29T17:30:46Z"
   },
   "log": [
-    {
-      "t": "2026-11-29T16:30:46Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T16:30:46Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-29T16:45:38Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
     {
       "t": "2026-11-29T16:45:38Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
@@ -170,6 +158,18 @@
     {
       "t": "2026-11-29T19:15:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-29T19:30:47Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ],
   "levels": {
@@ -410,7 +410,7 @@
       },
       {
         "d": "2026-11-29",
-        "iq": 145
+        "iq": 146
       }
     ],
     "quant": [
@@ -516,7 +516,7 @@
       },
       {
         "d": "2026-11-29",
-        "iq": 156
+        "iq": 155
       }
     ],
     "shark": [
@@ -2420,20 +2420,20 @@
     }
   },
   "skip_note": "2026-11-06@8",
-  "news_at": "2026-11-29T16:15:34Z",
+  "news_at": "2026-11-29T19:30:47Z",
   "feed_status": {
     "https://www.espn.com/espn/rss/nba/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-29T16:15:34Z",
-    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-29T16:15:34Z",
+    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-29T19:30:47Z",
+    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-29T19:30:47Z",
     "https://www.espn.com/espn/rss/nfl/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
     "https://www.espn.com/espn/rss/ncf/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-29T16:15:34Z",
-    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-29T16:15:34Z",
-    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-29T16:15:34Z",
-    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-29T16:15:34Z",
-    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-29T16:15:34Z",
-    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-29T16:15:34Z",
-    "https://football-italia.net/feed/": "ok 2026-11-29T16:15:34Z"
+    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-29T19:30:47Z",
+    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-29T19:30:47Z",
+    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-29T19:30:47Z",
+    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-29T19:30:47Z",
+    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-29T19:30:47Z",
+    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-29T19:30:47Z",
+    "https://football-italia.net/feed/": "ok 2026-11-29T19:30:47Z"
   },
   "exploring": {
     "lizard": {
@@ -3221,12 +3221,6 @@
         "on": 0.0183,
         "off": 0.0109,
         "bets": 27
-      },
-      "explorer": {
-        "since": "2026-11-29T19:15:32Z",
-        "on": 0.0412,
-        "off": 0.0158,
-        "bets": 2
       }
     },
     "quant": {
@@ -3248,11 +3242,11 @@
         "off": 0.0147,
         "bets": 21
       },
-      "discipline": {
-        "since": "2026-11-29T19:15:32Z",
-        "on": 0.0391,
+      "sharp_eye": {
+        "since": "2026-11-29T19:30:47Z",
+        "on": 0.0399,
         "off": 0.0232,
-        "bets": 3
+        "bets": 11
       }
     },
     "shark": {
