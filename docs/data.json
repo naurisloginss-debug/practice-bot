@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:45:32Z",
+  "updated": "2026-11-30T11:00:57Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -12,7 +12,7 @@
       "lizard",
       "shark"
     ],
-    "grower": null,
+    "grower": "lizard",
     "talk": [
       {
         "who": "quant",
@@ -29,8 +29,8 @@
     ],
     "chars": {
       "lizard": {
-        "iq": 148,
-        "iq_gain": 0,
+        "iq": 149,
+        "iq_gain": 1,
         "streak": 0,
         "best_streak": 8,
         "achievements": [
@@ -152,7 +152,7 @@
             "pending": true
           }
         ],
-        "score": 230,
+        "score": 231,
         "trophies": [
           {
             "kind": "grower",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.09
+          "traits": 3,
+          "score": 18.09
         }
       ],
       "ranking": [
@@ -1613,8 +1613,15 @@
         "measured": 8
       },
       "reading": {
-        "week": 127,
+        "week": 138,
         "latest": [
+          {
+            "t": "2026-11-30T10:20:59Z",
+            "title": "Highway blocked as Fiorentina and Napoli ultras clash violently – video",
+            "link": "https://football-italia.net/highway-blocked-fiorentina-napoli-ultras-clash/",
+            "source": "football-italia.net",
+            "tone": 1
+          },
           {
             "t": "2026-11-29T21:16:24Z",
             "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
@@ -1649,13 +1656,6 @@
             "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": 1
-          },
-          {
-            "t": "2026-11-28T20:00:15Z",
-            "title": "Pochettino's Man Utd in crisis after Brentford battering",
-            "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": -1
           }
         ]
       },
@@ -1754,7 +1754,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,17 +1905,6 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-30T10:45:32Z",
-          "on": 0.0093,
-          "off": 0.0152,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -1925,8 +1914,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 148,
-        "iq_week": 23,
+        "iq": 149,
+        "iq_week": 24,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -2034,7 +2023,7 @@
           },
           {
             "d": "2026-11-30",
-            "iq": 148
+            "iq": 149
           }
         ],
         "facts": [
@@ -2143,7 +2132,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3107,7 +3096,7 @@
         "measured": 1
       },
       "reading": {
-        "week": 98,
+        "week": 101,
         "latest": [
           {
             "t": "2026-11-30T05:44:04Z",
@@ -3371,15 +3360,15 @@
           "bets": 31
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-30T10:45:32Z",
-          "on": 0.0391,
-          "off": 0.0239,
-          "bets": 3
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-30T11:00:57Z",
+          "on": 0.0399,
+          "off": 0.024,
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -4382,8 +4371,22 @@
         "measured": 6
       },
       "reading": {
-        "week": 375,
+        "week": 361,
         "latest": [
+          {
+            "t": "2026-11-30T09:58:24Z",
+            "title": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
+            "link": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-tua-tagovailoa-daniel-095824839.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T09:34:07Z",
+            "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
+            "link": "https://sports.yahoo.com/nfl/articles/report-deshaun-watson-hospitalized-browns-093407617.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-11-30T06:58:26Z",
             "title": "Deshaun Watson suffers significant leg injury late in Week 12 loss",
@@ -4409,20 +4412,6 @@
             "t": "2026-11-30T04:55:42Z",
             "title": "Could Browns sign Aaron Rodgers after Deshaun Watson injury?",
             "link": "https://sports.yahoo.com/nfl/articles/could-browns-sign-aaron-rodgers-045542529.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T04:49:48Z",
-            "title": "Cowboys, Colts caught in George Kittle crosshairs with hysterical 49ers trade jabs",
-            "link": "https://sports.yahoo.com/nfl/articles/cowboys-colts-caught-george-kittle-044948875.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T04:42:18Z",
-            "title": "Browns star Deshaun Watson carted off field after scary helmet-to-helmet hit in potential injury disaster",
-            "link": "https://sports.yahoo.com/nfl/articles/browns-star-deshaun-watson-carted-044218405.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12590,18 +12579,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T08:00:58Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-30T08:15:33Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
-      "t": "2026-11-30T08:15:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T08:15:33Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
@@ -12708,6 +12685,18 @@
     {
       "t": "2026-11-30T10:45:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-30T11:00:57Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T11:00:57Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T11:00:57Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }
