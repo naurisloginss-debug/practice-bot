@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:45:33Z",
+  "updated": "2026-11-30T14:00:58Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -12,7 +12,7 @@
       "lizard",
       "shark"
     ],
-    "grower": null,
+    "grower": "quant",
     "talk": [
       {
         "who": "quant",
@@ -29,8 +29,8 @@
     ],
     "chars": {
       "lizard": {
-        "iq": 149,
-        "iq_gain": 0,
+        "iq": 147,
+        "iq_gain": -2,
         "streak": 0,
         "best_streak": 8,
         "achievements": [
@@ -152,7 +152,7 @@
             "pending": true
           }
         ],
-        "score": 231,
+        "score": 229,
         "trophies": [
           {
             "kind": "grower",
@@ -220,8 +220,8 @@
         ]
       },
       "quant": {
-        "iq": 158,
-        "iq_gain": 0,
+        "iq": 159,
+        "iq_gain": 1,
         "streak": 0,
         "best_streak": 9,
         "achievements": [
@@ -343,7 +343,7 @@
             "pending": true
           }
         ],
-        "score": 264,
+        "score": 265,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.09
+          "traits": 3,
+          "score": 18.09
         }
       ],
       "ranking": [
@@ -1613,8 +1613,15 @@
         "measured": 8
       },
       "reading": {
-        "week": 138,
+        "week": 57,
         "latest": [
+          {
+            "t": "2026-11-30T13:35:18Z",
+            "title": "West Ham's Bowen could face lengthy injury lay-off",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
           {
             "t": "2026-11-30T10:20:59Z",
             "title": "Highway blocked as Fiorentina and Napoli ultras clash violently – video",
@@ -1623,39 +1630,18 @@
             "tone": 1
           },
           {
-            "t": "2026-11-29T21:16:24Z",
-            "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+            "t": "2026-11-28T10:07:21Z",
+            "title": "Does another derby moment beckon for Williams?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c61wr845l1e0o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": 1
           },
           {
-            "t": "2026-11-29T19:59:56Z",
-            "title": "Gasperini delivers Malen verdict after Roma thrash Monza",
-            "link": "https://football-italia.net/gasperini-delivers-malen-verdict-roma-monza/",
-            "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T17:58:44Z",
-            "title": "Bayern keeper Neuer to retire at end of season",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
+            "t": "2026-11-26T17:12:45Z",
+            "title": "Germany's Freigang given 16-month ban over drugs test issues",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqlym4rd3y52o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
-          },
-          {
-            "t": "2026-11-29T17:18:09Z",
-            "title": "Raspadori joins Atalanta injury list for trip to Lecce",
-            "link": "https://football-italia.net/raspadori-joins-atalanta-injury-list-lecce/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-29T16:48:06Z",
-            "title": "Rose delights in 'remarkable' Bournemouth winning run",
-            "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": 1
           }
         ]
       },
@@ -1754,7 +1740,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,17 +1891,6 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-30T13:45:33Z",
-          "on": 0.0093,
-          "off": 0.0152,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -1925,8 +1900,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 149,
-        "iq_week": 24,
+        "iq": 147,
+        "iq_week": 22,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -2034,7 +2009,7 @@
           },
           {
             "d": "2026-11-30",
-            "iq": 149
+            "iq": 147
           }
         ],
         "facts": [
@@ -2143,7 +2118,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3107,7 +3082,7 @@
         "measured": 1
       },
       "reading": {
-        "week": 101,
+        "week": 104,
         "latest": [
           {
             "t": "2026-11-30T05:44:04Z",
@@ -3371,15 +3346,15 @@
           "bets": 31
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-30T13:45:33Z",
-          "on": 0.0391,
-          "off": 0.0239,
-          "bets": 3
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-30T14:00:58Z",
+          "on": 0.0399,
+          "off": 0.024,
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -3389,8 +3364,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 158,
-        "iq_week": 15,
+        "iq": 159,
+        "iq_week": 16,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3498,7 +3473,7 @@
           },
           {
             "d": "2026-11-30",
-            "iq": 158
+            "iq": 159
           }
         ],
         "facts": [
@@ -4382,49 +4357,49 @@
         "measured": 6
       },
       "reading": {
-        "week": 361,
+        "week": 439,
         "latest": [
           {
-            "t": "2026-11-30T09:58:24Z",
-            "title": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
-            "link": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-tua-tagovailoa-daniel-095824839.html",
+            "t": "2026-11-30T13:43:05Z",
+            "title": "Browns' QB options after Deshaun Watson injury: Aaron Rodgers headlines list of available candidates",
+            "link": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-options-aaron-rodgers/",
+            "source": "www.cbssports.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T13:33:28Z",
+            "title": "Deshaun Watson injury update sounds grim as Browns’ playoff hopes fall on Shedeur Sanders",
+            "link": "https://sports.yahoo.com/nfl/articles/deshaun-watson-injury-sounds-grim-133328378.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T09:34:07Z",
-            "title": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
-            "link": "https://sports.yahoo.com/nfl/articles/report-deshaun-watson-hospitalized-browns-093407617.html",
+            "t": "2026-11-30T13:02:49Z",
+            "title": "Jaguars fear left tackle Walker Little will miss the rest of the season with knee injury",
+            "link": "https://sports.yahoo.com/nfl/articles/jaguars-fear-left-tackle-walker-130249658.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T06:58:26Z",
-            "title": "Deshaun Watson suffers significant leg injury late in Week 12 loss",
-            "link": "https://sports.yahoo.com/nfl/articles/deshaun-watson-suffers-significant-leg-065826847.html",
+            "t": "2026-11-30T12:59:52Z",
+            "title": "NFL news, live updates: Deshaun Watson suffers &#39;significant&#39; knee injury in Week 12, Shedeur Sanders next man up",
+            "link": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-12-125952417.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T06:18:53Z",
-            "title": "Auburn Moving Quickly on New Deal for Alex Golesh After Alabama Upset: Report",
-            "link": "https://sports.yahoo.com/college-football/articles/auburn-moving-quickly-deal-alex-061853348.html",
+            "t": "2026-11-30T12:55:58Z",
+            "title": "Walker Little Feared to Have Reported Season-Ending Injury",
+            "link": "https://sports.yahoo.com/nfl/articles/walker-little-feared-reported-season-125558436.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T12:47:31Z",
+            "title": "Cal recruits react after report says Tosh Lupoi won’t return following 4-8 debut season",
+            "link": "https://sports.yahoo.com/college-football/articles/cal-recruits-react-report-says-124731959.html",
             "source": "sports.yahoo.com",
             "tone": 1
-          },
-          {
-            "t": "2026-11-30T05:31:36Z",
-            "title": "T’Vondre Sweat’s return gives Jets run defense much-needed boost",
-            "link": "https://sports.yahoo.com/nfl/articles/t-vondre-sweat-return-gives-053136199.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T04:55:42Z",
-            "title": "Could Browns sign Aaron Rodgers after Deshaun Watson injury?",
-            "link": "https://sports.yahoo.com/nfl/articles/could-browns-sign-aaron-rodgers-045542529.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
           }
         ]
       },
@@ -12590,18 +12565,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T11:00:57Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T11:00:57Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-30T11:15:35Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
       "t": "2026-11-30T11:15:35Z",
       "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
     },
@@ -12708,6 +12671,18 @@
     {
       "t": "2026-11-30T13:45:33Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-30T14:00:58Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T14:00:58Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T14:00:58Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
     }
   ]
 }
