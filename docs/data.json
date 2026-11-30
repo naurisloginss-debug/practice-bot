@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:30:47Z",
+  "updated": "2026-11-30T21:45:34Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.09
+          "traits": 3,
+          "score": 18.09
         }
       ],
       "ranking": [
@@ -572,8 +572,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 14972,
-  "last_scan": "2026-11-30@20",
+  "credits_left": 14927,
+  "last_scan": "2026-11-30@21",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -1660,7 +1660,7 @@
         ]
       },
       "diary": {
-        "t": "2026-11-30T21:00:57Z",
+        "t": "2026-11-30T21:45:34Z",
         "mood": "Nothing worth the risk today. Patience is a weapon.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
         "looked": 59,
@@ -1754,7 +1754,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,17 +1905,6 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-30T21:30:47Z",
-          "on": 0.0093,
-          "off": 0.0152,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -2040,31 +2029,38 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2803,
+            "n": 2868,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in League Two (England 4).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2227,
+            "n": 2232,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
             "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2140,
+            "n": 2182,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2125,
+            "n": 2130,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
+          },
+          {
+            "conf": "solid",
+            "n": 1665,
+            "z": 0,
+            "text": "Unibet (NL) is the softest bookmaker in Brasileirão (Brazil).",
+            "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -2075,42 +2071,35 @@
           },
           {
             "conf": "solid",
-            "n": 1631,
-            "z": 0,
-            "text": "Unibet (NL) is the softest bookmaker in Brasileirão (Brazil).",
-            "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
-          },
-          {
-            "conf": "solid",
-            "n": 1487,
+            "n": 1490,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1223,
+            "n": 1226,
             "z": 0,
             "text": "1xBet is the softest bookmaker in Ligue 1 (France).",
             "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1110,
+            "n": 1116,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1086,
+            "n": 1095,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
             "detail": "beats fair by 2%+ on 12% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 656,
+            "n": 659,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
             "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
@@ -2143,7 +2132,7 @@
         "min_edge": 0.01,
         "odds": [
           1.6,
-          3.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3371,15 +3360,15 @@
           "bets": 31
         },
         {
-          "id": "discipline",
-          "emoji": "🧘",
-          "title": "Disciplined",
-          "effect": "Avoids odds above 3.5.",
-          "from": "Discipline day",
-          "since": "2026-11-30T21:30:47Z",
-          "on": 0.0391,
-          "off": 0.0239,
-          "bets": 3
+          "id": "sharp_eye",
+          "emoji": "🦅",
+          "title": "Sharp-eyed",
+          "effect": "Bets 15% more when the edge is +3% or bigger.",
+          "from": "Sharp eye",
+          "since": "2026-11-30T21:45:34Z",
+          "on": 0.0399,
+          "off": 0.024,
+          "bets": 11
         }
       ],
       "self_rules": {
@@ -3611,14 +3600,14 @@
           "detail": "+2.3% vs the market, beat it on 65% of 49 bets"
         }
       ],
-      "bets": 180,
-      "open": 15,
+      "bets": 181,
+      "open": 16,
       "won": 54,
       "lost": 110,
       "staked": 557.45,
       "profit": -63.66,
       "roi": -0.1142,
-      "avg_edge": 0.0303,
+      "avg_edge": 0.0302,
       "avg_clv": 0.0212,
       "beat_close": 0.5845,
       "clv_count": 142,
@@ -4305,7 +4294,7 @@
         },
         {
           "name": "College football (US)",
-          "bets": 118,
+          "bets": 119,
           "profit": -82.39,
           "roi": -0.2249,
           "avg_clv": 0.0189,
@@ -4316,7 +4305,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 138,
+          "bets": 139,
           "profit": -48.68,
           "roi": -0.118,
           "avg_clv": 0.0234,
@@ -4345,7 +4334,7 @@
       "by_sport": [
         {
           "name": "American football",
-          "bets": 180,
+          "bets": 181,
           "profit": -63.66,
           "roi": -0.1142,
           "avg_clv": 0.0212,
@@ -4354,7 +4343,7 @@
         }
       ],
       "gut": {
-        "bets": 29,
+        "bets": 30,
         "measured": 25,
         "avg_clv": 0.0184,
         "beat": 0.48,
@@ -4429,7 +4418,7 @@
         ]
       },
       "diary": {
-        "t": "2026-11-30T21:00:57Z",
+        "t": "2026-11-30T21:45:34Z",
         "mood": "Blood in the water. Getting in before the market moves.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 22,
@@ -4438,15 +4427,6 @@
         "scouts": 0,
         "passed": [
           {
-            "game": "Cleveland Browns vs Cincinnati Bengals",
-            "league": "NFL",
-            "pick": "Cleveland Browns",
-            "odds": 4.05,
-            "book": "Unibet (NL)",
-            "edge": 0.0047,
-            "reason": "Only +0.47% edge. I need +1.0% before I move."
-          },
-          {
             "game": "Atlanta Falcons vs Detroit Lions",
             "league": "NFL",
             "pick": "Detroit Lions -4.5",
@@ -4454,6 +4434,15 @@
             "book": "BetAnything",
             "edge": 0.004,
             "reason": "Only +0.40% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Chicago Bears vs Jacksonville Jaguars",
+            "league": "NFL",
+            "pick": "Under 48",
+            "odds": 1.92,
+            "book": "Coolbet",
+            "edge": 0.0022,
+            "reason": "Only +0.22% edge. I need +1.0% before I move."
           },
           {
             "game": "Denver Broncos vs Miami Dolphins",
@@ -4465,13 +4454,13 @@
             "reason": "Only +0.22% edge. I need +1.0% before I move."
           },
           {
-            "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
+            "game": "Georgia Bulldogs vs Texas Longhorns",
             "league": "College football (US)",
-            "pick": "Wake Forest Demon Deacons +3.5",
-            "odds": 1.95,
+            "pick": "Texas Longhorns",
+            "odds": 4.1,
             "book": "Everygame",
-            "edge": 0.0003,
-            "reason": "Only +0.03% edge. I need +1.0% before I move."
+            "edge": 0.0013,
+            "reason": "Only +0.13% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -4804,14 +4793,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 1932,
+            "n": 1936,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1734,
+            "n": 1758,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -5210,6 +5199,45 @@
         "I read 10 articles about Indiana Hoosiers lately (bad news for them): “Indiana football coach Curt Cignetti on Big Ten getting one CFP bid: &#39;It&#39;s kind of funny&#39;”",
         "I read 16 articles about UCLA Bruins lately (bad news for them): “Indiana football coach Curt Cignetti on Big Ten getting one CFP bid: &#39;It&#39;s kind of funny&#39;”",
         "My choice, tiny stake: 1.09 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
+      "id": "10779f897a0eba5e7c3d5805ba179cdf-shark-h2h-gut",
+      "strategy": "shark",
+      "placed_at": "2026-11-30T21:45:34Z",
+      "gut": true,
+      "league_key": "americanfootball_ncaaf",
+      "league": "College football (US)",
+      "sport": "American football",
+      "event_id": "10779f897a0eba5e7c3d5805ba179cdf",
+      "game": "Georgia Bulldogs vs Texas Longhorns",
+      "home": "Georgia Bulldogs",
+      "away": "Texas Longhorns",
+      "start": "2026-12-05T21:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Texas Longhorns",
+      "point": null,
+      "pick": "Texas Longhorns",
+      "book": "Everygame",
+      "book_key": "everygame",
+      "odds": 4.1,
+      "eff_odds": 4.1,
+      "fair_odds": 4.094,
+      "edge": 0.0013,
+      "stake": 2.18,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "I read that Georgia Bulldogs have trouble: “Fresno State’s loss to Oregon State leaves bowl bid in doubt”. The price on Texas Longhorns may not have caught up yet.",
+        "My rules say no. I smell it before I can prove it. Biting.",
+        "I read 12 articles about Georgia Bulldogs lately (bad news for them): “Georgia Soon Will Face Gunner Stockton Problem”",
+        "I read 12 articles about Texas Longhorns lately (nothing that changes much): “Final Big 12 football standings of the 2026 season”",
+        "A hunch gets a small stake: 2.18 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
       ]
     },
     {
@@ -12547,63 +12575,9 @@
         "I read 2 articles about Memphis Grizzlies lately (bad news for them): “Today's top games to watch, best bets, odds: Packers vs. Rams, Clippers vs. Grizzlies and more”",
         "Scout stake: 2.26 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "d4043fc3300abf156c6ace6e58e0cef7-lizard-h2h-gut",
-      "strategy": "lizard",
-      "placed_at": "2026-11-25T13:00:58Z",
-      "gut": true,
-      "league_key": "soccer_usa_mls",
-      "league": "MLS (USA)",
-      "sport": "Football",
-      "event_id": "d4043fc3300abf156c6ace6e58e0cef7",
-      "game": "Columbus Crew SC vs Inter Miami CF",
-      "home": "Columbus Crew SC",
-      "away": "Inter Miami CF",
-      "start": "2026-11-28T01:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Columbus Crew SC",
-      "point": null,
-      "pick": "Columbus Crew SC",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 2.75,
-      "eff_odds": 2.75,
-      "fair_odds": 2.723,
-      "edge": 0.0098,
-      "stake": 2.26,
-      "status": "won",
-      "closing_fair_odds": 2.445,
-      "clv": 0.1249,
-      "profit": 3.95,
-      "score": "Columbus Crew SC 1 - 0 Inter Miami CF",
-      "settled_at": "2026-11-28T04:00:55Z",
-      "thoughts": [
-        "Only +0.98% edge, just under my +2.0% bar. Can't prove it, but I like it.",
-        "My rules say no. But something in the grass is moving. I'm taking a nibble.",
-        "I read 3 articles about Inter Miami CF lately (nothing that changes much): “Klinsmann: ‘Inter have to be very careful against Stuttgart, Esposito a step ahead of Tresoldi’”",
-        "A hunch gets a small stake: 2.26 (0.5% of my fund). My gut is trusted 10% right now, and every hunch is graded against the market."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-11-30T18:45:35Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T18:45:35Z",
-      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
-    },
-    {
-      "t": "2026-11-30T19:00:58Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
-      "t": "2026-11-30T19:00:58Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
     {
       "t": "2026-11-30T19:00:58Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
@@ -12707,6 +12681,22 @@
     {
       "t": "2026-11-30T21:30:47Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
+    },
+    {
+      "t": "2026-11-30T21:45:34Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T21:45:34Z",
+      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T21:45:34Z",
+      "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-30T21:45:34Z",
+      "text": "Placed 1 practice bet:\n- The Shark 💭 gut: **Texas Longhorns** (Winner) in Georgia Bulldogs vs Texas Longhorns (College football (US)) at 4.1 on Everygame, stake 2.18, edge +0.1%"
     }
   ]
 }
