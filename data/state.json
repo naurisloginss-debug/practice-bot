@@ -53,18 +53,6 @@
   },
   "log": [
     {
-      "t": "2026-11-30T17:01:03Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T17:01:03Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-30T17:01:03Z",
-      "text": "Placed 4 practice bets:\n- The Quant: **South Dakota Coyotes** (Winner) in South Dakota Coyotes vs Montana St Bobcats (College basketball (US)) at 2.8 on Unibet (NL), stake 12.48, edge +2.5%\n- The Shark: **Philadelphia Eagles -3.5** (Spread) in Arizona Cardinals vs Philadelphia Eagles (NFL) at 2.0 on 888sport, stake 8.94, edge +1.8%\n- The Shark 💭 gut: **Wake Forest Demon Deacons** (Winner) in Miami Hurricanes vs Wake Forest Demon Deacons (College football (US)) at 2.5 on BetAnything, stake 2.18, edge +-0.4%\n- The Shark 🎲 wild: **UCLA Bruins** (Winner) in Indiana Hoosiers vs UCLA Bruins (College football (US)) at 5.9 on BetAnything, stake 1.09, edge +0.7%"
-    },
-    {
       "t": "2026-11-30T17:15:33Z",
       "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
     },
@@ -171,6 +159,18 @@
     {
       "t": "2026-11-30T19:45:36Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-30T20:00:57Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-30T20:00:57Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T20:00:57Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ],
   "levels": {
@@ -3357,6 +3357,12 @@
         "on": 0.0158,
         "off": 0.0104,
         "bets": 28
+      },
+      "explorer": {
+        "since": "2026-11-30T20:00:57Z",
+        "on": 0.0093,
+        "off": 0.0152,
+        "bets": 4
       }
     },
     "quant": {
@@ -3378,11 +3384,11 @@
         "off": 0.0147,
         "bets": 31
       },
-      "sharp_eye": {
-        "since": "2026-11-30T19:45:36Z",
-        "on": 0.0399,
-        "off": 0.024,
-        "bets": 11
+      "underdog": {
+        "since": "2026-11-30T20:00:57Z",
+        "on": 0.0035,
+        "off": 0.0263,
+        "bets": 12
       }
     },
     "shark": {
