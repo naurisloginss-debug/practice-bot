@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:00:55Z",
+  "updated": "2026-11-30T04:15:31Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.09
+          "traits": 4,
+          "score": 20.09
         }
       ],
       "ranking": [
@@ -572,7 +572,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15190,
+  "credits_left": 15186,
   "last_scan": "2026-11-30@1",
   "strategies": {
     "lizard": {
@@ -618,7 +618,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 448.5,
+      "fund": 450.04,
       "lessons": [
         {
           "kind": "avoid",
@@ -667,12 +667,12 @@
         }
       ],
       "bets": 190,
-      "open": 15,
-      "won": 56,
-      "lost": 119,
-      "staked": 630.96,
-      "profit": -51.5,
-      "roi": -0.0816,
+      "open": 10,
+      "won": 59,
+      "lost": 121,
+      "staked": 652.18,
+      "profit": -49.96,
+      "roi": -0.0766,
       "avg_edge": 0.0323,
       "avg_clv": 0.014,
       "beat_close": 0.6337,
@@ -1381,6 +1381,26 @@
         {
           "t": "2026-11-30T00:45:38Z",
           "fund": 448.5
+        },
+        {
+          "t": "2026-11-30T04:15:31Z",
+          "fund": 454.13
+        },
+        {
+          "t": "2026-11-30T04:15:31Z",
+          "fund": 456.77
+        },
+        {
+          "t": "2026-11-30T04:15:31Z",
+          "fund": 455.62
+        },
+        {
+          "t": "2026-11-30T04:15:31Z",
+          "fund": 447.81
+        },
+        {
+          "t": "2026-11-30T04:15:31Z",
+          "fund": 450.04
         }
       ],
       "by_league": [
@@ -1450,8 +1470,8 @@
         {
           "name": "Brasileirão (Brazil)",
           "bets": 18,
-          "profit": -17.18,
-          "roi": -0.3414,
+          "profit": -14.49,
+          "roi": -0.2059,
           "avg_clv": 0.0149,
           "beat_close": 0.7333,
           "clv_count": 15
@@ -1459,8 +1479,8 @@
         {
           "name": "La Liga 2 (Spain 2)",
           "bets": 19,
-          "profit": 18.68,
-          "roi": 0.3601,
+          "profit": 17.53,
+          "roi": 0.3306,
           "avg_clv": 0.0138,
           "beat_close": 0.7222,
           "clv_count": 18
@@ -1542,8 +1562,8 @@
         {
           "name": "Winner",
           "bets": 151,
-          "profit": -35.02,
-          "roi": -0.0822,
+          "profit": -33.48,
+          "roi": -0.0749,
           "avg_clv": 0.0119,
           "beat_close": 0.6042,
           "clv_count": 144
@@ -1553,8 +1573,8 @@
         {
           "name": "Football",
           "bets": 190,
-          "profit": -51.5,
-          "roi": -0.0816,
+          "profit": -49.96,
+          "roi": -0.0766,
           "avg_clv": 0.014,
           "beat_close": 0.6337,
           "clv_count": 172
@@ -1574,8 +1594,8 @@
       "wild": {
         "bets": 19,
         "won": 1,
-        "lost": 16,
-        "profit": -11.72,
+        "lost": 17,
+        "profit": -12.87,
         "best": 7.5,
         "avg_clv": 0.0407,
         "appetite": 0.65
@@ -1730,7 +1750,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1881,6 +1901,17 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-30T04:15:31Z",
+          "on": 0.0093,
+          "off": 0.0152,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2090,7 +2121,7 @@
         ],
         "rules": 0,
         "studied": 419,
-        "resolved": 366
+        "resolved": 370
       }
     },
     "quant": {
@@ -2108,7 +2139,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -3277,15 +3308,15 @@
           "bets": 31
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-30T04:00:55Z",
-          "on": 0.0399,
-          "off": 0.024,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-30T04:15:31Z",
+          "on": 0.0035,
+          "off": 0.0263,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -5789,12 +5820,12 @@
       "fair_odds": 2.489,
       "edge": 0.0246,
       "stake": 7.81,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.503,
       "clv": 0.0189,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -7.81,
+      "score": "Atletico Mineiro 0 - 2 Vasco da Gama",
+      "settled_at": "2026-11-30T04:15:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Atletico Mineiro at 40.2%. That makes the fair price 2.49.",
         "Unibet (SE) pays 2.55. That is +2.5% above fair. My bar is +2.0%.",
@@ -5828,12 +5859,12 @@
       "fair_odds": 1.688,
       "edge": 0.025,
       "stake": 7.71,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.688,
       "clv": 0.0251,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 5.63,
+      "score": "Corinthians 3 - 1 Grêmio",
+      "settled_at": "2026-11-30T04:15:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Corinthians at 59.2%. That makes the fair price 1.69.",
         "GTbets pays 1.73. That is +2.5% above fair. My bar is +2.0%.",
@@ -5866,12 +5897,12 @@
       "fair_odds": 2.085,
       "edge": 0.0166,
       "stake": 2.36,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.094,
       "clv": 0.0123,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 2.64,
+      "score": "Mirassol 3 - 0 Atletico Paranaense",
+      "settled_at": "2026-11-30T04:15:31Z",
       "thoughts": [
         "🧭 Exploring. I've only made 5 bets like this (Brasileirão (Brazil) winner bets at middle odds).",
         "Mirassol at 2.12 is +1.66% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -5903,12 +5934,12 @@
       "fair_odds": 2.009,
       "edge": 0.0053,
       "stake": 2.19,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.158,
       "clv": -0.064,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 2.23,
+      "score": "Internacional 1 - 0 Bragantino-SP",
+      "settled_at": "2026-11-30T04:15:31Z",
       "thoughts": [
         "🧭 Exploring. I've only made 6 bets like this (Brasileirão (Brazil) winner bets at middle odds).",
         "Internacional at 2.02 is +0.53% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -6372,12 +6403,12 @@
       "fair_odds": 5.832,
       "edge": 0.0789,
       "stake": 1.15,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 5.736,
       "clv": 0.097,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -1.15,
+      "score": "Almería 1 - 0 Sporting Gijón",
+      "settled_at": "2026-11-30T04:15:31Z",
       "thoughts": [
         "Wild one: Sporting Gijón at 6.40. The market gives it 17%.",
         "Feeling sharp after beating the market 3 times in a row.",
@@ -12478,22 +12509,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T01:30:45Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T01:30:45Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-30T01:45:31Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T01:45:31Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T02:00:56Z",
       "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
     },
@@ -12596,6 +12611,22 @@
     {
       "t": "2026-11-30T04:00:55Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-30T04:15:31Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-30T04:15:31Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T04:15:31Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T04:15:31Z",
+      "text": "Results:\n- Won +5.63: Corinthians (Winner) in Corinthians vs Grêmio (Corinthians 3 - 1 Grêmio)\n- Won +2.64: Mirassol (Winner) in Mirassol vs Atletico Paranaense (Mirassol 3 - 0 Atletico Paranaense)\n- Lost -7.81: Atletico Mineiro (Winner) in Atletico Mineiro vs Vasco da Gama (Atletico Mineiro 0 - 2 Vasco da Gama)\n- Won +2.23: Internacional (Winner) in Internacional vs Bragantino-SP (Internacional 1 - 0 Bragantino-SP)\n- Lost -1.15: Sporting Gijón (Winner) in Almería vs Sporting Gijón (Almería 1 - 0 Sporting Gijón)"
     }
   ]
 }
