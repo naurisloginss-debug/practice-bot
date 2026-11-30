@@ -53,14 +53,6 @@
   },
   "log": [
     {
-      "t": "2026-11-30T17:15:33Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T17:15:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T17:30:49Z",
       "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
     },
@@ -171,6 +163,14 @@
     {
       "t": "2026-11-30T20:00:57Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T20:15:33Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T20:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     }
   ],
   "levels": {
@@ -2519,20 +2519,20 @@
     }
   },
   "skip_note": "2026-11-06@8",
-  "news_at": "2026-11-30T17:01:03Z",
+  "news_at": "2026-11-30T20:15:33Z",
   "feed_status": {
     "https://www.espn.com/espn/rss/nba/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-30T17:01:03Z",
-    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-30T17:01:03Z",
+    "https://www.cbssports.com/rss/headlines/nba/": "ok 2026-11-30T20:15:33Z",
+    "https://sports.yahoo.com/nba/rss.xml": "ok 2026-11-30T20:15:33Z",
     "https://www.espn.com/espn/rss/nfl/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
     "https://www.espn.com/espn/rss/ncf/news": "error 2026-11-10T08:42:16Z: no element found: line 1, column 0",
-    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-30T17:01:03Z",
-    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-30T17:01:03Z",
-    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-30T17:01:03Z",
-    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-30T17:01:03Z",
-    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-30T17:01:03Z",
-    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-30T17:01:03Z",
-    "https://football-italia.net/feed/": "ok 2026-11-30T17:01:03Z"
+    "https://www.cbssports.com/rss/headlines/nfl/": "ok 2026-11-30T20:15:33Z",
+    "https://sports.yahoo.com/nfl/rss.xml": "ok 2026-11-30T20:15:33Z",
+    "https://sports.yahoo.com/college-football/rss.xml": "ok 2026-11-30T20:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/rss.xml": "ok 2026-11-30T20:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml": "ok 2026-11-30T20:15:33Z",
+    "https://feeds.bbci.co.uk/sport/football/european/rss.xml": "ok 2026-11-30T20:15:33Z",
+    "https://football-italia.net/feed/": "ok 2026-11-30T20:15:33Z"
   },
   "exploring": {
     "lizard": {
@@ -3357,12 +3357,6 @@
         "on": 0.0158,
         "off": 0.0104,
         "bets": 28
-      },
-      "explorer": {
-        "since": "2026-11-30T20:00:57Z",
-        "on": 0.0093,
-        "off": 0.0152,
-        "bets": 4
       }
     },
     "quant": {
@@ -3383,12 +3377,6 @@
         "on": 0.05,
         "off": 0.0147,
         "bets": 31
-      },
-      "underdog": {
-        "since": "2026-11-30T20:00:57Z",
-        "on": 0.0035,
-        "off": 0.0263,
-        "bets": 12
       }
     },
     "shark": {

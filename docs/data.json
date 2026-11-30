@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:00:57Z",
+  "updated": "2026-11-30T20:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -536,8 +536,8 @@
           "cautious": 0.0203,
           "beat": 0.6729,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 35.33
+          "traits": 3,
+          "score": 33.33
         },
         {
           "who": "shark",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.09
+          "traits": 3,
+          "score": 18.09
         }
       ],
       "ranking": [
@@ -1613,8 +1613,15 @@
         "measured": 8
       },
       "reading": {
-        "week": 101,
+        "week": 123,
         "latest": [
+          {
+            "t": "2026-11-30T18:07:38Z",
+            "title": "Football Italia Show: Juventus slapped, Jones’ Inter progress, Lazio’s inspiring meme",
+            "link": "https://football-italia.net/football-italia-juventus-learn-jones-lazio/",
+            "source": "football-italia.net",
+            "tone": 1
+          },
           {
             "t": "2026-11-30T16:42:14Z",
             "title": "Returning Grainger aims to prolong Wales' World Cup wait",
@@ -1648,13 +1655,6 @@
             "title": "Highway blocked as Fiorentina and Napoli ultras clash violently – video",
             "link": "https://football-italia.net/highway-blocked-fiorentina-napoli-ultras-clash/",
             "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-29T21:16:24Z",
-            "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
             "tone": 1
           }
         ]
@@ -1754,7 +1754,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,17 +1905,6 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-30T20:00:57Z",
-          "on": 0.0093,
-          "off": 0.0152,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -2143,7 +2132,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3107,49 +3096,49 @@
         "measured": 1
       },
       "reading": {
-        "week": 62,
+        "week": 82,
         "latest": [
+          {
+            "t": "2026-11-30T19:22:45Z",
+            "title": "Pacers&#39; Tyrese Haliburton slated to return Tuesday vs. Cavaliers from hamstring strain",
+            "link": "https://sports.yahoo.com/nba/breaking-news/article/pacers-tyrese-haliburton-slated-to-return-tuesday-vs-cavaliers-from-hamstring-strain-192245831.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T18:45:25Z",
+            "title": "Cavs announce Evan Mobley is progressing towards a return",
+            "link": "https://sports.yahoo.com/nba/articles/cavs-announce-evan-mobley-progressing-184525501.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-30T17:47:08Z",
+            "title": "Warriors&#39; Stephen Curry targeting Dec. 7 vs. Pelicans for return from torn oblique muscle",
+            "link": "https://sports.yahoo.com/nba/article/warriors-stephen-curry-targeting-dec-7-vs-pelicans-for-return-from-torn-oblique-muscle-174708201.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T17:27:32Z",
+            "title": "2026-27 NBA News, Injury Updates Nov. 30: Brian Keefe out as coach in Washington, Cam Boozer out injured",
+            "link": "https://sports.yahoo.com/nba/articles/2026-27-nba-news-injury-172732817.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T16:50:59Z",
+            "title": "Nets vs. Thunder preview: Brooklyn chases first winning streak against depleted OKC",
+            "link": "https://sports.yahoo.com/nba/articles/nets-vs-thunder-preview-brooklyn-165059288.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-11-30T16:32:04Z",
             "title": "Stephen Curry IDs target date for Warriors return from oblique injury",
             "link": "https://sports.yahoo.com/nba/articles/stephen-curry-ids-target-date-163204747.html",
             "source": "sports.yahoo.com",
             "tone": -1
-          },
-          {
-            "t": "2026-11-30T15:31:49Z",
-            "title": "Stephen Curry gives encouraging injury update and possible return date",
-            "link": "https://sports.yahoo.com/nba/articles/stephen-curry-gives-encouraging-injury-153149569.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T05:44:04Z",
-            "title": "OG Anunoby underwhelms in his Knicks injury return",
-            "link": "https://sports.yahoo.com/nba/articles/og-anunoby-underwhelms-knicks-injury-054404346.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T05:23:11Z",
-            "title": "MSG fans show Zuby Ejiofor love in return as ex-St. John’s star carves out Hawks role",
-            "link": "https://sports.yahoo.com/nba/articles/msg-fans-show-zuby-ejiofor-052311287.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T03:20:55Z",
-            "title": "Stephen Curry says he is targeting return on Dec. 7 or Dec. 10",
-            "link": "https://sports.yahoo.com/nba/articles/stephen-curry-says-targeting-return-032055406.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T02:37:20Z",
-            "title": "Steph Curry targeting potential return in early December",
-            "link": "https://sports.yahoo.com/nba/articles/steph-curry-targeting-potential-return-023720549.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
           }
         ]
       },
@@ -3369,17 +3358,6 @@
           "on": 0.05,
           "off": 0.0147,
           "bets": 31
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-30T20:00:57Z",
-          "on": 0.0035,
-          "off": 0.0263,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -4382,47 +4360,47 @@
         "measured": 6
       },
       "reading": {
-        "week": 437,
+        "week": 395,
         "latest": [
           {
-            "t": "2026-11-30T16:42:31Z",
-            "title": "Faizon Brandon injury update after Tennessee-Vanderbilt game",
-            "link": "https://sports.yahoo.com/college-football/articles/faizon-brandon-injury-tennessee-vanderbilt-164231180.html",
+            "t": "2026-11-30T19:46:11Z",
+            "title": "Browns name Shedeur Sanders starter after Deshaun Watson injury",
+            "link": "https://sports.yahoo.com/nfl/articles/browns-name-shedeur-sanders-starter-194611267.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T16:33:46Z",
-            "title": "Deion Sanders to return to Colorado in 2027 despite second straight losing season: &#39;I&#39;m happy, I&#39;m elated&#39;",
-            "link": "https://sports.yahoo.com/college-football/breaking-news/article/deion-sanders-to-return-to-colorado-in-2027-despite-second-straight-losing-season-im-happy-im-elated-163851812.html",
+            "t": "2026-11-30T19:44:23Z",
+            "title": "Tennessee QB Faizon Brandon to have season-ending knee surgery, AP source says",
+            "link": "https://sports.yahoo.com/college-football/articles/tennessee-qb-faizon-brandon-season-194423289.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T19:28:01Z",
+            "title": "Deion Sanders returning to Colorado in 2027 after rough season",
+            "link": "https://sports.yahoo.com/college-football/articles/deion-sanders-returning-colorado-2027-192801986.html",
             "source": "sports.yahoo.com",
             "tone": 1
           },
           {
-            "t": "2026-11-30T16:24:31Z",
-            "title": "Three Huskies Named All-New England",
-            "link": "https://sports.yahoo.com/college-football/articles/three-huskies-named-england-162431714.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T16:19:17Z",
-            "title": "Tennessee QB Faizon Brandon out for season, CFP with knee injury",
-            "link": "https://sports.yahoo.com/college-football/articles/tennessee-qb-faizon-brandon-season-161917211.html",
+            "t": "2026-11-30T19:13:21Z",
+            "title": "Browns: Deshaun Watson out for season, will need second surgery",
+            "link": "https://sports.yahoo.com/nfl/articles/browns-deshaun-watson-season-second-191321291.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T16:12:27Z",
-            "title": "Jaguars' playoff run in peril: Walker Little, Brenton Strange among latest hurt as injuries pile up",
-            "link": "https://www.cbssports.com/nfl/news/jaguars-playoff-run-jeopardy-walker-little-brenton-strange-hurt-injuries-pile-up/",
-            "source": "www.cbssports.com",
+            "t": "2026-11-30T19:12:02Z",
+            "title": "NFL Injury Report, Week 13: Latest news, updates for Deshaun Watson, Christian Watson, Kenneth Walker III, more players for fantasy football",
+            "link": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-13-latest-news-updates-for-deshaun-watson-christian-watson-kenneth-walker-iii-more-players-for-fantasy-football-191202470.html",
+            "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T16:00:00Z",
-            "title": "Fresno State’s loss to Oregon State leaves bowl bid in doubt",
-            "link": "https://sports.yahoo.com/college-football/articles/fresno-state-loss-oregon-state-160000718.html",
+            "t": "2026-11-30T19:11:34Z",
+            "title": "Deshaun Watson out for season with injury as Browns turn to Shedeur Sanders",
+            "link": "https://sports.yahoo.com/nfl/articles/deshaun-watson-season-injury-browns-191134745.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -12586,14 +12564,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T17:15:33Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T17:15:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T17:30:49Z",
       "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
     },
@@ -12704,6 +12674,14 @@
     {
       "t": "2026-11-30T20:00:57Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T20:15:33Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T20:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     }
   ]
 }
