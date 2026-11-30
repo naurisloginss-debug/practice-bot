@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:00:57Z",
+  "updated": "2026-11-30T06:15:32Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.09
+          "traits": 4,
+          "score": 20.09
         }
       ],
       "ranking": [
@@ -1750,7 +1750,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1901,6 +1901,17 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-30T06:15:32Z",
+          "on": 0.0093,
+          "off": 0.0152,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2128,7 +2139,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -3356,15 +3367,15 @@
           "bets": 31
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-30T06:00:57Z",
-          "on": 0.0399,
-          "off": 0.024,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-30T06:15:32Z",
+          "on": 0.0035,
+          "off": 0.0263,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -12566,18 +12577,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T03:44:33Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T03:44:33Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T03:45:31Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
       "t": "2026-11-30T03:45:31Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -12684,6 +12683,18 @@
     {
       "t": "2026-11-30T06:00:57Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-30T06:15:32Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-30T06:15:32Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T06:15:32Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     }
   ]
 }
