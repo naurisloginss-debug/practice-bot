@@ -1165,7 +1165,7 @@ def run_challenges(bets, state, now, notes):
 
 
 TRAITS = {
-    "precision": ("🎯", "Precise", "Always demands +0.5% more edge.", {"min_edge": lambda v: v + 0.005}),
+    "precision": ("🎯", "Precise", "Never bets a serious edge below 1%.", {"min_edge": lambda v: max(v, 0.01)}),
     "discipline": ("🧘", "Disciplined", "Avoids odds above 3.5.", {"max_odds": lambda v: min(v, 3.5)}),
     "new_ground": ("🗺️", "Versatile", "Keeps trying every bet type (+1 scout bet a day).", {"extra_scouts": 1}),
     "sharp_eye": ("🦅", "Sharp-eyed", "Bets 15% more when the edge is +3% or bigger.", {"sharp_boost": 1.15}),
@@ -1306,13 +1306,17 @@ def odds_params(markets, **extra):
     return dict(regions="eu", markets=",".join(sorted(markets)), oddsFormat="decimal", dateFormat="iso", **extra)
 
 
-def due_scan(state, now):
-    """The scan slot that is due now (e.g. '2026-11-04@9'), or None."""
-    hours = [h for h in CONFIG["scan_hours_utc"] if h <= now.hour]
+def due_scan(state, now, strategy=None):
+    """The scan slot that is due now (e.g. '2026-11-04@9'), or None. Each character can have its own rhythm."""
+    hours = (CONFIG["strategies"][strategy].get("scan_hours_utc") if strategy else None) or CONFIG["scan_hours_utc"]
+    hours = [h for h in hours if h <= now.hour]
     if not hours:
         return None
     slot = f"{now.date().isoformat()}@{max(hours)}"
-    return None if state.get("last_scan") == slot else slot
+    last = state.get("last_scan_by", {}).get(strategy) if strategy else state.get("last_scan")
+    if strategy and last is None:
+        last = state.get("last_scan")
+    return None if last == slot else slot
 
 
 def place_gut_bets(bets, gut_pool, placed, now, today):
@@ -1462,9 +1466,11 @@ def place_wild_bets(bets, wild_pool, placed, now, today):
 
 
 def scan(api, bets, state, now, notes):
-    slot = due_scan(state, now)
-    if not slot:
+    due = {s: due_scan(state, now, s) for s in CONFIG["strategies"]}
+    due = {s: slot for s, slot in due.items() if slot}
+    if not due:
         return
+    slot = max(due.values())
     today = now.date().isoformat()
     if api.low_on_credits():
         # Don't use up the scan: it runs on the next 15-minute check once credits are back. Say so once.
@@ -1473,6 +1479,8 @@ def scan(api, bets, state, now, notes):
             notes.append("Waiting to scan: odds credits are below the reserve. It will run as soon as credits are available.")
         return
     state["last_scan"] = slot
+    for s_, slot_ in due.items():
+        state.setdefault("last_scan_by", {})[s_] = slot_
     placed = []
     start_from = now + timedelta(hours=1)
     obs = load(OBS_FILE, {})
@@ -1490,7 +1498,9 @@ def scan(api, bets, state, now, notes):
     news = load(NEWS_FILE, [])
     for league_key in competitions(api, state):
         league = league_name(league_key)
-        chars = [s for s in CONFIG["strategies"] if league_key in leagues_of(s)]
+        chars = [s for s in CONFIG["strategies"] if league_key in leagues_of(s) and s in due]
+        if not chars:
+            continue
         markets = {m for s in chars for m in P(s, "markets") + CONFIG["strategies"][s].get("wild_markets", [])}
         start_to = now + timedelta(days=max(P(s, "days_ahead") for s in chars))
         if api.low_on_credits():
@@ -1578,6 +1588,8 @@ def scan(api, bets, state, now, notes):
     # Each character's diary entry for this scan: what it looked at, what it did, what it passed on.
     diary = state.setdefault("diary", {})
     for strategy, c in CONFIG["strategies"].items():
+        if strategy not in due:
+            continue  # it didn't scan this time; keep its last diary entry
         mine = [b for b in placed if b["strategy"] == strategy]
         voice = c.get("voice", {})
         if stopped.get(strategy):
