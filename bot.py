@@ -1046,6 +1046,16 @@ CHALLENGES = {
 }
 
 
+def retired_challenges(bets, state, strategy):
+    """Challenges whose days have made this character worse than its normal days (2+ days, 6+ bets)."""
+    out = {}
+    for cid in CHALLENGES:
+        n_days, on, off, (clv_on, _), (clv_off, _) = challenge_effect(bets, state, strategy, cid)
+        if n_days >= 2 and len(on) >= 6 and clv_off is not None and clv_on < clv_off:
+            out[cid] = (clv_on, clv_off)
+    return out
+
+
 def day_bets(bets, strategy, day):
     return [b for b in bets if b["strategy"] == strategy and b["placed_at"][:10] == day]
 
@@ -1069,6 +1079,11 @@ def pick_challenge(bets, state, strategy, day):
         weights["explorer"] = 2
     if "h2h" in markets and sport_of(CONFIG["strategies"][strategy]["leagues"][0]) != "Football":
         weights["underdog"] = 2
+    retired = retired_challenges(bets, state, strategy)
+    for cid in retired:
+        weights.pop(cid, None)
+    if not weights:
+        weights = {"study": 1}
     recent = [c["id"] for c in state.get("challenges", {}).get(strategy, [])[-2:]]
     for cid in recent:  # vary the challenges
         if cid in weights:
@@ -1156,6 +1171,13 @@ def run_challenges(bets, state, now, notes):
                                      f"{'completed' if verdict == 'done' else 'missed'} {ch['emoji']} {ch['title']}: {detail}")
                 elif ch["day"] < day:
                     ch["status"] = "judging"  # the day is over, waiting for final prices
+        ret = retired_challenges(bets, state, s)
+        known = state.setdefault("retired_challenges", {}).setdefault(s, [])
+        for cid, (on, off) in ret.items():
+            if cid not in known:
+                notes.append(f"🗑️ {c['emoji']} {c['name']} retired {CHALLENGES[cid][0]} {CHALLENGES[cid][1]}: on those days it did worse "
+                             f"({on*100:+.1f}% vs the market, against {off*100:+.1f}% normally).")
+        state["retired_challenges"][s] = sorted(ret)
         if not hist or hist[-1]["day"] != day:
             ch = pick_challenge(bets, state, s, day)
             hist.append(ch)
@@ -1199,6 +1221,11 @@ def update_traits(bets, state, now, notes):
             emoji, title, effect, _ = TRAITS[cid]
             ch_title = CHALLENGES[cid][1]
             completed = [h for h in hist if h["id"] == cid and h["status"] == "done"]
+            # The overall record wins: with enough history, only strengths that beat normal days are kept.
+            enough = len(on) >= 4 and clv_off is not None
+            worse = enough and clv_on <= clv_off
+            if cid not in mine and worse:
+                continue
             if cid not in mine:
                 # Straight after it worked: one completed day whose bets beat the market is enough.
                 worked = None
@@ -1208,13 +1235,15 @@ def update_traits(bets, state, now, notes):
                     if len(day_clv) >= T["min_bets"] and sum(day_clv) / len(day_clv) > 0:
                         worked = (h["day"], sum(day_clv) / len(day_clv), len(day_clv))
                         break
+                if not worked and n_days >= 2 and len(on) >= T["drop_bets"] and clv_on > 0 and clv_off is not None and clv_on > clv_off:
+                    worked = (f"{n_days} challenge days", clv_on, len(on))
                 if worked and len(mine) < T["max_traits"]:
                     mine[cid] = {"since": iso(now), "on": round(worked[1], 4), "off": round(clv_off or 0, 4), "bets": worked[2]}
                     notes.append(f"🧬 {c['emoji']} {c['name']} made {ch_title} part of its character: {emoji} {title}. "
-                                 f"It completed the challenge on {worked[0]} and its bets beat the market by {worked[1]*100:+.1f}%. {effect}")
+                                 f"Over {worked[0]} its bets beat the market by {worked[1]*100:+.1f}%. {effect}")
             elif on:
                 mine[cid].update(on=round(clv_on, 4), off=round(clv_off or 0, 4), bets=len(on))
-                if len(on) >= T["drop_bets"] and (clv_on < 0 or (clv_off is not None and clv_on < clv_off)):
+                if worse or (len(on) >= T["drop_bets"] and clv_on < 0):
                     del mine[cid]
                     notes.append(f"🧬 {c['emoji']} {c['name']} dropped the {emoji} {title} trait: it stopped working "
                                  f"({clv_on*100:+.1f}% vs the market on those days).")
@@ -1296,7 +1325,8 @@ def challenge_stats(state, strategy):
         if c["status"] != "done":
             break
         streak += 1
-    return {"today": hist[-1] if hist else None, "recent": hist[-8:][::-1], "done": len(done),
+    retired = [f"{CHALLENGES[c][0]} {CHALLENGES[c][1]}" for c in state.get("retired_challenges", {}).get(strategy, [])]
+    return {"today": hist[-1] if hist else None, "recent": hist[-8:][::-1], "done": len(done), "retired": retired,
             "judged": sum(1 for c in hist if c["status"] in ("done", "failed")), "streak": streak}
 
 

@@ -516,6 +516,7 @@ function challengeCard(s) {
       <div><b>${esc(t.title)}</b><p>${esc(t.text)}</p><span class="chip ${cls}">${label}</span>${t.detail ? ` <span class="sub">${esc(t.detail)}</span>` : ''}</div></div>
     <div class="ch-row"><span class="sub">Last days:</span>${c.recent.slice(1).map(x => `<span class="ch-dot ${x.status}" title="${esc(x.day)}: ${esc(x.title)}${x.detail ? ' · ' + esc(x.detail) : ''}">${esc(x.emoji)}<i>${icon[x.status] || '•'}</i></span>`).join('') || '<span class="sub">first day</span>'}
       <span class="sub" style="margin-left:auto">${c.done} of ${c.judged} completed${c.streak >= 2 ? ` · 🔥 ${c.streak} in a row` : ''}</span></div>
+    ${c.retired && c.retired.length ? `<div class="sub" style="margin-top:8px">🗑️ Retired (made it worse): ${esc(c.retired.join(', '))}</div>` : ''}
   </section>`;
 }
 
