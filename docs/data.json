@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:00:59Z",
+  "updated": "2026-11-30T09:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.09
+          "traits": 4,
+          "score": 20.09
         }
       ],
       "ranking": [
@@ -572,7 +572,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15116,
+  "credits_left": 15112,
   "last_scan": "2026-11-30@9",
   "strategies": {
     "lizard": {
@@ -1754,7 +1754,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,6 +1905,17 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-30T09:15:33Z",
+          "on": 0.0093,
+          "off": 0.0152,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2132,7 +2143,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -3360,15 +3371,15 @@
           "bets": 31
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-30T09:00:59Z",
-          "on": 0.0399,
-          "off": 0.024,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-30T09:15:33Z",
+          "on": 0.0035,
+          "off": 0.0263,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -3507,10 +3518,10 @@
           },
           {
             "conf": "solid",
-            "n": 884,
+            "n": 885,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 884 games"
+            "detail": "49% happened, 50% priced, 885 games"
           },
           {
             "conf": "solid",
@@ -3550,7 +3561,7 @@
         ],
         "rules": 0,
         "studied": 1122,
-        "resolved": 1111
+        "resolved": 1112
       }
     },
     "shark": {
@@ -3582,7 +3593,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 431.32,
+      "fund": 436.34,
       "lessons": [
         {
           "kind": "avoid",
@@ -3601,12 +3612,12 @@
         }
       ],
       "bets": 176,
-      "open": 12,
-      "won": 53,
+      "open": 11,
+      "won": 54,
       "lost": 110,
-      "staked": 555.01,
-      "profit": -68.68,
-      "roi": -0.1237,
+      "staked": 557.45,
+      "profit": -63.66,
+      "roi": -0.1142,
       "avg_edge": 0.0308,
       "avg_clv": 0.0212,
       "beat_close": 0.5845,
@@ -4267,6 +4278,10 @@
         {
           "t": "2026-11-30T03:01:06Z",
           "fund": 431.32
+        },
+        {
+          "t": "2026-11-30T09:15:33Z",
+          "fund": 436.34
         }
       ],
       "by_league": [
@@ -4282,8 +4297,8 @@
         {
           "name": "NFL",
           "bets": 59,
-          "profit": 12.0,
-          "roi": 0.064,
+          "profit": 17.02,
+          "roi": 0.0896,
           "avg_clv": 0.0263,
           "beat_close": 0.5476,
           "clv_count": 42
@@ -4302,8 +4317,8 @@
         {
           "name": "Winner",
           "bets": 135,
-          "profit": -53.7,
-          "roi": -0.1309,
+          "profit": -48.68,
+          "roi": -0.118,
           "avg_clv": 0.0234,
           "beat_close": 0.592,
           "clv_count": 125
@@ -4331,8 +4346,8 @@
         {
           "name": "American football",
           "bets": 176,
-          "profit": -68.68,
-          "roi": -0.1237,
+          "profit": -63.66,
+          "roi": -0.1142,
           "avg_clv": 0.0212,
           "beat_close": 0.5845,
           "clv_count": 142
@@ -4345,9 +4360,9 @@
         "beat": 0.48,
         "trust": 0.75,
         "base": 0.65,
-        "won": 8,
+        "won": 9,
         "lost": 18,
-        "profit": -16.67
+        "profit": -11.65
       },
       "wild": {
         "bets": 29,
@@ -4832,7 +4847,7 @@
         ],
         "rules": 0,
         "studied": 338,
-        "resolved": 316
+        "resolved": 317
       }
     }
   },
@@ -5877,12 +5892,12 @@
       "fair_odds": 3.049,
       "edge": 0.0031,
       "stake": 2.44,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 3.507,
       "clv": -0.1281,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 5.02,
+      "score": "Cleveland Browns 13 - 16 Las Vegas Raiders",
+      "settled_at": "2026-11-30T09:15:33Z",
       "thoughts": [
         "I read that Cleveland Browns have trouble: “Browns, Raiders Week 12 injuries: CLE gets 1 piece of hypothetical good news”. The price on Las Vegas Raiders may not have caught up yet.",
         "My rules say no. I smell it before I can prove it. Biting.",
@@ -12575,22 +12590,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T06:15:32Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-30T06:30:48Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T06:30:48Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T06:45:32Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
       "t": "2026-11-30T06:45:32Z",
       "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
     },
@@ -12693,6 +12692,22 @@
     {
       "t": "2026-11-30T09:00:59Z",
       "text": "Placed 3 practice bets:\n- The Quant: **Brooklyn Nets** (Winner) in Brooklyn Nets vs Oklahoma City Thunder (NBA) at 3.8 on Matchbook, stake 8.56, edge +2.7%\n- The Shark: **New York Giants** (Winner) in New York Giants vs San Francisco 49ers (NFL) at 3.3 on Unibet (SE), stake 4.72, edge +2.2%\n- The Quant 💭 gut: **Los Angeles Lakers** (Winner) in Houston Rockets vs Los Angeles Lakers (NBA) at 3.28 on Marathon Bet, stake 2.60, edge +1.4%"
+    },
+    {
+      "t": "2026-11-30T09:15:33Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-30T09:15:33Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T09:15:33Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T09:15:33Z",
+      "text": "Results:\n- Won +5.02: Las Vegas Raiders (Winner) in Cleveland Browns vs Las Vegas Raiders (Cleveland Browns 13 - 16 Las Vegas Raiders)"
     }
   ]
 }
