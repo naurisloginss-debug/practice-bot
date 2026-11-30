@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:45:32Z",
+  "updated": "2026-11-30T21:00:57Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -137,7 +137,7 @@
           {
             "text": "Games studied",
             "target": 181,
-            "now": 48
+            "now": 62
           },
           {
             "text": "Bets checked against the market",
@@ -328,7 +328,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 20
+            "now": 21
           },
           {
             "text": "Bets checked against the market",
@@ -492,7 +492,7 @@
           {
             "text": "Games studied",
             "target": 94,
-            "now": 21
+            "now": 22
           },
           {
             "text": "Bets checked against the market",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 3,
-          "score": 18.09
+          "traits": 4,
+          "score": 20.09
         }
       ],
       "ranking": [
@@ -572,8 +572,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15035,
-  "last_scan": "2026-11-30@17",
+  "credits_left": 14981,
+  "last_scan": "2026-11-30@21",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -1660,14 +1660,23 @@
         ]
       },
       "diary": {
-        "t": "2026-11-30T17:01:03Z",
+        "t": "2026-11-30T21:00:57Z",
         "mood": "Nothing worth the risk today. Patience is a weapon.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
-        "looked": 47,
+        "looked": 59,
         "placed": 0,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Bayern Munich vs SC Paderborn",
+            "league": "Bundesliga - Germany",
+            "pick": "SC Paderborn",
+            "odds": 12.5,
+            "book": "Unibet (SE)",
+            "edge": 0.156,
+            "reason": "+15.6% looks too good to be true. Worth a careful pounce to find out."
+          },
           {
             "game": "Flamengo vs Chapecoense",
             "league": "Brasileirão (Brazil)",
@@ -1683,26 +1692,17 @@
             "pick": "Dynamo Dresden",
             "odds": 10.0,
             "book": "Unibet (SE)",
-            "edge": 0.131,
-            "reason": "+13.1% looks too good to be true. Worth a careful pounce to find out."
+            "edge": 0.1025,
+            "reason": "+10.3% looks too good to be true. Worth a careful pounce to find out."
           },
           {
-            "game": "1. FC Kaiserslautern vs SC Freiburg",
-            "league": "DFB-Pokal",
-            "pick": "1. FC Kaiserslautern",
-            "odds": 5.5,
-            "book": "Tipico",
-            "edge": 0.0626,
-            "reason": "Odds 5.50 are outside my game (1.6–3.5)."
-          },
-          {
-            "game": "Chesterfield FC vs Exeter City",
-            "league": "League Two (England 4)",
-            "pick": "Exeter City",
-            "odds": 6.4,
+            "game": "Huddersfield Town vs Stevenage",
+            "league": "League One (England 3)",
+            "pick": "Stevenage",
+            "odds": 7.8,
             "book": "Matchbook",
-            "edge": 0.0563,
-            "reason": "Odds 6.40 are outside my game (1.6–3.5)."
+            "edge": 0.0752,
+            "reason": "Odds 7.80 are outside my game (1.6–3.5)."
           }
         ]
       },
@@ -1754,7 +1754,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.5,
+        "curiosity": 0.65,
         "scouts": 46,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1905,6 +1905,17 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
+        },
+        {
+          "id": "explorer",
+          "emoji": "🧭",
+          "title": "Adventurous",
+          "effect": "15% more curious.",
+          "from": "Explorer day",
+          "since": "2026-11-30T21:00:57Z",
+          "on": 0.0093,
+          "off": 0.0152,
+          "bets": 4
         }
       ],
       "self_rules": {
@@ -2029,31 +2040,31 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2738,
+            "n": 2803,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in League Two (England 4).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2222,
+            "n": 2227,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
             "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2120,
-            "z": 0,
-            "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
-            "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
-          },
-          {
-            "conf": "solid",
-            "n": 2098,
+            "n": 2140,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
+          },
+          {
+            "conf": "solid",
+            "n": 2125,
+            "z": 0,
+            "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
+            "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -2064,45 +2075,45 @@
           },
           {
             "conf": "solid",
-            "n": 1597,
+            "n": 1631,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Brasileirão (Brazil).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1484,
+            "n": 1487,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1220,
+            "n": 1223,
             "z": 0,
             "text": "1xBet is the softest bookmaker in Ligue 1 (France).",
             "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1104,
+            "n": 1110,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1077,
+            "n": 1086,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
             "detail": "beats fair by 2%+ on 12% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 653,
+            "n": 656,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
-            "detail": "beats fair by 2%+ on 13% of its prices vs 2% across all bookmakers"
+            "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -2113,7 +2124,7 @@
           }
         ],
         "rules": 0,
-        "studied": 420,
+        "studied": 434,
         "resolved": 371
       }
     },
@@ -2132,7 +2143,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          4.5
+          5.5
         ],
         "stop_below": 100
       },
@@ -2185,14 +2196,14 @@
           "detail": "+3.7% vs the market, beat it on 68% of 69 bets"
         }
       ],
-      "bets": 206,
-      "open": 7,
+      "bets": 208,
+      "open": 9,
       "won": 79,
       "lost": 120,
       "staked": 1172.7,
       "profit": 20.58,
       "roi": 0.0175,
-      "avg_edge": 0.03,
+      "avg_edge": 0.0298,
       "avg_clv": 0.0217,
       "beat_close": 0.6059,
       "clv_count": 170,
@@ -3010,7 +3021,7 @@
         },
         {
           "name": "NBA",
-          "bets": 59,
+          "bets": 61,
           "profit": 37.93,
           "roi": 0.1834,
           "avg_clv": 0.0172,
@@ -3030,7 +3041,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 160,
+          "bets": 162,
           "profit": 20.3,
           "roi": 0.031,
           "avg_clv": 0.0257,
@@ -3059,7 +3070,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 206,
+          "bets": 208,
           "profit": 20.58,
           "roi": 0.0175,
           "avg_clv": 0.0217,
@@ -3068,7 +3079,7 @@
         }
       ],
       "gut": {
-        "bets": 32,
+        "bets": 33,
         "measured": 30,
         "avg_clv": 0.0221,
         "beat": 0.6,
@@ -3143,49 +3154,49 @@
         ]
       },
       "diary": {
-        "t": "2026-11-30T17:01:03Z",
+        "t": "2026-11-30T21:00:57Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 16,
-        "placed": 1,
+        "looked": 17,
+        "placed": 2,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Detroit Pistons vs Denver Nuggets",
+            "game": "Milwaukee Bucks vs San Antonio Spurs",
             "league": "NBA",
-            "pick": "Denver Nuggets",
-            "odds": 2.15,
-            "book": "William Hill",
-            "edge": 0.0088,
-            "reason": "Only +0.88% edge. I need +1.5% before I move."
-          },
-          {
-            "game": "South Dakota Coyotes vs Montana St Bobcats",
-            "league": "College basketball (US)",
-            "pick": "South Dakota Coyotes",
-            "odds": 2.75,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0072,
-            "reason": "Only +0.72% edge. I need +1.5% before I move."
+            "pick": "Over 227",
+            "odds": 1.92,
+            "book": "Coolbet",
+            "edge": 0.0069,
+            "reason": "I've learned to stay away from NBA total at these odds."
           },
           {
             "game": "Fairleigh Dickinson Knights vs Binghamton Bearcats",
             "league": "College basketball (US)",
             "pick": "Binghamton Bearcats",
-            "odds": 2.45,
+            "odds": 2.49,
             "book": "BetOnline.ag",
-            "edge": 0.0034,
-            "reason": "Only +0.34% edge. I need +1.5% before I move."
+            "edge": 0.0022,
+            "reason": "Only +0.22% edge. I need +1.5% before I move."
           },
           {
             "game": "Dallas Mavericks vs Boston Celtics",
             "league": "NBA",
             "pick": "Dallas Mavericks",
-            "odds": 2.3,
+            "odds": 2.26,
             "book": "Matchbook",
-            "edge": 0.0017,
-            "reason": "Only +0.17% edge. I need +1.5% before I move."
+            "edge": 0.002,
+            "reason": "Only +0.20% edge. I need +1.5% before I move."
+          },
+          {
+            "game": "Sacramento Kings vs New Orleans Pelicans",
+            "league": "NBA",
+            "pick": "Sacramento Kings",
+            "odds": 2.15,
+            "book": "Winamax (DE)",
+            "edge": 0.0011,
+            "reason": "Only +0.11% edge. I need +1.5% before I move."
           }
         ]
       },
@@ -3360,15 +3371,15 @@
           "bets": 31
         },
         {
-          "id": "sharp_eye",
-          "emoji": "🦅",
-          "title": "Sharp-eyed",
-          "effect": "Bets 15% more when the edge is +3% or bigger.",
-          "from": "Sharp eye",
-          "since": "2026-11-30T20:45:32Z",
-          "on": 0.0399,
-          "off": 0.024,
-          "bets": 11
+          "id": "underdog",
+          "emoji": "🐶",
+          "title": "Underdog lover",
+          "effect": "Allows underdogs at odds up to 1.0 higher.",
+          "from": "Underdog hunter",
+          "since": "2026-11-30T21:00:57Z",
+          "on": 0.0035,
+          "off": 0.0263,
+          "bets": 12
         }
       ],
       "self_rules": {
@@ -3493,14 +3504,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 4266,
+            "n": 4288,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1448,
+            "n": 1474,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -3549,7 +3560,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1128,
+        "studied": 1129,
         "resolved": 1112
       }
     },
@@ -3600,14 +3611,14 @@
           "detail": "+2.3% vs the market, beat it on 65% of 49 bets"
         }
       ],
-      "bets": 179,
-      "open": 14,
+      "bets": 180,
+      "open": 15,
       "won": 54,
       "lost": 110,
       "staked": 557.45,
       "profit": -63.66,
       "roi": -0.1142,
-      "avg_edge": 0.0304,
+      "avg_edge": 0.0303,
       "avg_clv": 0.0212,
       "beat_close": 0.5845,
       "clv_count": 142,
@@ -4285,7 +4296,7 @@
         },
         {
           "name": "NFL",
-          "bets": 60,
+          "bets": 61,
           "profit": 17.02,
           "roi": 0.0896,
           "avg_clv": 0.0263,
@@ -4305,7 +4316,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 137,
+          "bets": 138,
           "profit": -48.68,
           "roi": -0.118,
           "avg_clv": 0.0234,
@@ -4334,7 +4345,7 @@
       "by_sport": [
         {
           "name": "American football",
-          "bets": 179,
+          "bets": 180,
           "profit": -63.66,
           "roi": -0.1142,
           "avg_clv": 0.0212,
@@ -4418,22 +4429,40 @@
         ]
       },
       "diary": {
-        "t": "2026-11-30T17:01:03Z",
+        "t": "2026-11-30T21:00:57Z",
         "mood": "Blood in the water. Getting in before the market moves.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
-        "looked": 21,
-        "placed": 3,
-        "wild_choice": "Took a shot: UCLA Bruins at 5.90.",
+        "looked": 22,
+        "placed": 1,
+        "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Arizona Cardinals vs Philadelphia Eagles",
+            "game": "Cleveland Browns vs Cincinnati Bengals",
             "league": "NFL",
-            "pick": "Philadelphia Eagles",
-            "odds": 1.56,
+            "pick": "Cleveland Browns",
+            "odds": 4.05,
             "book": "Unibet (NL)",
-            "edge": 0.0144,
-            "reason": "Odds 1.56 are outside my game (1.6–5.5)."
+            "edge": 0.0047,
+            "reason": "Only +0.47% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Atlanta Falcons vs Detroit Lions",
+            "league": "NFL",
+            "pick": "Detroit Lions -4.5",
+            "odds": 1.91,
+            "book": "BetAnything",
+            "edge": 0.004,
+            "reason": "Only +0.40% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Denver Broncos vs Miami Dolphins",
+            "league": "NFL",
+            "pick": "Miami Dolphins +15",
+            "odds": 1.93,
+            "book": "Coolbet",
+            "edge": 0.0022,
+            "reason": "Only +0.22% edge. I need +1.0% before I move."
           },
           {
             "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
@@ -4441,26 +4470,8 @@
             "pick": "Wake Forest Demon Deacons +3.5",
             "odds": 1.95,
             "book": "Everygame",
-            "edge": 0.0079,
-            "reason": "Only +0.79% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Indiana Hoosiers vs UCLA Bruins",
-            "league": "College football (US)",
-            "pick": "UCLA Bruins",
-            "odds": 5.9,
-            "book": "BetAnything",
-            "edge": 0.0067,
-            "reason": "Odds 5.90 are outside my game (1.6–5.5)."
-          },
-          {
-            "game": "Los Angeles Rams vs Kansas City Chiefs",
-            "league": "NFL",
-            "pick": "Kansas City Chiefs",
-            "odds": 1.87,
-            "book": "Matchbook",
-            "edge": -0.0097,
-            "reason": "I've learned to stay away from NFL winner at these odds."
+            "edge": 0.0003,
+            "reason": "Only +0.03% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -4793,14 +4804,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 1928,
+            "n": 1932,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1710,
+            "n": 1734,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -4835,7 +4846,7 @@
           }
         ],
         "rules": 0,
-        "studied": 338,
+        "studied": 339,
         "resolved": 317
       }
     }
@@ -5078,6 +5089,47 @@
         "Full Kelly says 1.0% of my fund. I play 0.99× Kelly, capped at 10%: 4.72 of my 431.32.",
         "I read 14 articles about New York Giants lately (nothing that changes much): “Malachi Fields becoming exactly what Giants envisioned after monster game: ‘Absolute stud’”",
         "I read 26 articles about San Francisco 49ers lately (bad news for them): “Cowboys, Colts caught in George Kittle crosshairs with hysterical 49ers trade jabs”",
+        "Blood in the water. Getting in before the market moves."
+      ]
+    },
+    {
+      "id": "b447fab53534af892f98a74eae26c1c6-shark-h2h",
+      "strategy": "shark",
+      "placed_at": "2026-11-30T21:00:57Z",
+      "league_key": "americanfootball_nfl",
+      "league": "NFL",
+      "sport": "American football",
+      "event_id": "b447fab53534af892f98a74eae26c1c6",
+      "game": "Cleveland Browns vs Cincinnati Bengals",
+      "home": "Cleveland Browns",
+      "away": "Cincinnati Bengals",
+      "start": "2026-12-06T18:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Cleveland Browns",
+      "point": null,
+      "pick": "Cleveland Browns",
+      "book": "Tipico",
+      "book_key": "tipico_de",
+      "odds": 4.1,
+      "eff_odds": 4.1,
+      "fair_odds": 4.031,
+      "edge": 0.0171,
+      "stake": 3.55,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Cleveland Browns at 24.8%. That makes the fair price 4.03.",
+        "Tipico pays 4.10. That is +1.7% above fair. My bar is +1.0%.",
+        "My record on NFL winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm ⚡ Sharp: stakes ×1.15.",
+        "Full Kelly says 0.6% of my fund. I play 0.99× Kelly, capped at 10%: 3.55 of my 436.34.",
+        "I read 31 articles about Cleveland Browns lately (bad news for them): “From Deshaun Watson cheers to Rams&#39; running, what stood out in NFL Week 12 | Monday Morning JB”",
+        "I read 6 articles about Cincinnati Bengals lately (nothing that changes much): “Favorites, longshots to be next Cincinnati Bearcats football coach”",
         "Blood in the water. Getting in before the market moves."
       ]
     },
@@ -5699,6 +5751,47 @@
       ]
     },
     {
+      "id": "6f9f1ab05990653e8c9b6dc806d9ecae-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-11-30T21:00:57Z",
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "6f9f1ab05990653e8c9b6dc806d9ecae",
+      "game": "Sacramento Kings vs New Orleans Pelicans",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans",
+      "start": "2026-12-01T03:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Sacramento Kings",
+      "point": null,
+      "pick": "Sacramento Kings",
+      "book": "Matchbook",
+      "book_key": "matchbook",
+      "odds": 2.22,
+      "eff_odds": 2.1956,
+      "fair_odds": 2.148,
+      "edge": 0.0224,
+      "stake": 16.47,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Sacramento Kings at 46.6%. That makes the fair price 2.15.",
+        "Matchbook pays 2.22 (2.20 after the exchange fee). That is +2.2% above fair. My bar is +1.5%.",
+        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.9% of my fund. I play 1× Kelly, capped at 10%: 16.47 of my 520.58.",
+        "I read 1 article about Sacramento Kings lately (nothing that changes much): “Wolves 116, Kings 98: Share the Load”",
+        "I read 1 article about New Orleans Pelicans lately (bad news for them): “Warriors&#39; Stephen Curry targeting Dec. 7 vs. Pelicans for return from torn oblique muscle”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "2cdaecba7c0bff9b58a48a82e6ee17a7-shark-h2h",
       "strategy": "shark",
       "placed_at": "2026-11-24T05:01:01Z",
@@ -5773,6 +5866,44 @@
         "I read 2 articles about Milwaukee Bucks lately (nothing that changes much): “Jazz reportedly sign free-agent guard Cam Thomas to 2-year contract”",
         "I read 8 articles about San Antonio Spurs lately (nothing that changes much): “Wembanyama scores 40 as Spurs blow out Celtics at home”",
         "My choice, tiny stake: 1.30 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
+      "id": "31e81e4a50181633553a1cc4f91472de-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-11-30T21:00:57Z",
+      "gut": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "31e81e4a50181633553a1cc4f91472de",
+      "game": "Dallas Mavericks vs Boston Celtics",
+      "home": "Dallas Mavericks",
+      "away": "Boston Celtics",
+      "start": "2026-12-01T01:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Dallas Mavericks",
+      "point": null,
+      "pick": "Dallas Mavericks",
+      "book": "Matchbook",
+      "book_key": "matchbook",
+      "odds": 2.26,
+      "eff_odds": 2.2348,
+      "fair_odds": 2.23,
+      "edge": 0.002,
+      "stake": 2.6,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "The sharp money is moving to Dallas Mavericks: its chance went from 42% to 45% since I first looked.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 7 articles about Boston Celtics lately (nothing that changes much): “Highlights: Victor Wembanyama bullies his way to 40 in win over the Celtics”",
+        "A hunch gets a small stake: 2.60 (0.5% of my fund). My gut is trusted 73% right now, and every hunch is graded against the market."
       ]
     },
     {
@@ -12454,143 +12585,10 @@
         "I read 3 articles about Inter Miami CF lately (nothing that changes much): “Klinsmann: ‘Inter have to be very careful against Stuttgart, Esposito a step ahead of Tresoldi’”",
         "A hunch gets a small stake: 2.26 (0.5% of my fund). My gut is trusted 10% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "7597feb141f43dac0aadd1c931ec3fac-quant-h2h-wild",
-      "strategy": "quant",
-      "placed_at": "2026-11-27T05:00:57Z",
-      "wild": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "7597feb141f43dac0aadd1c931ec3fac",
-      "game": "Washington St Cougars vs Idaho Vandals",
-      "home": "Washington St Cougars",
-      "away": "Idaho Vandals",
-      "start": "2026-11-28T01:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Idaho Vandals",
-      "point": null,
-      "pick": "Idaho Vandals",
-      "book": "GTbets",
-      "book_key": "gtbets",
-      "odds": 6.8,
-      "eff_odds": 6.8,
-      "fair_odds": 6.395,
-      "edge": 0.0634,
-      "stake": 1.15,
-      "status": "lost",
-      "closing_fair_odds": 7.089,
-      "clv": -0.0408,
-      "profit": -1.15,
-      "score": "Washington St Cougars 69 - 61 Idaho Vandals",
-      "settled_at": "2026-11-28T07:15:34Z",
-      "thoughts": [
-        "Wild one: Idaho Vandals at 6.80. The market gives it 16%.",
-        "Feeling sharp after beating the market 4 times in a row.",
-        "Statistically silly. Doing it anyway, for science.",
-        "My choice, tiny stake: 1.15 (0.25% of my fund). Kept out of my serious record."
-      ]
-    },
-    {
-      "id": "d41c0bb8557bb274bce7d03b0dd33d3a-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-27T21:01:00Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "d41c0bb8557bb274bce7d03b0dd33d3a",
-      "game": "North Dakota St Bison vs North Texas Mean Green",
-      "home": "North Dakota St Bison",
-      "away": "North Texas Mean Green",
-      "start": "2026-11-28T01:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "North Dakota St Bison",
-      "point": null,
-      "pick": "North Dakota St Bison",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 3.3,
-      "eff_odds": 3.3,
-      "fair_odds": 3.214,
-      "edge": 0.0267,
-      "stake": 4.71,
-      "status": "lost",
-      "closing_fair_odds": 3.245,
-      "clv": 0.0171,
-      "profit": -4.71,
-      "score": "North Dakota St Bison 73 - 75 North Texas Mean Green",
-      "settled_at": "2026-11-28T07:15:34Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates North Dakota St Bison at 31.1%. That makes the fair price 3.21.",
-        "Unibet (NL) pays 3.30. That is +2.7% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.2% of my fund. I play 0.6× Kelly, capped at 7%: 4.71 of my 452.88.",
-        "I read 1 article about North Texas Mean Green lately (nothing that changes much): “Scoring each round of the Draymond Green vs. Eddie Johnson beef, which goes back further than you think”",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "ebb91d3cb7c017b0bf6de2b333909d71-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-27T21:01:00Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "ebb91d3cb7c017b0bf6de2b333909d71",
-      "game": "UC Davis Aggies vs Pacific Tigers",
-      "home": "UC Davis Aggies",
-      "away": "Pacific Tigers",
-      "start": "2026-11-28T01:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "UC Davis Aggies",
-      "point": null,
-      "pick": "UC Davis Aggies",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 3.5,
-      "eff_odds": 3.5,
-      "fair_odds": 3.365,
-      "edge": 0.0401,
-      "stake": 6.52,
-      "status": "lost",
-      "closing_fair_odds": 3.252,
-      "clv": 0.0763,
-      "profit": -6.52,
-      "score": "UC Davis Aggies 61 - 78 Pacific Tigers",
-      "settled_at": "2026-11-28T07:15:34Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates UC Davis Aggies at 29.7%. That makes the fair price 3.37.",
-        "Unibet (NL) pays 3.50. That is +4.0% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.6% of my fund. I play 0.6× Kelly, capped at 7%: 6.52 of my 452.88.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
     {
-      "t": "2026-11-30T18:00:59Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
-      "t": "2026-11-30T18:00:59Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T18:00:59Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
-    {
-      "t": "2026-11-30T18:15:35Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T18:15:35Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
@@ -12693,6 +12691,22 @@
     {
       "t": "2026-11-30T20:45:32Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
+    },
+    {
+      "t": "2026-11-30T21:00:57Z",
+      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
+    },
+    {
+      "t": "2026-11-30T21:00:57Z",
+      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T21:00:57Z",
+      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T21:00:57Z",
+      "text": "Placed 3 practice bets:\n- The Quant: **Sacramento Kings** (Winner) in Sacramento Kings vs New Orleans Pelicans (NBA) at 2.22 on Matchbook, stake 16.47, edge +2.2%\n- The Shark: **Cleveland Browns** (Winner) in Cleveland Browns vs Cincinnati Bengals (NFL) at 4.1 on Tipico, stake 3.55, edge +1.7%\n- The Quant 💭 gut: **Dallas Mavericks** (Winner) in Dallas Mavericks vs Boston Celtics (NBA) at 2.26 on Matchbook, stake 2.60, edge +0.2%"
     }
   ]
 }
