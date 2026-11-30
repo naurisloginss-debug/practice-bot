@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:30:46Z",
+  "updated": "2026-11-30T00:45:38Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -497,7 +497,7 @@
           {
             "text": "Bets checked against the market",
             "target": 70,
-            "now": 0
+            "now": 1
           },
           {
             "text": "Beat the market on",
@@ -536,8 +536,8 @@
           "cautious": 0.0216,
           "beat": 0.6792,
           "challenges": 0.706,
-          "traits": 4,
-          "score": 36.73
+          "traits": 3,
+          "score": 34.73
         },
         {
           "who": "shark",
@@ -560,8 +560,8 @@
           "cautious": 0.0063,
           "beat": 0.6477,
           "challenges": 0.562,
-          "traits": 4,
-          "score": 20.09
+          "traits": 3,
+          "score": 18.09
         }
       ],
       "ranking": [
@@ -572,7 +572,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 15232,
+  "credits_left": 15229,
   "last_scan": "2026-11-29@21",
   "strategies": {
     "lizard": {
@@ -618,7 +618,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 450.54,
+      "fund": 448.5,
       "lessons": [
         {
           "kind": "avoid",
@@ -667,12 +667,12 @@
         }
       ],
       "bets": 185,
-      "open": 11,
+      "open": 10,
       "won": 56,
-      "lost": 118,
-      "staked": 628.92,
-      "profit": -49.46,
-      "roi": -0.0786,
+      "lost": 119,
+      "staked": 630.96,
+      "profit": -51.5,
+      "roi": -0.0816,
       "avg_edge": 0.0318,
       "avg_clv": 0.014,
       "beat_close": 0.6337,
@@ -1377,6 +1377,10 @@
         {
           "t": "2026-11-29T23:45:31Z",
           "fund": 450.54
+        },
+        {
+          "t": "2026-11-30T00:45:38Z",
+          "fund": 448.5
         }
       ],
       "by_league": [
@@ -1401,7 +1405,7 @@
         {
           "name": "Primera División (Argentina)",
           "bets": 5,
-          "profit": -11.32,
+          "profit": -13.36,
           "roi": -1.0,
           "avg_clv": 0.0391,
           "beat_close": 0.6,
@@ -1529,8 +1533,8 @@
         {
           "name": "Winner",
           "bets": 148,
-          "profit": -32.98,
-          "roi": -0.0778,
+          "profit": -35.02,
+          "roi": -0.0822,
           "avg_clv": 0.0119,
           "beat_close": 0.6042,
           "clv_count": 144
@@ -1540,8 +1544,8 @@
         {
           "name": "Football",
           "bets": 185,
-          "profit": -49.46,
-          "roi": -0.0786,
+          "profit": -51.5,
+          "roi": -0.0816,
           "avg_clv": 0.014,
           "beat_close": 0.6337,
           "clv_count": 172
@@ -1570,8 +1574,8 @@
       "pounce": {
         "bets": 8,
         "won": 1,
-        "lost": 6,
-        "profit": -6.5,
+        "lost": 7,
+        "profit": -8.54,
         "avg_clv": 0.0962,
         "measured": 8
       },
@@ -1717,7 +1721,7 @@
           "soccer_greece_super_league",
           "soccer_mexico_ligamx"
         ],
-        "curiosity": 0.65,
+        "curiosity": 0.5,
         "scouts": 44,
         "scout_clv": 0.0054,
         "scout_measured": 39
@@ -1868,17 +1872,6 @@
           "on": 0.0158,
           "off": 0.0104,
           "bets": 28
-        },
-        {
-          "id": "explorer",
-          "emoji": "🧭",
-          "title": "Adventurous",
-          "effect": "15% more curious.",
-          "from": "Explorer day",
-          "since": "2026-11-30T00:30:46Z",
-          "on": 0.0093,
-          "off": 0.0152,
-          "bets": 4
         }
       ],
       "self_rules": {
@@ -2088,7 +2081,7 @@
         ],
         "rules": 0,
         "studied": 404,
-        "resolved": 365
+        "resolved": 366
       }
     },
     "quant": {
@@ -2106,7 +2099,7 @@
         "min_edge": 0.015,
         "odds": [
           1.6,
-          5.5
+          4.5
         ],
         "stop_below": 100
       },
@@ -3248,17 +3241,6 @@
           "on": 0.0551,
           "off": 0.0147,
           "bets": 30
-        },
-        {
-          "id": "underdog",
-          "emoji": "🐶",
-          "title": "Underdog lover",
-          "effect": "Allows underdogs at odds up to 1.0 higher.",
-          "from": "Underdog hunter",
-          "since": "2026-11-30T00:30:46Z",
-          "on": 0.0035,
-          "off": 0.0275,
-          "bets": 12
         }
       ],
       "self_rules": {
@@ -3491,9 +3473,9 @@
       "profit": -51.86,
       "roi": -0.1045,
       "avg_edge": 0.0306,
-      "avg_clv": 0.0223,
-      "beat_close": 0.5887,
-      "clv_count": 141,
+      "avg_clv": 0.0212,
+      "beat_close": 0.5845,
+      "clv_count": 142,
       "history": [
         {
           "t": "2026-11-07T16:00:52Z",
@@ -4119,9 +4101,9 @@
           "bets": 54,
           "profit": 28.82,
           "roi": 0.2235,
-          "avg_clv": 0.03,
-          "beat_close": 0.561,
-          "clv_count": 41
+          "avg_clv": 0.0263,
+          "beat_close": 0.5476,
+          "clv_count": 42
         },
         {
           "name": "College football (US)",
@@ -4139,9 +4121,9 @@
           "bets": 131,
           "profit": -41.0,
           "roi": -0.1078,
-          "avg_clv": 0.0246,
-          "beat_close": 0.5968,
-          "clv_count": 124
+          "avg_clv": 0.0234,
+          "beat_close": 0.592,
+          "clv_count": 125
         },
         {
           "name": "Spread",
@@ -4168,16 +4150,16 @@
           "bets": 170,
           "profit": -51.86,
           "roi": -0.1045,
-          "avg_clv": 0.0223,
-          "beat_close": 0.5887,
-          "clv_count": 141
+          "avg_clv": 0.0212,
+          "beat_close": 0.5845,
+          "clv_count": 142
         }
       ],
       "gut": {
         "bets": 28,
-        "measured": 24,
-        "avg_clv": 0.0245,
-        "beat": 0.5,
+        "measured": 25,
+        "avg_clv": 0.0184,
+        "beat": 0.48,
         "trust": 0.75,
         "base": 0.65,
         "won": 8,
@@ -5125,8 +5107,8 @@
       "edge": 0.0031,
       "stake": 2.44,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.507,
+      "clv": -0.1281,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -6020,12 +6002,12 @@
       "fair_odds": 7.873,
       "edge": 0.1406,
       "stake": 2.04,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 7.953,
       "clv": 0.1291,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.04,
+      "score": "Rosario Central 2 - 2 Barracas Central",
+      "settled_at": "2026-11-30T00:45:38Z",
       "thoughts": [
         "⚡ Betfair pays 9.40 for Barracas Central. Fair is 7.87: +14.1%. That's huge.",
         "Either they're slow to update, or I'm missing something. I'll pounce carefully and let the final price tell me.",
@@ -12399,18 +12381,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-29T22:45:36Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-29T23:00:59Z",
-      "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
-    },
-    {
-      "t": "2026-11-29T23:00:59Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
       "t": "2026-11-29T23:00:59Z",
       "text": "Results:\n- Won +7.05: Cremonese (Winner) in Sampdoria vs Cremonese (Sampdoria 1 - 2 Cremonese)\n- Lost -6.19: Under 2.5 (Total) in Lyon vs AS Monaco (Lyon 1 - 3 AS Monaco)\n- Won +7.84: Toulouse (Winner) in Toulouse vs Rennes (Toulouse 3 - 2 Rennes)"
     },
@@ -12517,6 +12487,18 @@
     {
       "t": "2026-11-30T00:30:46Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
+    },
+    {
+      "t": "2026-11-30T00:45:38Z",
+      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T00:45:38Z",
+      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
+    },
+    {
+      "t": "2026-11-30T00:45:38Z",
+      "text": "Results:\n- Lost -2.04: Barracas Central (Winner) in Rosario Central vs Barracas Central (Rosario Central 2 - 2 Barracas Central)"
     }
   ]
 }
