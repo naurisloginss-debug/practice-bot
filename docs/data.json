@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:00:58Z",
+  "updated": "2026-12-01T09:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19800,
+  "credits_left": 19798,
   "last_scan": "2026-12-01@9",
   "strategies": {
     "lizard": {
@@ -2177,7 +2177,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 525.87,
+      "fund": 502.77,
       "lessons": [
         {
           "kind": "avoid",
@@ -2216,12 +2216,12 @@
         }
       ],
       "bets": 222,
-      "open": 19,
-      "won": 80,
-      "lost": 123,
-      "staked": 1213.98,
-      "profit": 25.87,
-      "roi": 0.0213,
+      "open": 14,
+      "won": 81,
+      "lost": 127,
+      "staked": 1245.51,
+      "profit": 2.77,
+      "roi": 0.0022,
       "avg_edge": 0.0295,
       "avg_clv": 0.0247,
       "beat_close": 0.6034,
@@ -3042,14 +3042,34 @@
         {
           "t": "2026-12-01T08:30:46Z",
           "fund": 525.87
+        },
+        {
+          "t": "2026-12-01T09:15:33Z",
+          "fund": 517.31
+        },
+        {
+          "t": "2026-12-01T09:15:33Z",
+          "fund": 514.71
+        },
+        {
+          "t": "2026-12-01T09:15:33Z",
+          "fund": 521.84
+        },
+        {
+          "t": "2026-12-01T09:15:33Z",
+          "fund": 505.37
+        },
+        {
+          "t": "2026-12-01T09:15:33Z",
+          "fund": 502.77
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 63,
-          "profit": 28.63,
-          "roi": 0.1324,
+          "profit": 5.53,
+          "roi": 0.0223,
           "avg_clv": 0.0281,
           "beat_close": 0.5789,
           "clv_count": 57
@@ -3077,8 +3097,8 @@
         {
           "name": "Winner",
           "bets": 175,
-          "profit": 25.59,
-          "roi": 0.0368,
+          "profit": 2.49,
+          "roi": 0.0034,
           "avg_clv": 0.0288,
           "beat_close": 0.6273,
           "clv_count": 161
@@ -3106,8 +3126,8 @@
         {
           "name": "Basketball",
           "bets": 222,
-          "profit": 25.87,
-          "roi": 0.0213,
+          "profit": 2.77,
+          "roi": 0.0022,
           "avg_clv": 0.0247,
           "beat_close": 0.6034,
           "clv_count": 179
@@ -3121,15 +3141,15 @@
         "trust": 0.75,
         "base": 0.4,
         "won": 13,
-        "lost": 18,
-        "profit": -1.22
+        "lost": 20,
+        "profit": -6.42
       },
       "wild": {
         "bets": 16,
-        "won": 2,
+        "won": 3,
         "lost": 12,
-        "profit": -3.23,
-        "best": 5.3,
+        "profit": 3.9,
+        "best": 6.6,
         "avg_clv": 0.0467,
         "appetite": 0.55
       },
@@ -3569,24 +3589,24 @@
           },
           {
             "conf": "solid",
-            "n": 177,
+            "n": 179,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 177 games"
+            "detail": "48% happened, 50% priced, 179 games"
           },
           {
             "conf": "solid",
-            "n": 147,
+            "n": 149,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "52% happened, 53% priced, 147 games"
+            "detail": "51% happened, 53% priced, 149 games"
           },
           {
             "conf": "solid",
-            "n": 147,
+            "n": 149,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "48% happened, 47% priced, 147 games"
+            "detail": "49% happened, 47% priced, 149 games"
           },
           {
             "conf": "solid",
@@ -3598,7 +3618,7 @@
         ],
         "rules": 0,
         "studied": 1169,
-        "resolved": 1127
+        "resolved": 1129
       }
     },
     "shark": {
@@ -6721,12 +6741,12 @@
       "fair_odds": 2.148,
       "edge": 0.0224,
       "stake": 16.47,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.141,
       "clv": 0.0254,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -16.47,
+      "score": "Sacramento Kings 105 - 113 New Orleans Pelicans",
+      "settled_at": "2026-12-01T09:15:33Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Sacramento Kings at 46.6%. That makes the fair price 2.15.",
         "Matchbook pays 2.22 (2.20 after the exchange fee). That is +2.2% above fair. My bar is +1.5%.",
@@ -6801,12 +6821,12 @@
       "fair_odds": 6.087,
       "edge": 0.0659,
       "stake": 1.3,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 3.969,
       "clv": 0.6346,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 7.13,
+      "score": "Milwaukee Bucks 132 - 125 San Antonio Spurs",
+      "settled_at": "2026-12-01T09:15:33Z",
       "thoughts": [
         "Wild one: Milwaukee Bucks at 6.60. The market gives it 16%.",
         "Statistically silly. Doing it anyway, for science.",
@@ -6840,12 +6860,12 @@
       "fair_odds": 2.23,
       "edge": 0.002,
       "stake": 2.6,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.385,
       "clv": -0.0628,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.6,
+      "score": "Dallas Mavericks 101 - 125 Boston Celtics",
+      "settled_at": "2026-12-01T09:15:33Z",
       "thoughts": [
         "The sharp money is moving to Dallas Mavericks: its chance went from 42% to 45% since I first looked.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
@@ -6994,12 +7014,12 @@
       "fair_odds": 3.647,
       "edge": 0.0267,
       "stake": 8.56,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.818,
       "clv": -0.0194,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -8.56,
+      "score": "Brooklyn Nets 101 - 109 Oklahoma City Thunder",
+      "settled_at": "2026-12-01T09:15:33Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Brooklyn Nets at 27.4%. That makes the fair price 3.65.",
         "Matchbook pays 3.80 (3.74 after the exchange fee). That is +2.7% above fair. My bar is +1.5%.",
@@ -7036,12 +7056,12 @@
       "fair_odds": 3.236,
       "edge": 0.0137,
       "stake": 2.6,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.816,
       "clv": 0.1649,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.6,
+      "score": "Houston Rockets 110 - 105 Los Angeles Lakers",
+      "settled_at": "2026-12-01T09:15:33Z",
       "thoughts": [
         "I read that Houston Rockets have trouble: “Sixers sorely shorthanded to finish back-to-back against Rockets”. The price on Los Angeles Lakers may not have caught up yet.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
@@ -12661,10 +12681,6 @@
   "log": [
     {
       "t": "2026-11-30T22:00:56Z",
-      "text": "🧬 🧮 The Quant dropped the 🦅 Sharp-eyed trait: it stopped working (+1.7% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T22:00:56Z",
       "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
     },
     {
@@ -12778,6 +12794,10 @@
     {
       "t": "2026-12-01T09:00:58Z",
       "text": "Placed 2 practice bets:\n- The Lizard: **Cruzeiro** (Winner) in Cruzeiro vs Internacional (Brasileirão (Brazil)) at 2.62 on William Hill, stake 6.58, edge +2.0%\n- The Lizard: **San Jose Earthquakes -0.5** (Spread) in San Jose Earthquakes vs Houston Dynamo (MLS (USA)) at 2.21 on BetAnything, stake 22.61, edge +5.9%"
+    },
+    {
+      "t": "2026-12-01T09:15:33Z",
+      "text": "Results:\n- Lost -8.56: Brooklyn Nets (Winner) in Brooklyn Nets vs Oklahoma City Thunder (Brooklyn Nets 101 - 109 Oklahoma City Thunder)\n- Lost -2.60: Los Angeles Lakers (Winner) in Houston Rockets vs Los Angeles Lakers (Houston Rockets 110 - 105 Los Angeles Lakers)\n- Won +7.13: Milwaukee Bucks (Winner) in Milwaukee Bucks vs San Antonio Spurs (Milwaukee Bucks 132 - 125 San Antonio Spurs)\n- Lost -16.47: Sacramento Kings (Winner) in Sacramento Kings vs New Orleans Pelicans (Sacramento Kings 105 - 113 New Orleans Pelicans)\n- Lost -2.60: Dallas Mavericks (Winner) in Dallas Mavericks vs Boston Celtics (Dallas Mavericks 101 - 125 Boston Celtics)"
     }
   ]
 }
