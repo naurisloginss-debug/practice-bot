@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:01:03Z",
+  "updated": "2026-12-01T03:15:32Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19928,
+  "credits_left": 19926,
   "last_scan": "2026-12-01@2",
   "strategies": {
     "lizard": {
@@ -2177,7 +2177,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 520.58,
+      "fund": 511.28,
       "lessons": [
         {
           "kind": "avoid",
@@ -2216,12 +2216,12 @@
         }
       ],
       "bets": 208,
-      "open": 9,
+      "open": 8,
       "won": 79,
-      "lost": 120,
-      "staked": 1172.7,
-      "profit": 20.58,
-      "roi": 0.0175,
+      "lost": 121,
+      "staked": 1182.0,
+      "profit": 11.28,
+      "roi": 0.0095,
       "avg_edge": 0.0298,
       "avg_clv": 0.0247,
       "beat_close": 0.6034,
@@ -3026,14 +3026,18 @@
         {
           "t": "2026-11-30T05:45:31Z",
           "fund": 520.58
+        },
+        {
+          "t": "2026-12-01T03:15:32Z",
+          "fund": 511.28
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 61,
-          "profit": 37.93,
-          "roi": 0.1834,
+          "profit": 28.63,
+          "roi": 0.1324,
           "avg_clv": 0.0281,
           "beat_close": 0.5789,
           "clv_count": 57
@@ -3061,8 +3065,8 @@
         {
           "name": "Winner",
           "bets": 162,
-          "profit": 20.3,
-          "roi": 0.031,
+          "profit": 11.0,
+          "roi": 0.0166,
           "avg_clv": 0.0288,
           "beat_close": 0.6273,
           "clv_count": 161
@@ -3090,8 +3094,8 @@
         {
           "name": "Basketball",
           "bets": 208,
-          "profit": 20.58,
-          "roi": 0.0175,
+          "profit": 11.28,
+          "roi": 0.0095,
           "avg_clv": 0.0247,
           "beat_close": 0.6034,
           "clv_count": 179
@@ -3523,24 +3527,24 @@
           },
           {
             "conf": "solid",
-            "n": 172,
+            "n": 177,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 172 games"
+            "detail": "48% happened, 50% priced, 177 games"
           },
           {
             "conf": "solid",
-            "n": 142,
+            "n": 147,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "51% happened, 54% priced, 142 games"
+            "detail": "52% happened, 53% priced, 147 games"
           },
           {
             "conf": "solid",
-            "n": 142,
+            "n": 147,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "49% happened, 46% priced, 142 games"
+            "detail": "48% happened, 47% priced, 147 games"
           },
           {
             "conf": "solid",
@@ -3552,7 +3556,7 @@
         ],
         "rules": 0,
         "studied": 1129,
-        "resolved": 1116
+        "resolved": 1121
       }
     },
     "shark": {
@@ -6363,12 +6367,12 @@
       "fair_odds": 2.363,
       "edge": 0.0156,
       "stake": 9.3,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.446,
       "clv": -0.0187,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -9.3,
+      "score": "Charlotte Hornets 115 - 103 Washington Wizards",
+      "settled_at": "2026-12-01T03:15:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Washington Wizards at 42.3%. That makes the fair price 2.36.",
         "BetOnline.ag pays 2.40. That is +1.6% above fair. My bar is +1.5%.",
@@ -12593,10 +12597,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T21:15:32Z",
-      "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T21:30:47Z",
       "text": "🧬 🦎 The Lizard made Explorer day part of its character: 🧭 Adventurous. It completed the challenge on 2026-11-29 and its bets beat the market by +0.9%. 15% more curious."
     },
@@ -12711,6 +12711,10 @@
     {
       "t": "2026-12-01T01:01:01Z",
       "text": "Placed 5 practice bets:\n- The Shark: **Under 52.5** (Total) in Atlanta Falcons vs Detroit Lions (NFL) at 1.95 on BetOnline.ag, stake 5.38, edge +1.0%\n- The Lizard 🧭 scout: **Boulogne** (Winner) in Boulogne vs Pau FC (Ligue 2 (France 2)) at 2.43 on Unibet (NL), stake 2.27, edge +1.6%\n- The Lizard 🧭 scout: **Nantes** (Winner) in Montpellier vs Nantes (Ligue 2 (France 2)) at 2.75 on Unibet (NL), stake 2.27, edge +0.6%\n- The Lizard 🧭 scout: **Under 2.5** (Total) in Chesterfield FC vs Exeter City (League Two (England 4)) at 2.1 on Unibet (SE), stake 2.27, edge +0.6%\n- The Lizard 🎲 wild: **Draw** (Winner) in Bayern Munich vs SC Paderborn (Bundesliga - Germany) at 9.6 on Matchbook, stake 1.13, edge +4.8%"
+    },
+    {
+      "t": "2026-12-01T03:15:32Z",
+      "text": "Results:\n- Lost -9.30: Washington Wizards (Winner) in Charlotte Hornets vs Washington Wizards (Charlotte Hornets 115 - 103 Washington Wizards)"
     }
   ]
 }
