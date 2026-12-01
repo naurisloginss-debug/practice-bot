@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:15:32Z",
+  "updated": "2026-12-01T02:30:45Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -12,7 +12,7 @@
       "lizard",
       "shark"
     ],
-    "grower": null,
+    "grower": "quant",
     "talk": [
       {
         "who": "quant",
@@ -220,9 +220,9 @@
         ]
       },
       "quant": {
-        "iq": 158,
-        "iq_gain": 0,
-        "streak": 0,
+        "iq": 159,
+        "iq_gain": 1,
+        "streak": 1,
         "best_streak": 9,
         "achievements": [
           {
@@ -333,17 +333,17 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 10
+            "now": 11
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 50,
+            "now": 55,
             "unit": "%",
             "pending": false
           }
         ],
-        "score": 267,
+        "score": 268,
         "trophies": [
           {
             "kind": "mastermind",
@@ -551,14 +551,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 111,
+          "measured": 112,
           "need": 0,
           "clv": 0.0252,
           "cautious": 0.0187,
-          "beat": 0.6577,
+          "beat": 0.6607,
           "challenges": 0.722,
           "traits": 3,
-          "score": 31.45
+          "score": 31.57
         },
         {
           "who": "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19931,
+  "credits_left": 19928,
   "last_scan": "2026-12-01@2",
   "strategies": {
     "lizard": {
@@ -1626,7 +1626,7 @@
         "measured": 8
       },
       "reading": {
-        "week": 106,
+        "week": 77,
         "latest": [
           {
             "t": "2026-11-30T22:15:00Z",
@@ -1640,13 +1640,6 @@
             "title": "Football Italia Show: Juventus slapped, Jones’ Inter progress, Lazio’s inspiring meme",
             "link": "https://football-italia.net/football-italia-juventus-learn-jones-lazio/",
             "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T16:42:14Z",
-            "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
             "tone": 1
           },
           {
@@ -1664,9 +1657,16 @@
             "tone": -1
           },
           {
-            "t": "2026-11-30T13:35:18Z",
-            "title": "West Ham's Bowen could face lengthy injury lay-off",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+            "t": "2026-11-27T15:03:12Z",
+            "title": "What happens now for Bayern Munich and Musiala?",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": 1
+          },
+          {
+            "t": "2026-11-24T19:58:58Z",
+            "title": "Bayern hold 'constructive' talks over Musiala's health",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c9x2ejnypp8jo?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
           }
@@ -2202,12 +2202,12 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+2.8% vs the market, beat it on 67% of 81 bets"
+          "detail": "+2.8% vs the market, beat it on 67% of 82 bets"
         },
         {
           "kind": "favour",
           "text": "Backing harder: NBA · winner",
-          "detail": "+1.7% vs the market, beat it on 67% of 33 bets"
+          "detail": "+1.8% vs the market, beat it on 68% of 34 bets"
         },
         {
           "kind": "favour",
@@ -2224,8 +2224,8 @@
       "roi": 0.0175,
       "avg_edge": 0.0298,
       "avg_clv": 0.0247,
-      "beat_close": 0.6011,
-      "clv_count": 178,
+      "beat_close": 0.6034,
+      "clv_count": 179,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -3034,9 +3034,9 @@
           "bets": 61,
           "profit": 37.93,
           "roi": 0.1834,
-          "avg_clv": 0.0282,
-          "beat_close": 0.5714,
-          "clv_count": 56
+          "avg_clv": 0.0281,
+          "beat_close": 0.5789,
+          "clv_count": 57
         },
         {
           "name": "College basketball (US)",
@@ -3064,8 +3064,8 @@
           "profit": 20.3,
           "roi": 0.031,
           "avg_clv": 0.0288,
-          "beat_close": 0.625,
-          "clv_count": 160
+          "beat_close": 0.6273,
+          "clv_count": 161
         },
         {
           "name": "Spread",
@@ -3093,8 +3093,8 @@
           "profit": 20.58,
           "roi": 0.0175,
           "avg_clv": 0.0247,
-          "beat_close": 0.6011,
-          "clv_count": 178
+          "beat_close": 0.6034,
+          "clv_count": 179
         }
       ],
       "gut": {
@@ -3126,8 +3126,36 @@
         "measured": 2
       },
       "reading": {
-        "week": 96,
+        "week": 113,
         "latest": [
+          {
+            "t": "2026-12-01T00:02:43Z",
+            "title": "Pistons vs. Nuggets Discussion: Game Time, TV, Odds, and More",
+            "link": "https://sports.yahoo.com/nba/articles/pistons-vs-nuggets-discussion-game-000243196.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T22:04:09Z",
+            "title": "LeBron, Embiid not listed on injury report as Sixers kick off Memphis-Denver back-to-back",
+            "link": "https://sports.yahoo.com/nba/articles/lebron-embiid-not-listed-injury-220409232.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T21:41:43Z",
+            "title": "Myles Turner out for six weeks with MCL sprain",
+            "link": "https://sports.yahoo.com/nba/articles/myles-turner-six-weeks-mcl-214143813.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T21:23:43Z",
+            "title": "Checking in on the banged-up Jazz before Tuesday at Chase Center",
+            "link": "https://sports.yahoo.com/nba/articles/checking-banged-jazz-tuesday-chase-212343230.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-11-30T20:55:46Z",
             "title": "Tyrese Haliburton officially available, set to return to Pacers Tuesday vs. Cavaliers",
@@ -3141,34 +3169,6 @@
             "link": "https://sports.yahoo.com/nba/articles/tyrese-haliburton-return-injury-save-204540072.html",
             "source": "sports.yahoo.com",
             "tone": -1
-          },
-          {
-            "t": "2026-11-30T20:22:05Z",
-            "title": "Felix Okpara suspended five games for punch",
-            "link": "https://sports.yahoo.com/nba/articles/felix-okpara-suspended-five-games-202205593.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T20:21:23Z",
-            "title": "Cade Cunningham (knee) to miss fourth straight game vs. Nuggets, Victor Wembanyama (back) out vs. Bucks",
-            "link": "https://sports.yahoo.com/nba/breaking-news/article/cade-cunningham-knee-to-miss-fourth-straight-game-vs-nuggets-victor-wembanyama-back-out-vs-bucks-203007939.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T19:22:45Z",
-            "title": "Pacers&#39; Tyrese Haliburton slated to return Tuesday vs. Cavaliers from hamstring strain",
-            "link": "https://sports.yahoo.com/nba/breaking-news/article/pacers-tyrese-haliburton-slated-to-return-tuesday-vs-cavaliers-from-hamstring-strain-192245831.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T19:22:45Z",
-            "title": "Pacers&#39; Tyrese Haliburton slated to return Tuesday vs. Cavaliers from 16-game absence",
-            "link": "https://sports.yahoo.com/nba/breaking-news/article/pacers-tyrese-haliburton-slated-to-return-tuesday-vs-cavaliers-from-16-game-absence-211145266.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
           }
         ]
       },
@@ -3198,9 +3198,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 111,
+        "measured": 112,
         "clv": 0.0252,
-        "beat": 0.6577,
+        "beat": 0.6607,
         "cold": false
       },
       "explorer": {
@@ -3376,8 +3376,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 158,
-        "iq_week": 14,
+        "iq": 159,
+        "iq_week": 15,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3489,7 +3489,7 @@
           },
           {
             "d": "2026-12-01",
-            "iq": 158
+            "iq": 159
           }
         ],
         "facts": [
@@ -3509,10 +3509,10 @@
           },
           {
             "conf": "solid",
-            "n": 885,
+            "n": 889,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 885 games"
+            "detail": "49% happened, 50% priced, 889 games"
           },
           {
             "conf": "solid",
@@ -3544,15 +3544,15 @@
           },
           {
             "conf": "solid",
-            "n": 130,
+            "n": 131,
             "z": 0,
-            "text": "When I find value, the market moves my way before kick-off 62% of the time.",
-            "detail": "130 bets measured"
+            "text": "When I find value, the market moves my way before kick-off 63% of the time.",
+            "detail": "131 bets measured"
           }
         ],
         "rules": 0,
         "studied": 1129,
-        "resolved": 1112
+        "resolved": 1116
       }
     },
     "shark": {
@@ -4373,49 +4373,49 @@
         "measured": 6
       },
       "reading": {
-        "week": 398,
+        "week": 410,
         "latest": [
           {
-            "t": "2026-11-30T23:05:08Z",
-            "title": "Commanders won&#39;t speed up Brandon Aiyuk&#39;s timeline due to Antonio Williams injury",
-            "link": "https://sports.yahoo.com/nfl/articles/commanders-wont-speed-brandon-aiyuks-230508425.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T22:40:27Z",
-            "title": "Shane Beamer returning to South Carolina for 2027 despite late-season implosion",
-            "link": "https://sports.yahoo.com/college-football/breaking-news/article/shane-beamer-returning-to-south-carolina-for-2027-despite-late-season-implosion-225628687.html",
+            "t": "2026-12-01T02:00:00Z",
+            "title": "Greg Dortch can be X-factor who provides boost to Bills pass game",
+            "link": "https://sports.yahoo.com/nfl/articles/greg-dortch-x-factor-provides-020000660.html",
             "source": "sports.yahoo.com",
             "tone": 1
           },
           {
-            "t": "2026-11-30T22:32:31Z",
-            "title": "Deion Sanders Says Season Fell Short as Colorado Keeps Him for 2027",
-            "link": "https://sports.yahoo.com/college-football/articles/deion-sanders-says-season-fell-223231942.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T22:30:56Z",
-            "title": "Full practice for Patrick Mahomes",
-            "link": "https://sports.yahoo.com/nfl/articles/full-practice-patrick-mahomes-223056190.html",
+            "t": "2026-12-01T01:23:52Z",
+            "title": "Paul Finebaum Questions Alabama’s Playoff Case Following Iron Bowl Loss",
+            "link": "https://sports.yahoo.com/college-football/articles/paul-finebaum-questions-alabama-playoff-012352237.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T22:28:50Z",
-            "title": "Browns quarterback Watson&#39;s season ended by injury",
-            "link": "https://sports.yahoo.com/nfl/articles/browns-quarterback-watsons-season-ended-214419506.html",
+            "t": "2026-12-01T01:12:12Z",
+            "title": "Jets rookie DE David Bailey avoided serious injury to his knee",
+            "link": "https://sports.yahoo.com/nfl/articles/jets-rookie-david-bailey-avoided-011212391.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-11-30T22:27:05Z",
-            "title": "What a Second Trip to Indianapolis Says About Curt Cignetti’s Hoosiers",
-            "link": "https://sports.yahoo.com/college-football/articles/second-trip-indianapolis-says-curt-222705485.html",
+            "t": "2026-12-01T00:52:00Z",
+            "title": "Gamecocks make it official: Shane Beamer will return in 2027",
+            "link": "https://sports.yahoo.com/college-football/articles/gamecocks-official-shane-beamer-return-005200193.html",
             "source": "sports.yahoo.com",
             "tone": 1
+          },
+          {
+            "t": "2026-12-01T00:31:19Z",
+            "title": "Adam Schefter says J.K. Dobbins wanted out of Denver",
+            "link": "https://sports.yahoo.com/nfl/articles/adam-schefter-says-j-k-003119416.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T00:24:59Z",
+            "title": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
+            "link": "https://sports.yahoo.com/nfl/articles/chargers-rb-kimani-vidal-miss-002459752.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
           }
         ]
       },
@@ -6011,8 +6011,8 @@
       "edge": 0.0224,
       "stake": 16.47,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.141,
+      "clv": 0.0254,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
