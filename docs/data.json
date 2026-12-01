@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:01:03Z",
+  "updated": "2026-12-01T10:15:34Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19789,
+  "credits_left": 19787,
   "last_scan": "2026-12-01@10",
   "strategies": {
     "lizard": {
@@ -3650,7 +3650,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 436.34,
+      "fund": 427.08,
       "lessons": [
         {
           "kind": "avoid",
@@ -3669,12 +3669,12 @@
         }
       ],
       "bets": 182,
-      "open": 17,
+      "open": 16,
       "won": 54,
-      "lost": 110,
-      "staked": 557.45,
-      "profit": -63.66,
-      "roi": -0.1142,
+      "lost": 111,
+      "staked": 566.71,
+      "profit": -72.92,
+      "roi": -0.1287,
       "avg_edge": 0.0301,
       "avg_clv": 0.0217,
       "beat_close": 0.5874,
@@ -4339,6 +4339,10 @@
         {
           "t": "2026-11-30T09:15:33Z",
           "fund": 436.34
+        },
+        {
+          "t": "2026-12-01T10:15:34Z",
+          "fund": 427.08
         }
       ],
       "by_league": [
@@ -4354,8 +4358,8 @@
         {
           "name": "NFL",
           "bets": 62,
-          "profit": 17.02,
-          "roi": 0.0896,
+          "profit": 7.76,
+          "roi": 0.0389,
           "avg_clv": 0.0276,
           "beat_close": 0.5581,
           "clv_count": 43
@@ -4374,8 +4378,8 @@
         {
           "name": "Winner",
           "bets": 139,
-          "profit": -48.68,
-          "roi": -0.118,
+          "profit": -57.94,
+          "roi": -0.1373,
           "avg_clv": 0.0239,
           "beat_close": 0.5952,
           "clv_count": 126
@@ -4403,8 +4407,8 @@
         {
           "name": "American football",
           "bets": 182,
-          "profit": -63.66,
-          "roi": -0.1142,
+          "profit": -72.92,
+          "roi": -0.1287,
           "avg_clv": 0.0217,
           "beat_close": 0.5874,
           "clv_count": 143
@@ -4921,7 +4925,7 @@
         ],
         "rules": 0,
         "studied": 340,
-        "resolved": 317
+        "resolved": 318
       }
     }
   },
@@ -6862,12 +6866,12 @@
       "fair_odds": 1.682,
       "edge": 0.0226,
       "stake": 9.26,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 1.589,
       "clv": 0.0822,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -9.26,
+      "score": "Tampa Bay Buccaneers 20 - 38 Carolina Panthers",
+      "settled_at": "2026-12-01T10:15:34Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Tampa Bay Buccaneers at 59.5%. That makes the fair price 1.68.",
         "Marathon Bet pays 1.72. That is +2.3% above fair. My bar is +1.5%.",
@@ -12685,10 +12689,6 @@
   "log": [
     {
       "t": "2026-11-30T22:15:41Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
-      "t": "2026-11-30T22:15:41Z",
       "text": "🧬 🧮 The Quant dropped the 🐶 Underdog lover trait: it stopped working (+0.6% vs the market on those days)."
     },
     {
@@ -12802,6 +12802,10 @@
     {
       "t": "2026-12-01T10:01:03Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Indiana Pacers** (Winner) in Cleveland Cavaliers vs Indiana Pacers (NBA) at 2.43 on Unibet (SE), stake 6.52, edge +1.1%\n- The Quant: **Abilene Christian Wildcats** (Winner) in Abilene Christian Wildcats vs Pepperdine Waves (College basketball (US)) at 2.88 on Unibet (NL), stake 7.63, edge +1.7%"
+    },
+    {
+      "t": "2026-12-01T10:15:34Z",
+      "text": "Results:\n- Lost -9.26: Tampa Bay Buccaneers (Winner) in Tampa Bay Buccaneers vs Carolina Panthers (Tampa Bay Buccaneers 20 - 38 Carolina Panthers)"
     }
   ]
 }
