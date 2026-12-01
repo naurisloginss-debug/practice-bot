@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:01:00Z",
+  "updated": "2026-12-01T04:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -343,7 +343,7 @@
             "pending": false
           }
         ],
-        "score": 268,
+        "score": 271,
         "trophies": [
           {
             "kind": "mastermind",
@@ -556,9 +556,9 @@
           "clv": 0.0252,
           "cautious": 0.0187,
           "beat": 0.6607,
-          "challenges": 0.722,
+          "challenges": 0.737,
           "traits": 3,
-          "score": 31.57
+          "score": 31.64
         },
         {
           "who": "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19917,
+  "credits_left": 19915,
   "last_scan": "2026-12-01@4",
   "strategies": {
     "lizard": {
@@ -3253,10 +3253,11 @@
           "emoji": "📰",
           "title": "Read and react",
           "text": "Use something I read in a bet today.",
-          "status": "active",
+          "status": "done",
           "market": "spreads",
           "target": 111,
-          "league": null
+          "league": null,
+          "detail": "Used the news in Atlanta Hawks."
         },
         "recent": [
           {
@@ -3265,10 +3266,11 @@
             "emoji": "📰",
             "title": "Read and react",
             "text": "Use something I read in a bet today.",
-            "status": "active",
+            "status": "done",
             "market": "spreads",
             "target": 111,
-            "league": null
+            "league": null,
+            "detail": "Used the news in Atlanta Hawks."
           },
           {
             "day": "2026-11-30",
@@ -3355,15 +3357,16 @@
             "detail": "2 bets beat the market."
           }
         ],
-        "done": 13,
+        "done": 14,
         "retired": [
           "🧘 Discipline day",
           "🧭 Explorer day",
+          "📰 Read and react",
           "🦅 Sharp eye",
           "🐶 Underdog hunter"
         ],
-        "judged": 18,
-        "streak": 8
+        "judged": 19,
+        "streak": 9
       },
       "traits": [
         {
@@ -12633,14 +12636,6 @@
   ],
   "log": [
     {
-      "t": "2026-11-30T21:30:47Z",
-      "text": "🧬 🧮 The Quant made Discipline day part of its character: 🧘 Disciplined. It completed the challenge on 2026-11-12 and its bets beat the market by +3.9%. Avoids odds above 3.5."
-    },
-    {
-      "t": "2026-11-30T21:45:34Z",
-      "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
-    },
-    {
       "t": "2026-11-30T21:45:34Z",
       "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
     },
@@ -12751,6 +12746,14 @@
     {
       "t": "2026-12-01T04:01:00Z",
       "text": "Placed 9 practice bets:\n- The Quant: **Atlanta Hawks** (Winner) in Miami Heat vs Atlanta Hawks (NBA) at 2.25 on Unibet (NL), stake 7.05, edge +1.0%\n- The Quant: **UNC Greensboro Spartans** (Winner) in VMI Keydets vs UNC Greensboro Spartans (College basketball (US)) at 2.43 on Unibet (NL), stake 12.82, edge +2.1%\n- The Quant: **Clemson Tigers** (Winner) in Clemson Tigers vs Auburn Tigers (College basketball (US)) at 2.53 on BetOnline.ag, stake 7.49, edge +1.3%\n- The Quant: **North Alabama Lions +23.5** (Spread) in DePaul Blue Demons vs North Alabama Lions (College basketball (US)) at 2.06 on Unibet (NL), stake 20.49, edge +3.3%\n- The Quant: **Texas Longhorns** (Winner) in Louisville Cardinals vs Texas Longhorns (College basketball (US)) at 3.1 on LeoVegas (SE), stake 22.70, edge +5.5%\n- The Quant: **Duke Blue Devils** (Winner) in Florida Gators vs Duke Blue Devils (College basketball (US)) at 2.63 on Unibet (NL), stake 22.70, edge +4.3%\n- The Quant: **Hawai'i Rainbow Warriors** (Winner) in San Diego Toreros vs Hawai'i Rainbow Warriors (College basketball (US)) at 3.3 on BetOnline.ag, stake 9.83, edge +2.6%\n- The Quant 💭 gut: **Troy Trojans** (Winner) in Troy Trojans vs Furman Paladins (College basketball (US)) at 2.43 on LeoVegas (SE), stake 2.56, edge +1.0%\n- The Quant 🎲 wild: **UT-Arlington Mavericks** (Winner) in Colorado St Rams vs UT-Arlington Mavericks (College basketball (US)) at 8.6 on GTbets, stake 1.28, edge +3.9%"
+    },
+    {
+      "t": "2026-12-01T04:15:33Z",
+      "text": "✅ 🧮 The Quant completed 📰 Read and react: Used the news in Atlanta Hawks."
+    },
+    {
+      "t": "2026-12-01T04:15:33Z",
+      "text": "🗑️ 🧮 The Quant retired 📰 Read and react: on those days it did worse (-1.0% vs the market, against +2.5% normally)."
     }
   ]
 }
