@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:45:34Z",
+  "updated": "2026-12-01T10:01:03Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19798,
-  "last_scan": "2026-12-01@9",
+  "credits_left": 19789,
+  "last_scan": "2026-12-01@10",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2215,14 +2215,14 @@
           "detail": "+3.5% vs the market, beat it on 68% of 71 bets"
         }
       ],
-      "bets": 222,
-      "open": 14,
+      "bets": 224,
+      "open": 16,
       "won": 81,
       "lost": 127,
       "staked": 1245.51,
       "profit": 2.77,
       "roi": 0.0022,
-      "avg_edge": 0.0295,
+      "avg_edge": 0.0293,
       "avg_clv": 0.0247,
       "beat_close": 0.6034,
       "clv_count": 179,
@@ -3067,7 +3067,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 63,
+          "bets": 64,
           "profit": 5.53,
           "roi": 0.0223,
           "avg_clv": 0.0281,
@@ -3076,7 +3076,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 142,
+          "bets": 143,
           "profit": 53.92,
           "roi": 0.0585,
           "avg_clv": 0.0248,
@@ -3096,7 +3096,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 175,
+          "bets": 177,
           "profit": 2.49,
           "roi": 0.0034,
           "avg_clv": 0.0288,
@@ -3125,7 +3125,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 222,
+          "bets": 224,
           "profit": 2.77,
           "roi": 0.0022,
           "avg_clv": 0.0247,
@@ -3209,11 +3209,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-01T08:00:56Z",
-        "mood": "The lines are tight tonight. No edge, no bet.",
+        "t": "2026-12-01T10:01:03Z",
+        "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
         "looked": 40,
-        "placed": 0,
+        "placed": 2,
         "wild_choice": "Saw Boston College Eagles at 4.50. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
@@ -3236,6 +3236,15 @@
             "reason": "Odds 6.61 are outside my game (1.6–4.5)."
           },
           {
+            "game": "Philadelphia 76ers vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Memphis Grizzlies",
+            "odds": 2.92,
+            "book": "Matchbook",
+            "edge": 0.0055,
+            "reason": "Only +0.55% edge. I need +1.0% before I move."
+          },
+          {
             "game": "La Salle Explorers vs Wofford Terriers",
             "league": "College basketball (US)",
             "pick": "Wofford Terriers",
@@ -3243,15 +3252,6 @@
             "book": "Unibet (SE)",
             "edge": 0.0046,
             "reason": "Only +0.46% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Phoenix Suns vs Los Angeles Clippers",
-            "league": "NBA",
-            "pick": "Los Angeles Clippers",
-            "odds": 3.25,
-            "book": "Matchbook",
-            "edge": 0.0042,
-            "reason": "Only +0.42% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3561,14 +3561,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 4582,
+            "n": 4668,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1624,
+            "n": 1650,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -6291,6 +6291,45 @@
       ]
     },
     {
+      "id": "72719a69c8038d00d959990c8c1d82a9-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T10:01:03Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "72719a69c8038d00d959990c8c1d82a9",
+      "game": "Abilene Christian Wildcats vs Pepperdine Waves",
+      "home": "Abilene Christian Wildcats",
+      "away": "Pepperdine Waves",
+      "start": "2026-12-02T01:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Abilene Christian Wildcats",
+      "point": null,
+      "pick": "Abilene Christian Wildcats",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.88,
+      "eff_odds": 2.88,
+      "fair_odds": 2.832,
+      "edge": 0.0169,
+      "stake": 7.63,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Abilene Christian Wildcats at 35.3%. That makes the fair price 2.83.",
+        "Unibet (NL) pays 2.88. That is +1.7% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.9% of my fund. I play 1× Kelly, capped at 10%: 7.63 of my 502.77.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "9624072633d6831ccec878409de3e7f8-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-01T04:01:00Z",
@@ -6328,6 +6367,47 @@
         "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 10%: 7.05 of my 511.28.",
         "I read 5 articles about Miami Heat lately (nothing that changes much): “2028 NBA All-Star Weekend headed to Miami for first time since 1990”",
         "I read 2 articles about Atlanta Hawks lately (nothing that changes much): “NBA Stock Up, Stock Down Nov. 30: Portland, Atlanta are climbing fast, but what is up with Cleveland?”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "968478b41b6e76e76d67c222a52b2506-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T10:01:03Z",
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "968478b41b6e76e76d67c222a52b2506",
+      "game": "Cleveland Cavaliers vs Indiana Pacers",
+      "home": "Cleveland Cavaliers",
+      "away": "Indiana Pacers",
+      "start": "2026-12-02T00:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Indiana Pacers",
+      "point": null,
+      "pick": "Indiana Pacers",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 2.43,
+      "eff_odds": 2.43,
+      "fair_odds": 2.404,
+      "edge": 0.011,
+      "stake": 6.52,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Indiana Pacers at 41.6%. That makes the fair price 2.40.",
+        "Unibet (SE) pays 2.43. That is +1.1% above fair. My bar is +1.0%.",
+        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 10%: 6.52 of my 502.77.",
+        "I read 4 articles about Cleveland Cavaliers lately (bad news for them): “Pacers&#39; Tyrese Haliburton slated to return Tuesday vs. Cavaliers from 16-game absence”",
+        "I read 3 articles about Indiana Pacers lately (bad news for them): “Pacers&#39; Tyrese Haliburton slated to return Tuesday vs. Cavaliers from 16-game absence”",
         "The numbers don't lie. Betting it."
       ]
     },
@@ -12600,89 +12680,9 @@
         "Under 3 at 1.89 is +0.77% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
         "Scout stake: 2.35 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "9beee8f80a22730b4f399165f8efe447-lizard-h2h",
-      "strategy": "lizard",
-      "placed_at": "2026-11-24T21:01:00Z",
-      "league_key": "soccer_italy_serie_b",
-      "league": "Serie B (Italy 2)",
-      "sport": "Football",
-      "event_id": "9beee8f80a22730b4f399165f8efe447",
-      "game": "Carrarese vs Juve Stabia",
-      "home": "Carrarese",
-      "away": "Juve Stabia",
-      "start": "2026-11-28T14:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Draw",
-      "point": null,
-      "pick": "Draw",
-      "book": "Coolbet",
-      "book_key": "coolbet",
-      "odds": 3.4,
-      "eff_odds": 3.4,
-      "fair_odds": 3.326,
-      "edge": 0.0223,
-      "stake": 2.67,
-      "status": "lost",
-      "closing_fair_odds": 3.692,
-      "clv": -0.0791,
-      "profit": -2.67,
-      "score": "Carrarese 3 - 1 Juve Stabia",
-      "settled_at": "2026-11-28T17:00:58Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Draw at 30.1%. That makes the fair price 3.33.",
-        "Coolbet pays 3.40. That is +2.2% above fair. My bar is +2.0%.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 0.9% of my fund. I play 0.5× Kelly, capped at 7%: 2.67 of my 500.53.",
-        "I read 1 article about Juve Stabia lately (nothing that changes much): “Juventus captain Locatelli opens up on ‘one of the most difficult moments of my career’”",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
-    },
-    {
-      "id": "12cb6fab4268f2b1297b47835df4f7ee-lizard-h2h-scout",
-      "strategy": "lizard",
-      "placed_at": "2026-11-25T01:00:51Z",
-      "scout": true,
-      "league_key": "soccer_italy_serie_b",
-      "league": "Serie B (Italy 2)",
-      "sport": "Football",
-      "event_id": "12cb6fab4268f2b1297b47835df4f7ee",
-      "game": "Empoli vs Hellas Verona",
-      "home": "Empoli",
-      "away": "Hellas Verona",
-      "start": "2026-11-28T14:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Hellas Verona",
-      "point": null,
-      "pick": "Hellas Verona",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 1.93,
-      "eff_odds": 1.93,
-      "fair_odds": 1.9,
-      "edge": 0.0158,
-      "stake": 2.3,
-      "status": "lost",
-      "closing_fair_odds": 1.973,
-      "clv": -0.0218,
-      "profit": -2.3,
-      "score": "Empoli 2 - 2 Hellas Verona",
-      "settled_at": "2026-11-28T17:00:58Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (Serie B (Italy 2) winner bets at favourites).",
-        "Hellas Verona at 1.93 is +1.58% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.30 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-11-30T22:00:56Z",
-      "text": "🧬 🧮 The Quant made Underdog hunter part of its character: 🐶 Underdog lover. It completed the challenge on 2026-11-28 and its bets beat the market by +0.3%. Allows underdogs at odds up to 1.0 higher."
-    },
     {
       "t": "2026-11-30T22:15:41Z",
       "text": "🧬 🦎 The Lizard dropped the 🧭 Adventurous trait: it stopped working (-1.8% vs the market on those days)."
@@ -12798,6 +12798,10 @@
     {
       "t": "2026-12-01T09:15:33Z",
       "text": "Results:\n- Lost -8.56: Brooklyn Nets (Winner) in Brooklyn Nets vs Oklahoma City Thunder (Brooklyn Nets 101 - 109 Oklahoma City Thunder)\n- Lost -2.60: Los Angeles Lakers (Winner) in Houston Rockets vs Los Angeles Lakers (Houston Rockets 110 - 105 Los Angeles Lakers)\n- Won +7.13: Milwaukee Bucks (Winner) in Milwaukee Bucks vs San Antonio Spurs (Milwaukee Bucks 132 - 125 San Antonio Spurs)\n- Lost -16.47: Sacramento Kings (Winner) in Sacramento Kings vs New Orleans Pelicans (Sacramento Kings 105 - 113 New Orleans Pelicans)\n- Lost -2.60: Dallas Mavericks (Winner) in Dallas Mavericks vs Boston Celtics (Dallas Mavericks 101 - 125 Boston Celtics)"
+    },
+    {
+      "t": "2026-12-01T10:01:03Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Indiana Pacers** (Winner) in Cleveland Cavaliers vs Indiana Pacers (NBA) at 2.43 on Unibet (SE), stake 6.52, edge +1.1%\n- The Quant: **Abilene Christian Wildcats** (Winner) in Abilene Christian Wildcats vs Pepperdine Waves (College basketball (US)) at 2.88 on Unibet (NL), stake 7.63, edge +1.7%"
     }
   ]
 }
