@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:15:35Z",
+  "updated": "2026-12-01T19:30:46Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -594,7 +594,7 @@
       "motto": "Patience is a weapon.",
       "backtest": "all",
       "risk": {
-        "kelly": 0.77,
+        "kelly": 0.76,
         "max_stake_pct": 10,
         "min_edge": 0.02,
         "odds": [
@@ -1897,9 +1897,9 @@
           "effect": "Looks a day further ahead.",
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
-          "on": 0.0228,
-          "off": 0.0104,
-          "bets": 9
+          "on": 0.0145,
+          "off": 0.0097,
+          "bets": 11
         },
         {
           "id": "sharp_eye",
@@ -1908,9 +1908,9 @@
           "effect": "Bets 15% more when the edge is +3% or bigger.",
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
-          "on": 0.0285,
-          "off": 0.0077,
-          "bets": 22
+          "on": 0.029,
+          "off": 0.006,
+          "bets": 24
         },
         {
           "id": "discipline",
@@ -1920,7 +1920,7 @@
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
           "on": 0.0158,
-          "off": 0.01,
+          "off": 0.0086,
           "bets": 28
         },
         {
@@ -1931,14 +1931,14 @@
           "from": "New ground",
           "since": "2026-11-30T22:30:44Z",
           "on": 0.0155,
-          "off": 0.0104,
+          "off": 0.0091,
           "bets": 22
         }
       ],
       "self_rules": {
         "min_edge": 0.02,
         "max_odds": 4.5,
-        "kelly_fraction": 0.77,
+        "kelly_fraction": 0.76,
         "max_bets_per_day": 999
       },
       "mind": {
@@ -12717,10 +12717,6 @@
   "log": [
     {
       "t": "2026-11-30T22:30:44Z",
-      "text": "🗑️ 🧮 The Quant retired 🐶 Underdog hunter: on those days it did worse (+0.6% vs the market, against +2.6% normally)."
-    },
-    {
-      "t": "2026-11-30T22:30:44Z",
       "text": "🗑️ 🦈 The Shark retired 🎯 Precision day: on those days it did worse (+1.0% vs the market, against +1.6% normally)."
     },
     {
@@ -12834,6 +12830,10 @@
     {
       "t": "2026-12-01T18:00:59Z",
       "text": "Placed 3 practice bets:\n- The Quant: **Utah Jazz** (Winner) in Golden State Warriors vs Utah Jazz (NBA) at 2.76 on Matchbook, stake 6.31, edge +1.3%\n- The Quant: **Middle Tennessee Blue Raiders** (Winner) in Middle Tennessee Blue Raiders vs Tennessee Tech Golden Eagles (College basketball (US)) at 2.55 on Unibet (NL), stake 9.57, edge +1.8%\n- The Quant 💭 gut: **Memphis Grizzlies** (Winner) in Philadelphia 76ers vs Memphis Grizzlies (NBA) at 2.58 on Matchbook, stake 2.51, edge +0.6%"
+    },
+    {
+      "t": "2026-12-01T19:30:46Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.77 → 0.76."
     }
   ]
 }
