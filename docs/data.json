@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:54:52Z",
+  "updated": "2026-12-01T05:00:55Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -137,7 +137,7 @@
           {
             "text": "Games studied",
             "target": 181,
-            "now": 62
+            "now": 65
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19915,
-  "last_scan": "2026-12-01@4",
+  "credits_left": 19870,
+  "last_scan": "2026-12-01@5",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -675,14 +675,14 @@
           "detail": "+2.3% vs the market, beat it on 78% of 9 bets"
         }
       ],
-      "bets": 195,
-      "open": 13,
+      "bets": 196,
+      "open": 14,
       "won": 60,
       "lost": 122,
       "staked": 658.17,
       "profit": -46.17,
       "roi": -0.0701,
-      "avg_edge": 0.032,
+      "avg_edge": 0.0321,
       "avg_clv": 0.015,
       "beat_close": 0.6358,
       "clv_count": 173,
@@ -1468,7 +1468,7 @@
         },
         {
           "name": "J-League (Japan)",
-          "bets": 11,
+          "bets": 12,
           "profit": -11.52,
           "roi": -0.3508,
           "avg_clv": 0.024,
@@ -1578,7 +1578,7 @@
         },
         {
           "name": "Winner",
-          "bets": 155,
+          "bets": 156,
           "profit": -34.58,
           "roi": -0.0772,
           "avg_clv": 0.0132,
@@ -1589,7 +1589,7 @@
       "by_sport": [
         {
           "name": "Football",
-          "bets": 195,
+          "bets": 196,
           "profit": -46.17,
           "roi": -0.0701,
           "avg_clv": 0.015,
@@ -1673,32 +1673,14 @@
         ]
       },
       "diary": {
-        "t": "2026-12-01T01:01:01Z",
+        "t": "2026-12-01T05:00:55Z",
         "mood": "Gap spotted. Striking while the bookmakers sleep.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
-        "looked": 59,
-        "placed": 4,
-        "wild_choice": "Took a shot: Draw at 9.60.",
-        "scouts": 3,
+        "looked": 62,
+        "placed": 1,
+        "wild_choice": "Saw Dynamo Dresden at 10.50. Tempting, but I passed. Not feeling it today.",
+        "scouts": 0,
         "passed": [
-          {
-            "game": "Bayern Munich vs SC Paderborn",
-            "league": "Bundesliga - Germany",
-            "pick": "SC Paderborn",
-            "odds": 12.5,
-            "book": "Unibet (SE)",
-            "edge": 0.156,
-            "reason": "+15.6% looks too good to be true. Worth a careful pounce to find out."
-          },
-          {
-            "game": "VfB Stuttgart vs Dynamo Dresden",
-            "league": "DFB-Pokal",
-            "pick": "Dynamo Dresden",
-            "odds": 10.5,
-            "book": "Unibet (NL)",
-            "edge": 0.1466,
-            "reason": "+14.7% looks too good to be true. Worth a careful pounce to find out."
-          },
           {
             "game": "Flamengo vs Chapecoense",
             "league": "Brasileirão (Brazil)",
@@ -1709,13 +1691,31 @@
             "reason": "+14.5% looks too good to be true. Worth a careful pounce to find out."
           },
           {
+            "game": "VfB Stuttgart vs Dynamo Dresden",
+            "league": "DFB-Pokal",
+            "pick": "Dynamo Dresden",
+            "odds": 10.5,
+            "book": "Unibet (SE)",
+            "edge": 0.1345,
+            "reason": "+13.5% looks too good to be true. Worth a careful pounce to find out."
+          },
+          {
             "game": "Huddersfield Town vs Stevenage",
             "league": "League One (England 3)",
             "pick": "Stevenage",
-            "odds": 7.8,
+            "odds": 7.6,
             "book": "Matchbook",
-            "edge": 0.0752,
-            "reason": "Odds 7.80 are outside my game (1.6–3.5)."
+            "edge": 0.0688,
+            "reason": "Odds 7.60 are outside my game (1.6–3.5)."
+          },
+          {
+            "game": "Plymouth Argyle vs Bromley FC",
+            "league": "League One (England 3)",
+            "pick": "Bromley FC",
+            "odds": 7.6,
+            "book": "Matchbook",
+            "edge": 0.068,
+            "reason": "Odds 7.60 are outside my game (1.6–3.5)."
           }
         ]
       },
@@ -2059,35 +2059,35 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2933,
+            "n": 2998,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in League Two (England 4).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2522,
+            "n": 2572,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in Brasileirão (Brazil).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2237,
-            "z": 0,
-            "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
-            "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
-          },
-          {
-            "conf": "solid",
-            "n": 2224,
+            "n": 2264,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2135,
+            "n": 2242,
+            "z": 0,
+            "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
+            "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
+          },
+          {
+            "conf": "solid",
+            "n": 2140,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -2101,35 +2101,35 @@
           },
           {
             "conf": "solid",
-            "n": 1493,
+            "n": 1505,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1229,
+            "n": 1158,
             "z": 0,
-            "text": "1xBet is the softest bookmaker in Ligue 1 (France).",
+            "text": "Unibet (SE) is the softest bookmaker in Ligue 1 (France).",
             "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1122,
+            "n": 1128,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1104,
+            "n": 1113,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
-            "detail": "beats fair by 2%+ on 12% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 13% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 662,
+            "n": 665,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
             "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
@@ -2143,7 +2143,7 @@
           }
         ],
         "rules": 0,
-        "studied": 434,
+        "studied": 437,
         "resolved": 373
       }
     },
@@ -4454,14 +4454,23 @@
         ]
       },
       "diary": {
-        "t": "2026-12-01T01:01:01Z",
-        "mood": "Blood in the water. Getting in before the market moves.",
+        "t": "2026-12-01T05:00:55Z",
+        "mood": "The market's sharp this week. Circling, not biting.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
-        "looked": 21,
-        "placed": 1,
+        "looked": 22,
+        "placed": 0,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Seattle Seahawks vs Dallas Cowboys",
+            "league": "NFL",
+            "pick": "Dallas Cowboys",
+            "odds": 3.75,
+            "book": "Unibet (NL)",
+            "edge": 0.0447,
+            "reason": "Odds 3.75 are outside my game (1.6–3.0)."
+          },
           {
             "game": "Denver Broncos vs Miami Dolphins",
             "league": "NFL",
@@ -4470,15 +4479,6 @@
             "book": "Coolbet",
             "edge": 0.0022,
             "reason": "Only +0.22% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-            "league": "College football (US)",
-            "pick": "Georgia Southern Eagles",
-            "odds": 1.76,
-            "book": "BetOnline.ag",
-            "edge": 0.0006,
-            "reason": "I've learned to stay away from College football (US) winner at these odds."
           },
           {
             "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
@@ -4490,12 +4490,12 @@
             "reason": "Only +0.03% edge. I need +1.0% before I move."
           },
           {
-            "game": "Pittsburgh Steelers vs Houston Texans",
+            "game": "Los Angeles Rams vs Kansas City Chiefs",
             "league": "NFL",
-            "pick": "Houston Texans",
-            "odds": 1.71,
-            "book": "Matchbook",
-            "edge": -0.0002,
+            "pick": "Kansas City Chiefs",
+            "odds": 1.79,
+            "book": "Unibet (NL)",
+            "edge": -0.0005,
             "reason": "I've learned to stay away from NFL winner at these odds."
           }
         ]
@@ -4846,14 +4846,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 1940,
+            "n": 1944,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1780,
+            "n": 1804,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -4888,7 +4888,7 @@
           }
         ],
         "rules": 0,
-        "studied": 339,
+        "studied": 340,
         "resolved": 317
       }
     }
@@ -5408,6 +5408,45 @@
         "I read 7 articles about Miami Hurricanes lately (bad news for them): “Darian Mensah Leads Hurricanes To Dominant ACC Title Game Spot”",
         "I read 5 articles about Wake Forest Demon Deacons lately (bad news for them): “Darian Mensah Leads Hurricanes To Dominant ACC Title Game Spot”",
         "A hunch gets a small stake: 2.18 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
+      ]
+    },
+    {
+      "id": "23fc6dbae30708d768371ade17cb97e7-lizard-h2h",
+      "strategy": "lizard",
+      "placed_at": "2026-12-01T05:00:55Z",
+      "league_key": "soccer_japan_j_league",
+      "league": "J-League (Japan)",
+      "sport": "Football",
+      "event_id": "23fc6dbae30708d768371ade17cb97e7",
+      "game": "Urawa Red Diamonds vs Nagoya Grampus",
+      "home": "Urawa Red Diamonds",
+      "away": "Nagoya Grampus",
+      "start": "2026-12-05T05:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Nagoya Grampus",
+      "point": null,
+      "pick": "Nagoya Grampus",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 3.35,
+      "eff_odds": 3.35,
+      "fair_odds": 3.196,
+      "edge": 0.0482,
+      "stake": 12.32,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Nagoya Grampus at 31.3%. That makes the fair price 3.20.",
+        "Unibet (SE) pays 3.35. That is +4.8% above fair. My bar is +2.0%.",
+        "My record on J-League (Japan) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm ⚡ Sharp: stakes ×1.15.",
+        "Full Kelly says 2.1% of my fund. I play 0.77× Kelly, capped at 10%: 12.32 of my 453.83.",
+        "Gap spotted. Striking while the bookmakers sleep."
       ]
     },
     {
@@ -12593,52 +12632,9 @@
         "I read 1 article about Cambridge United lately (nothing that changes much): “Why Cambridgeshire derby could be season-defining”",
         "Gap spotted. Striking while the bookmakers sleep."
       ]
-    },
-    {
-      "id": "b1f78b121a05692724da96eb190717e3-lizard-spreads",
-      "strategy": "lizard",
-      "placed_at": "2026-11-28T09:00:56Z",
-      "league_key": "soccer_england_league1",
-      "league": "League One (England 3)",
-      "sport": "Football",
-      "event_id": "b1f78b121a05692724da96eb190717e3",
-      "game": "Peterborough United vs Cambridge United",
-      "home": "Peterborough United",
-      "away": "Cambridge United",
-      "start": "2026-11-28T12:30:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Cambridge United",
-      "point": 0.25,
-      "pick": "Cambridge United +0.25",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 2.06,
-      "eff_odds": 2.0388,
-      "fair_odds": 1.965,
-      "edge": 0.0377,
-      "stake": 8.65,
-      "status": "won",
-      "closing_fair_odds": 2.0,
-      "clv": 0.0194,
-      "profit": 8.99,
-      "score": "Peterborough United 1 - 2 Cambridge United",
-      "settled_at": "2026-11-28T15:30:56Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Cambridge United +0.25 at 50.9%. That makes the fair price 1.97.",
-        "Matchbook pays 2.06 (2.04 after the exchange fee). That is +3.8% above fair. My bar is +2.0%.",
-        "Full Kelly says 3.6% of my fund. I play 0.5× Kelly, capped at 7%: 8.65 of my 475.96.",
-        "I read 1 article about Peterborough United lately (nothing that changes much): “Why Cambridgeshire derby could be season-defining”",
-        "I read 1 article about Cambridge United lately (nothing that changes much): “Why Cambridgeshire derby could be season-defining”",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-11-30T21:45:34Z",
-      "text": "🧬 🧮 The Quant dropped the 🧘 Disciplined trait: it stopped working (+1.3% vs the market on those days)."
-    },
     {
       "t": "2026-11-30T21:45:34Z",
       "text": "🧬 🧮 The Quant made Sharp eye part of its character: 🦅 Sharp-eyed. It completed the challenge on 2026-11-27 and its bets beat the market by +4.0%. Bets 15% more when the edge is +3% or bigger."
@@ -12754,6 +12750,10 @@
     {
       "t": "2026-12-01T04:15:33Z",
       "text": "🗑️ 🧮 The Quant retired 📰 Read and react: on those days it did worse (-1.0% vs the market, against +2.5% normally)."
+    },
+    {
+      "t": "2026-12-01T05:00:55Z",
+      "text": "Placed 1 practice bet:\n- The Lizard: **Nagoya Grampus** (Winner) in Urawa Red Diamonds vs Nagoya Grampus (J-League (Japan)) at 3.35 on Unibet (SE), stake 12.32, edge +4.8%"
     }
   ]
 }
