@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:45:33Z",
+  "updated": "2026-12-01T21:01:00Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -137,7 +137,7 @@
           {
             "text": "Games studied",
             "target": 181,
-            "now": 106
+            "now": 120
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19630,
-  "last_scan": "2026-12-01@20",
+  "credits_left": 19579,
+  "last_scan": "2026-12-01@21",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -675,14 +675,14 @@
           "detail": "+2.3% vs the market, beat it on 78% of 9 bets"
         }
       ],
-      "bets": 204,
-      "open": 21,
+      "bets": 205,
+      "open": 22,
       "won": 60,
       "lost": 123,
       "staked": 660.41,
       "profit": -48.41,
       "roi": -0.0733,
-      "avg_edge": 0.0329,
+      "avg_edge": 0.0327,
       "avg_clv": 0.0138,
       "beat_close": 0.6257,
       "clv_count": 179,
@@ -1499,7 +1499,7 @@
         },
         {
           "name": "Brasileirão (Brazil)",
-          "bets": 21,
+          "bets": 22,
           "profit": -14.49,
           "roi": -0.2059,
           "avg_clv": 0.0149,
@@ -1582,7 +1582,7 @@
         },
         {
           "name": "Winner",
-          "bets": 162,
+          "bets": 163,
           "profit": -36.82,
           "roi": -0.0818,
           "avg_clv": 0.0119,
@@ -1593,7 +1593,7 @@
       "by_sport": [
         {
           "name": "Football",
-          "bets": 204,
+          "bets": 205,
           "profit": -48.41,
           "roi": -0.0733,
           "avg_clv": 0.0138,
@@ -1602,7 +1602,7 @@
         }
       ],
       "gut": {
-        "bets": 22,
+        "bets": 23,
         "measured": 19,
         "avg_clv": -0.03,
         "beat": 0.5263,
@@ -1630,8 +1630,36 @@
         "measured": 8
       },
       "reading": {
-        "week": 140,
+        "week": 116,
         "latest": [
+          {
+            "t": "2026-12-01T21:00:44Z",
+            "title": "Cacciamani has avoided serious Torino injury",
+            "link": "https://football-italia.net/cacciamani-has-avoided-serious-torino-injury/",
+            "source": "football-italia.net",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T19:22:43Z",
+            "title": "Ostigard has micro invasive surgery after strong headaches and fever",
+            "link": "https://football-italia.net/ostigard-micro-invasive-surgery-headaches/",
+            "source": "football-italia.net",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T18:22:16Z",
+            "title": "Football Italia Show | Italy TOTW: Our hardest team selection this season",
+            "link": "https://football-italia.net/football-italia-show-italy-totw-hardest-team/",
+            "source": "football-italia.net",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-01T18:08:58Z",
+            "title": "Former Man Utd coach Binnion named Blackpool boss",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
           {
             "t": "2026-12-01T14:44:59Z",
             "title": "Krstovic to wear protective mask as Atalanta confirm nose fracture",
@@ -1645,55 +1673,18 @@
             "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
-          },
-          {
-            "t": "2026-11-30T16:42:14Z",
-            "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T16:36:58Z",
-            "title": "Serie A: Lecce vs. Atalanta – Confirmed line-ups",
-            "link": "https://football-italia.net/serie-a-lecce-atalanta-confirmed-line-ups/",
-            "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T15:16:33Z",
-            "title": "How will Potters react to West Ham setback?",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cj62p0nk5n56o?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": -1
-          },
-          {
-            "t": "2026-11-30T13:35:18Z",
-            "title": "West Ham's Bowen might face lengthy injury lay-off",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
-            "source": "feeds.bbci.co.uk",
-            "tone": -1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-01T17:01:02Z",
+        "t": "2026-12-01T21:01:00Z",
         "mood": "Gap spotted. Striking while the bookmakers sleep.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
-        "looked": 101,
-        "placed": 4,
-        "wild_choice": "Took a shot: Derby County at 13.00.",
+        "looked": 90,
+        "placed": 1,
+        "wild_choice": "Saw Borussia Monchengladbach at 11.00. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "Middlesbrough vs Derby County",
-            "league": "Championship (England 2)",
-            "pick": "Derby County",
-            "odds": 13.0,
-            "book": "LeoVegas (SE)",
-            "edge": 0.2253,
-            "reason": "+22.5% looks too good to be true. Worth a careful pounce to find out."
-          },
           {
             "game": "Bayer Leverkusen vs Borussia Monchengladbach",
             "league": "Bundesliga - Germany",
@@ -1713,13 +1704,22 @@
             "reason": "+14.5% looks too good to be true. Worth a careful pounce to find out."
           },
           {
-            "game": "Huddersfield Town vs Stevenage",
-            "league": "League One (England 3)",
-            "pick": "Stevenage",
-            "odds": 8.6,
-            "book": "Matchbook",
-            "edge": 0.0836,
-            "reason": "Odds 8.60 are outside my game (1.6–3.5)."
+            "game": "Paris FC vs Le Mans FC",
+            "league": "Ligue 1 (France)",
+            "pick": "Le Mans FC",
+            "odds": 7.5,
+            "book": "Unibet (SE)",
+            "edge": 0.1128,
+            "reason": "+11.3% looks too good to be true. Worth a careful pounce to find out."
+          },
+          {
+            "game": "Cerezo Osaka vs Mito HollyHock",
+            "league": "J-League (Japan)",
+            "pick": "Mito HollyHock",
+            "odds": 4.5,
+            "book": "LeoVegas (SE)",
+            "edge": 0.0726,
+            "reason": "Odds 4.50 are outside my game (1.6–3.5)."
           }
         ]
       },
@@ -2072,84 +2072,84 @@
           },
           {
             "conf": "solid",
-            "n": 2734,
+            "n": 2786,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in Brasileirão (Brazil).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2382,
+            "n": 2385,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2309,
+            "n": 2350,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
             "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2171,
+            "n": 2197,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1650,
+            "n": 1664,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in La Liga 2 (Spain 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1559,
+            "n": 1577,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1172,
+            "n": 1194,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Ligue 1 (France).",
             "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1164,
+            "n": 1182,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1142,
+            "n": 1153,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
             "detail": "beats fair by 2%+ on 13% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 691,
+            "n": 714,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
             "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 546,
+            "n": 556,
             "z": 0,
-            "text": "Betfair is the softest bookmaker in Primera División (Argentina).",
-            "detail": "beats fair by 2%+ on 8% of its prices vs 2% across all bookmakers"
+            "text": "Unibet (NL) is the softest bookmaker in Ligue 2 (France 2).",
+            "detail": "beats fair by 2%+ on 3% of its prices vs 0% across all bookmakers"
           }
         ],
         "rules": 0,
-        "studied": 478,
+        "studied": 492,
         "resolved": 375
       }
     },
@@ -3168,7 +3168,7 @@
         "measured": 2
       },
       "reading": {
-        "week": 113,
+        "week": 102,
         "latest": [
           {
             "t": "2026-12-01T16:07:42Z",
@@ -4449,54 +4449,54 @@
         "measured": 6
       },
       "reading": {
-        "week": 347,
+        "week": 382,
         "latest": [
           {
-            "t": "2026-12-01T17:09:37Z",
-            "title": "2x NFL Coach of the Year Ron Rivera returns to sidelines with new Cal football gig",
-            "link": "https://sports.yahoo.com/college-football/articles/2x-nfl-coach-ron-rivera-170937376.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-12-01T16:00:31Z",
-            "title": "UW FB Recruiting: Cal Golden Bears&#39; Recent Coaching Change Could Help Washington Huskies in Class of 2027",
-            "link": "https://sports.yahoo.com/college-football/articles/uw-fb-recruiting-cal-golden-160031575.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-12-01T15:45:08Z",
-            "title": "Steelers&#39; Derrick Harmon heading back to injured reserve with foot injury",
-            "link": "https://sports.yahoo.com/nfl/articles/steelers-derrick-harmon-heading-back-154508700.html",
+            "t": "2026-12-01T20:45:35Z",
+            "title": "Browns put Deshaun Watson on injured reserve",
+            "link": "https://sports.yahoo.com/nfl/articles/browns-put-deshaun-watson-injured-204535850.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-12-01T15:33:44Z",
-            "title": "Fantasy Football Week 13 Panic Meter: Jaylen Warren enters total panic mode while Broncos&#39; passing game joins &#39;Coping Corner&#39;",
-            "link": "https://sports.yahoo.com/fantasy/article/fantasy-football-week-13-panic-meter-jaylen-warren-enters-total-panic-mode-while-broncos-passing-game-joins-coping-corner-153344892.html",
+            "t": "2026-12-01T20:35:44Z",
+            "title": "Rams expect Steve Avila, Tyler Higbee to play Thursday",
+            "link": "https://sports.yahoo.com/nfl/articles/rams-expect-steve-avila-tyler-203544939.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-01T20:30:00Z",
+            "title": "Chiefs-Rams Week 13 Tuesday Injury Report: Trey Smith trending towards out",
+            "link": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-tuesday-203000565.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-12-01T15:30:00Z",
-            "title": "Nittany Lions in the NFL 2026: Week 12",
-            "link": "https://sports.yahoo.com/nfl/articles/nittany-lions-nfl-2026-week-153000889.html",
+            "t": "2026-12-01T20:17:16Z",
+            "title": "Rams key offensive weapon ‘coughing up blood,’ gets eye-catching update for Chiefs game",
+            "link": "https://sports.yahoo.com/nfl/articles/rams-key-offensive-weapon-coughing-201716030.html",
             "source": "sports.yahoo.com",
-            "tone": 1
+            "tone": -1
           },
           {
-            "t": "2026-12-01T15:20:51Z",
-            "title": "Bengals add Safety Russ Yeast to practice squad",
-            "link": "https://sports.yahoo.com/nfl/articles/bengals-add-safety-russ-yeast-152051940.html",
+            "t": "2026-12-01T20:08:34Z",
+            "title": "How long is Tyler Shough out? Injury update for Saints QB",
+            "link": "https://sports.yahoo.com/nfl/articles/long-tyler-shough-injury-saints-200834058.html",
             "source": "sports.yahoo.com",
-            "tone": 1
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T20:03:06Z",
+            "title": "Brendan Sorsby Earns Big Opportunity as He Pursues NFL in 2027",
+            "link": "https://sports.yahoo.com/nfl/articles/brendan-sorsby-earns-big-opportunity-200306134.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-01T17:01:02Z",
+        "t": "2026-12-01T21:01:00Z",
         "mood": "The market's sharp this week. Circling, not biting.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 24,
@@ -4514,31 +4514,31 @@
             "reason": "Odds 3.75 are outside my game (1.6–3.0)."
           },
           {
-            "game": "Tampa Bay Buccaneers vs Los Angeles Chargers",
-            "league": "NFL",
-            "pick": "Los Angeles Chargers",
-            "odds": 4.05,
-            "book": "MyBookie.ag",
-            "edge": 0.0264,
-            "reason": "Odds 4.05 are outside my game (1.6–3.0)."
+            "game": "Buffalo Bulls vs Toledo Rockets",
+            "league": "College football (US)",
+            "pick": "Buffalo Bulls",
+            "odds": 3.65,
+            "book": "Betfair",
+            "edge": 0.0125,
+            "reason": "Odds 3.65 are outside my game (1.6–3.0)."
           },
           {
-            "game": "New Mexico Lobos vs North Dakota State Bison",
+            "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
             "league": "College football (US)",
-            "pick": "North Dakota State Bison +7",
-            "odds": 2.02,
-            "book": "Unibet (SE)",
-            "edge": 0.0074,
-            "reason": "Only +0.74% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Miami Hurricanes vs Wake Forest Demon Deacons",
-            "league": "College football (US)",
-            "pick": "Wake Forest Demon Deacons +3.5",
+            "pick": "Under 52.5",
             "odds": 1.95,
             "book": "Everygame",
-            "edge": 0.0029,
-            "reason": "Only +0.29% edge. I need +1.0% before I move."
+            "edge": 0.0055,
+            "reason": "Only +0.55% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Los Angeles Rams vs Kansas City Chiefs",
+            "league": "NFL",
+            "pick": "Under 43.5",
+            "odds": 1.92,
+            "book": "Coolbet",
+            "edge": 0.0022,
+            "reason": "Only +0.22% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -4888,14 +4888,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 1956,
+            "n": 1974,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1880,
+            "n": 1908,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -6137,6 +6137,43 @@
         "The sharp money is moving to Atletico Paranaense: its chance went from 55% to 62% since I first looked.",
         "My rules say no. But something in the grass is moving. I'm taking a nibble.",
         "A hunch gets a small stake: 2.27 (0.5% of my fund). My gut is trusted 10% right now, and every hunch is graded against the market."
+      ]
+    },
+    {
+      "id": "165493c8f1e4f0499e1e4ce2586cdd08-lizard-h2h-gut",
+      "strategy": "lizard",
+      "placed_at": "2026-12-01T21:01:00Z",
+      "gut": true,
+      "league_key": "soccer_brazil_campeonato",
+      "league": "Brasileirão (Brazil)",
+      "sport": "Football",
+      "event_id": "165493c8f1e4f0499e1e4ce2586cdd08",
+      "game": "Bragantino-SP vs Fluminense",
+      "home": "Bragantino-SP",
+      "away": "Fluminense",
+      "start": "2026-12-03T00:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Bragantino-SP",
+      "point": null,
+      "pick": "Bragantino-SP",
+      "book": "Matchbook",
+      "book_key": "matchbook",
+      "odds": 1.67,
+      "eff_odds": 1.6566,
+      "fair_odds": 1.662,
+      "edge": -0.0033,
+      "stake": 2.26,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "The sharp money is moving to Bragantino-SP: its chance went from 44% to 60% since I first looked.",
+        "My rules say no. But something in the grass is moving. I'm taking a nibble.",
+        "A hunch gets a small stake: 2.26 (0.5% of my fund). My gut is trusted 10% right now, and every hunch is graded against the market."
       ]
     },
     {
@@ -12681,51 +12718,9 @@
         "I read 3 articles about UConn Huskies lately (nothing that changes much): “Indiana’s Curt Cignetti bluntly explains decision that immediately backfired in loss to Washington”",
         "Blood in the water. Getting in before the market moves."
       ]
-    },
-    {
-      "id": "bdf272babe96ca5f2c4ad03eea790eb2-shark-spreads-scout",
-      "strategy": "shark",
-      "placed_at": "2026-11-23T01:00:53Z",
-      "scout": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "bdf272babe96ca5f2c4ad03eea790eb2",
-      "game": "Charlotte 49ers vs Navy Midshipmen",
-      "home": "Charlotte 49ers",
-      "away": "Navy Midshipmen",
-      "start": "2026-11-28T17:00:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Charlotte 49ers",
-      "point": 16.5,
-      "pick": "Charlotte 49ers +16.5",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 1.96,
-      "eff_odds": 1.96,
-      "fair_odds": 1.949,
-      "edge": 0.0054,
-      "stake": 2.35,
-      "status": "won",
-      "closing_fair_odds": 1.985,
-      "clv": -0.0124,
-      "profit": 2.26,
-      "score": "Charlotte 49ers 26 - 28 Navy Midshipmen",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (College football (US) spread bets at favourites).",
-        "Charlotte 49ers +16.5 at 1.96 is +0.54% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "I read 8 articles about Charlotte 49ers lately (nothing that changes much): “What Wake Forest Said After the Georgia Tech Win”",
-        "Scout stake: 2.35 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-11-30T22:30:44Z",
-      "text": "Results:\n- Lost -1.10: Celta Fortuna (Winner) in Oviedo vs Celta Fortuna (Oviedo 2 - 2 Celta Fortuna)"
-    },
     {
       "t": "2026-11-30T23:30:44Z",
       "text": "🏁 🦈 The Shark now leads the race to go live (4 days to selection)."
@@ -12841,6 +12836,10 @@
     {
       "t": "2026-12-01T20:00:58Z",
       "text": "Results:\n- Lost -2.24: 1. FC Köln (Winner) in Holstein Kiel vs 1. FC Köln (Holstein Kiel 5 - 2 1. FC Köln)"
+    },
+    {
+      "t": "2026-12-01T21:01:00Z",
+      "text": "Placed 1 practice bet:\n- The Lizard 💭 gut: **Bragantino-SP** (Winner) in Bragantino-SP vs Fluminense (Brasileirão (Brazil)) at 1.67 on Matchbook, stake 2.26, edge +-0.3%"
     }
   ]
 }
