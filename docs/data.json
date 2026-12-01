@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T14:15:36Z",
+  "updated": "2026-12-01T14:30:50Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -12,7 +12,7 @@
       "lizard",
       "shark"
     ],
-    "grower": "quant",
+    "grower": "lizard",
     "talk": [
       {
         "who": "quant",
@@ -29,8 +29,8 @@
     ],
     "chars": {
       "lizard": {
-        "iq": 148,
-        "iq_gain": 0,
+        "iq": 149,
+        "iq_gain": 1,
         "streak": 1,
         "best_streak": 8,
         "achievements": [
@@ -152,7 +152,7 @@
             "pending": true
           }
         ],
-        "score": 230,
+        "score": 231,
         "trophies": [
           {
             "kind": "grower",
@@ -220,8 +220,8 @@
         ]
       },
       "quant": {
-        "iq": 159,
-        "iq_gain": 1,
+        "iq": 158,
+        "iq_gain": 0,
         "streak": 1,
         "best_streak": 9,
         "achievements": [
@@ -343,7 +343,7 @@
             "pending": false
           }
         ],
-        "score": 271,
+        "score": 270,
         "trophies": [
           {
             "kind": "mastermind",
@@ -1626,7 +1626,7 @@
         "measured": 8
       },
       "reading": {
-        "week": 108,
+        "week": 124,
         "latest": [
           {
             "t": "2026-12-01T07:20:44Z",
@@ -1634,20 +1634,6 @@
             "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
-          },
-          {
-            "t": "2026-11-30T22:15:00Z",
-            "title": "Lotito gives cautious reaction to Lazio fans’ Olimpico return",
-            "link": "https://football-italia.net/lotito-gives-cautious-reaction-to-lazio-fans/",
-            "source": "football-italia.net",
-            "tone": 1
-          },
-          {
-            "t": "2026-11-30T18:07:38Z",
-            "title": "Football Italia Show: Juventus slapped, Jones’ Inter progress, Lazio’s inspiring meme",
-            "link": "https://football-italia.net/football-italia-juventus-learn-jones-lazio/",
-            "source": "football-italia.net",
-            "tone": 1
           },
           {
             "t": "2026-11-30T16:42:14Z",
@@ -1667,6 +1653,20 @@
             "t": "2026-11-30T15:16:33Z",
             "title": "How will Potters react to West Ham setback?",
             "link": "https://www.bbc.co.uk/sport/football/articles/cj62p0nk5n56o?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-30T13:35:18Z",
+            "title": "West Ham's Bowen might face lengthy injury lay-off",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
+          {
+            "t": "2026-11-29T17:58:44Z",
+            "title": "Bayern keeper Neuer to retire at end of season",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
           }
@@ -1940,8 +1940,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 148,
-        "iq_week": 20,
+        "iq": 149,
+        "iq_week": 21,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -2053,7 +2053,7 @@
           },
           {
             "d": "2026-12-01",
-            "iq": 148
+            "iq": 149
           }
         ],
         "facts": [
@@ -3162,8 +3162,22 @@
         "measured": 2
       },
       "reading": {
-        "week": 144,
+        "week": 81,
         "latest": [
+          {
+            "t": "2026-12-01T13:40:14Z",
+            "title": "Luka Dončić reportedly asked NBA not to punish fan who shoved him after flinging wristband",
+            "link": "https://www.cbssports.com/nba/news/luka-doncic-fan-wristband-punishment/",
+            "source": "www.cbssports.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T12:00:00Z",
+            "title": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
+            "link": "https://sports.yahoo.com/nba/articles/sixers-welcome-returning-starters-memphis-120000033.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-12-01T09:40:20Z",
             "title": "Jersey Bulls boss Powell undergoes emergency surgery",
@@ -3189,20 +3203,6 @@
             "t": "2026-12-01T03:53:59Z",
             "title": "Rapid Recap: Bucks 132, Spurs 125",
             "link": "https://sports.yahoo.com/nba/articles/rapid-recap-bucks-132-spurs-035359764.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-12-01T03:17:14Z",
-            "title": "NBA commissioner Adam Silver &#39;open-minded&#39; about shortening games to reduce injuries: &#39;We have to let the data tell the story&#39;",
-            "link": "https://sports.yahoo.com/nba/article/nba-commissioner-adam-silver-open-minded-about-shortening-games-to-reduce-injuries-we-have-to-let-the-data-tell-the-story-031714133.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T03:15:34Z",
-            "title": "Can Jordan Poole help the Pelicans fly?",
-            "link": "https://sports.yahoo.com/nba/articles/jordan-poole-help-pelicans-fly-031534856.html",
             "source": "sports.yahoo.com",
             "tone": 1
           }
@@ -3442,8 +3442,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 159,
-        "iq_week": 15,
+        "iq": 158,
+        "iq_week": 14,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -3555,7 +3555,7 @@
           },
           {
             "d": "2026-12-01",
-            "iq": 159
+            "iq": 158
           }
         ],
         "facts": [
@@ -4443,49 +4443,49 @@
         "measured": 6
       },
       "reading": {
-        "week": 348,
+        "week": 395,
         "latest": [
           {
-            "t": "2026-12-01T10:52:18Z",
-            "title": "Behind the same offensive line, Fernando Mendoza gets sacked 5x as often as Kirk Cousins",
-            "link": "https://sports.yahoo.com/nfl/articles/behind-same-offensive-line-fernando-105218780.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T10:01:12Z",
-            "title": "Patriots injury analysis: Chargers win comes at a minor cost",
-            "link": "https://sports.yahoo.com/nfl/articles/patriots-injury-analysis-chargers-win-100112308.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T07:25:19Z",
-            "title": "FanDuel’s Latest CFP Odds Send Troubling Message to Alabama Before Tuesday’s Rankings",
-            "link": "https://sports.yahoo.com/betting/articles/fanduel-latest-cfp-odds-send-072519543.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T05:00:00Z",
-            "title": "Is inexperienced OC David Blough holding Commmanders back? – All aTwitter",
-            "link": "https://sports.yahoo.com/nfl/articles/inexperienced-oc-david-blough-holding-050000508.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T04:31:43Z",
-            "title": "Aaron Glenn optimistic David Bailey’s injury isn’t serious for Jets",
-            "link": "https://sports.yahoo.com/nfl/articles/aaron-glenn-optimistic-david-bailey-043143134.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T04:21:00Z",
-            "title": "Chuba Hubbard, Bryce Young boost Panthers&#39; playoff chances: MNF winners and losers",
-            "link": "https://sports.yahoo.com/nfl/articles/chuba-hubbard-bryce-young-boost-042100123.html",
+            "t": "2026-12-01T14:01:20Z",
+            "title": "Week 14 college football prediction market: Wake Forest, Georgia, Utah picks",
+            "link": "https://sports.yahoo.com/college-football/articles/week-14-college-football-prediction-140120136.html",
             "source": "sports.yahoo.com",
             "tone": 1
+          },
+          {
+            "t": "2026-12-01T13:55:00Z",
+            "title": "Random Thoughts Week 13: “We Weren’t Ready To Play”",
+            "link": "https://sports.yahoo.com/college-football/articles/random-thoughts-week-13-weren-135500283.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T13:39:05Z",
+            "title": "Detroit Lions injury updates: Derrick Moore, Chuck Clark, Devin White",
+            "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-injury-updates-derrick-133905032.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T13:00:00Z",
+            "title": "New Orleans Saints News: Saints QB injured in loss to the Bengals",
+            "link": "https://sports.yahoo.com/nfl/articles/orleans-saints-news-saints-qb-130000777.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-01T12:53:27Z",
+            "title": "College football’s most underpaid coaches: 5 delivering massive bang for the buck",
+            "link": "https://sports.yahoo.com/college-football/articles/college-football-most-underpaid-coaches-125327515.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-01T11:53:52Z",
+            "title": "Horse Tracks: Players need to own that loss in Pittsburgh",
+            "link": "https://sports.yahoo.com/nfl/articles/horse-tracks-players-own-loss-115352375.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
           }
         ]
       },
