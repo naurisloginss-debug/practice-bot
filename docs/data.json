@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:45:34Z",
+  "updated": "2026-12-01T20:00:58Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19641,
-  "last_scan": "2026-12-01@18",
+  "credits_left": 19630,
+  "last_scan": "2026-12-01@20",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -627,7 +627,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 453.83,
+      "fund": 451.59,
       "lessons": [
         {
           "kind": "avoid",
@@ -676,12 +676,12 @@
         }
       ],
       "bets": 204,
-      "open": 22,
+      "open": 21,
       "won": 60,
-      "lost": 122,
-      "staked": 658.17,
-      "profit": -46.17,
-      "roi": -0.0701,
+      "lost": 123,
+      "staked": 660.41,
+      "profit": -48.41,
+      "roi": -0.0733,
       "avg_edge": 0.0329,
       "avg_clv": 0.0138,
       "beat_close": 0.6257,
@@ -1418,6 +1418,10 @@
         {
           "t": "2026-11-30T22:30:44Z",
           "fund": 453.83
+        },
+        {
+          "t": "2026-12-01T20:00:58Z",
+          "fund": 451.59
         }
       ],
       "by_league": [
@@ -1541,8 +1545,8 @@
         {
           "name": "DFB-Pokal",
           "bets": 1,
-          "profit": 0,
-          "roi": null,
+          "profit": -2.24,
+          "roi": -1.0,
           "avg_clv": -0.0313,
           "beat_close": 0.0,
           "clv_count": 1
@@ -1579,8 +1583,8 @@
         {
           "name": "Winner",
           "bets": 162,
-          "profit": -34.58,
-          "roi": -0.0772,
+          "profit": -36.82,
+          "roi": -0.0818,
           "avg_clv": 0.0119,
           "beat_close": 0.5933,
           "clv_count": 150
@@ -1590,8 +1594,8 @@
         {
           "name": "Football",
           "bets": 204,
-          "profit": -46.17,
-          "roi": -0.0701,
+          "profit": -48.41,
+          "roi": -0.0733,
           "avg_clv": 0.0138,
           "beat_close": 0.6257,
           "clv_count": 179
@@ -2146,7 +2150,7 @@
         ],
         "rules": 0,
         "studied": 478,
-        "resolved": 373
+        "resolved": 375
       }
     },
     "quant": {
@@ -2217,14 +2221,14 @@
           "detail": "+3.5% vs the market, beat it on 68% of 71 bets"
         }
       ],
-      "bets": 236,
-      "open": 28,
+      "bets": 240,
+      "open": 32,
       "won": 81,
       "lost": 127,
       "staked": 1245.51,
       "profit": 2.77,
       "roi": 0.0022,
-      "avg_edge": 0.0289,
+      "avg_edge": 0.0288,
       "avg_clv": 0.0247,
       "beat_close": 0.6034,
       "clv_count": 179,
@@ -3078,7 +3082,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 151,
+          "bets": 155,
           "profit": 53.92,
           "roi": 0.0585,
           "avg_clv": 0.0248,
@@ -3098,7 +3102,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 189,
+          "bets": 191,
           "profit": 2.49,
           "roi": 0.0034,
           "avg_clv": 0.0288,
@@ -3107,7 +3111,7 @@
         },
         {
           "name": "Spread",
-          "bets": 13,
+          "bets": 15,
           "profit": 18.15,
           "roi": 0.3773,
           "avg_clv": 0.0126,
@@ -3127,7 +3131,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 236,
+          "bets": 240,
           "profit": 2.77,
           "roi": 0.0022,
           "avg_clv": 0.0247,
@@ -3211,22 +3215,40 @@
         ]
       },
       "diary": {
-        "t": "2026-12-01T18:00:59Z",
+        "t": "2026-12-01T20:00:58Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 58,
-        "placed": 3,
-        "wild_choice": "No long shot worth a look today.",
+        "looked": 59,
+        "placed": 4,
+        "wild_choice": "Saw Boston Univ. Terriers at 4.60. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Penn State Nittany Lions vs Albany Great Danes",
+            "game": "Temple Owls vs Villanova Wildcats",
             "league": "College basketball (US)",
-            "pick": "Albany Great Danes +18.5",
-            "odds": 2.0,
-            "book": "888sport",
-            "edge": 0.0078,
-            "reason": "Only +0.78% edge. I need +1.0% before I move."
+            "pick": "Temple Owls",
+            "odds": 4.9,
+            "book": "Unibet (NL)",
+            "edge": 0.0307,
+            "reason": "Odds 4.90 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Arizona Wildcats vs New Orleans Privateers",
+            "league": "College basketball (US)",
+            "pick": "Under 160.5",
+            "odds": 1.87,
+            "book": "Unibet (NL)",
+            "edge": 0.0178,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Charleston Southern Buccaneers vs The Citadel Bulldogs",
+            "league": "College basketball (US)",
+            "pick": "The Citadel Bulldogs",
+            "odds": 2.65,
+            "book": "LeoVegas (SE)",
+            "edge": 0.0067,
+            "reason": "Only +0.67% edge. I need +1.0% before I move."
           },
           {
             "game": "San Diego Toreros vs Hawai'i Rainbow Warriors",
@@ -3234,26 +3256,8 @@
             "pick": "San Diego Toreros -5.5",
             "odds": 2.0,
             "book": "888sport",
-            "edge": 0.0078,
-            "reason": "Only +0.78% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Philadelphia 76ers vs Memphis Grizzlies",
-            "league": "NBA",
-            "pick": "Memphis Grizzlies",
-            "odds": 2.58,
-            "book": "Matchbook",
-            "edge": 0.0056,
-            "reason": "Only +0.56% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Charleston Southern Buccaneers vs The Citadel Bulldogs",
-            "league": "College basketball (US)",
-            "pick": "The Citadel Bulldogs",
-            "odds": 2.7,
-            "book": "Unibet (NL)",
-            "edge": 0.0051,
-            "reason": "Only +0.51% edge. I need +1.0% before I move."
+            "edge": 0.0026,
+            "reason": "Only +0.26% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3563,14 +3567,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 5072,
+            "n": 5192,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1796,
+            "n": 1830,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -6808,6 +6812,45 @@
       ]
     },
     {
+      "id": "08328e5fc30175eb66300e107532bf19-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T20:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "08328e5fc30175eb66300e107532bf19",
+      "game": "North Carolina Tar Heels vs Arkansas Razorbacks",
+      "home": "North Carolina Tar Heels",
+      "away": "Arkansas Razorbacks",
+      "start": "2026-12-02T00:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "North Carolina Tar Heels",
+      "point": null,
+      "pick": "North Carolina Tar Heels",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.05,
+      "eff_odds": 2.05,
+      "fair_odds": 2.026,
+      "edge": 0.0117,
+      "stake": 9.46,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates North Carolina Tar Heels at 49.4%. That makes the fair price 2.03.",
+        "Unibet (NL) pays 2.05. That is +1.2% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.1% of my fund. I play 1× Kelly, capped at 10%: 9.46 of my 502.77.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "968478b41b6e76e76d67c222a52b2506-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-01T10:01:03Z",
@@ -7200,6 +7243,121 @@
       ]
     },
     {
+      "id": "4f5e9a330a1c3e28b2ff8c08fb327d08-quant-spreads",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T20:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "4f5e9a330a1c3e28b2ff8c08fb327d08",
+      "game": "Penn State Nittany Lions vs Albany Great Danes",
+      "home": "Penn State Nittany Lions",
+      "away": "Albany Great Danes",
+      "start": "2026-12-02T00:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "Penn State Nittany Lions",
+      "point": -18.5,
+      "pick": "Penn State Nittany Lions -18.5",
+      "book": "888sport",
+      "book_key": "sport888",
+      "odds": 2.0,
+      "eff_odds": 2.0,
+      "fair_odds": 1.94,
+      "edge": 0.0311,
+      "stake": 20.32,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Penn State Nittany Lions -18.5 at 51.6%. That makes the fair price 1.94.",
+        "888sport pays 2.00. That is +3.1% above fair. My bar is +1.0%.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 3.1% of my fund. I play 1× Kelly, capped at 10%: 20.32 of my 502.77.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "c6bdb938cad2673ad6b7259f2b775cc4-quant-spreads",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T20:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "c6bdb938cad2673ad6b7259f2b775cc4",
+      "game": "Clemson Tigers vs Auburn Tigers",
+      "home": "Clemson Tigers",
+      "away": "Auburn Tigers",
+      "start": "2026-12-02T00:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "Auburn Tigers",
+      "point": -3.0,
+      "pick": "Auburn Tigers -3",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 1.96,
+      "eff_odds": 1.96,
+      "fair_odds": 1.925,
+      "edge": 0.0182,
+      "stake": 12.38,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Auburn Tigers -3 at 51.9%. That makes the fair price 1.93.",
+        "GTbets pays 1.96. That is +1.8% above fair. My bar is +1.0%.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.9% of my fund. I play 1× Kelly, capped at 10%: 12.38 of my 502.77.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "cdcd33d08f6e250c73b3b7250b031a0f-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-01T20:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "cdcd33d08f6e250c73b3b7250b031a0f",
+      "game": "Charleston Southern Buccaneers vs The Citadel Bulldogs",
+      "home": "Charleston Southern Buccaneers",
+      "away": "The Citadel Bulldogs",
+      "start": "2026-12-02T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "The Citadel Bulldogs",
+      "point": null,
+      "pick": "The Citadel Bulldogs",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.7,
+      "eff_odds": 2.7,
+      "fair_odds": 2.632,
+      "edge": 0.0257,
+      "stake": 12.86,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates The Citadel Bulldogs at 38.0%. That makes the fair price 2.63.",
+        "Unibet (NL) pays 2.70. That is +2.6% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.5% of my fund. I play 1× Kelly, capped at 10%: 12.86 of my 502.77.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "061b766259ea84d85e1d2c1363399d25-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-01T04:01:00Z",
@@ -7494,12 +7652,12 @@
       "fair_odds": 1.903,
       "edge": 0.009,
       "stake": 2.24,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 1.982,
       "clv": -0.0313,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.24,
+      "score": "Holstein Kiel 5 - 2 1. FC Köln",
+      "settled_at": "2026-12-01T20:00:58Z",
       "thoughts": [
         "🧭 Exploring. I've only made 0 bets like this (DFB-Pokal winner bets at favourites).",
         "1. FC Köln at 1.92 is +0.90% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -12561,168 +12719,9 @@
         "I read 8 articles about Charlotte 49ers lately (nothing that changes much): “What Wake Forest Said After the Georgia Tech Win”",
         "Scout stake: 2.35 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "2c9b4d03409441b9f41fed25a4801d2b-shark-h2h-scout",
-      "strategy": "shark",
-      "placed_at": "2026-11-28T01:00:54Z",
-      "scout": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "2c9b4d03409441b9f41fed25a4801d2b",
-      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-      "home": "Georgia Southern Eagles",
-      "away": "Louisiana Tech Bulldogs",
-      "start": "2026-11-28T17:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Georgia Southern Eagles",
-      "point": null,
-      "pick": "Georgia Southern Eagles",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 1.85,
-      "eff_odds": 1.833,
-      "fair_odds": 1.811,
-      "edge": 0.0121,
-      "stake": 2.52,
-      "status": "won",
-      "closing_fair_odds": 1.965,
-      "clv": -0.0671,
-      "profit": 2.1,
-      "score": "Georgia Southern Eagles 41 - 3 Louisiana Tech Bulldogs",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 5 bets like this (College football (US) winner bets at favourites).",
-        "Georgia Southern Eagles at 1.85 is +1.21% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "I read 22 articles about Georgia Southern Eagles lately (bad news for them): “ESPN Analyst Makes Stunning Georgia Tech Prediction Ahead of No. 1 Georgia Showdown”",
-        "I read 14 articles about Louisiana Tech Bulldogs lately (good news for them): “Texas Tech Red Raiders look like legit playoff threat for two reasons”",
-        "Scout stake: 2.52 (0.5% of my fund). The result feeds my learning."
-      ]
-    },
-    {
-      "id": "95250c5fc5cc81a1d7831130f3976f81-lizard-h2h",
-      "strategy": "lizard",
-      "placed_at": "2026-11-27T01:00:54Z",
-      "league_key": "soccer_italy_serie_b",
-      "league": "Serie B (Italy 2)",
-      "sport": "Football",
-      "event_id": "95250c5fc5cc81a1d7831130f3976f81",
-      "game": "Vicenza vs Cesena FC",
-      "home": "Vicenza",
-      "away": "Cesena FC",
-      "start": "2026-11-28T16:15:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Cesena FC",
-      "point": null,
-      "pick": "Cesena FC",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 2.8,
-      "eff_odds": 2.8,
-      "fair_odds": 2.718,
-      "edge": 0.0301,
-      "stake": 3.88,
-      "status": "lost",
-      "closing_fair_odds": 2.944,
-      "clv": -0.049,
-      "profit": -3.88,
-      "score": "Vicenza 1 - 1 Cesena FC",
-      "settled_at": "2026-11-28T23:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Cesena FC at 36.8%. That makes the fair price 2.72.",
-        "Unibet (SE) pays 2.80. That is +3.0% above fair. My bar is +2.0%.",
-        "Full Kelly says 1.7% of my fund. I play 0.5× Kelly, capped at 7%: 3.88 of my 464.12.",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
-    },
-    {
-      "id": "ae50a7300cd534a4c83d3cb35d618463-lizard-h2h-scout",
-      "strategy": "lizard",
-      "placed_at": "2026-11-26T01:00:54Z",
-      "scout": true,
-      "league_key": "soccer_spain_segunda_division",
-      "league": "La Liga 2 (Spain 2)",
-      "sport": "Football",
-      "event_id": "ae50a7300cd534a4c83d3cb35d618463",
-      "game": "Albacete vs Tenerife",
-      "home": "Albacete",
-      "away": "Tenerife",
-      "start": "2026-11-28T15:15:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Draw",
-      "point": null,
-      "pick": "Draw",
-      "book": "Coolbet",
-      "book_key": "coolbet",
-      "odds": 3.4,
-      "eff_odds": 3.4,
-      "fair_odds": 3.341,
-      "edge": 0.0178,
-      "stake": 2.25,
-      "status": "lost",
-      "closing_fair_odds": 3.313,
-      "clv": 0.0261,
-      "profit": -2.25,
-      "score": "Albacete 4 - 0 Tenerife",
-      "settled_at": "2026-11-28T22:00:56Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 7 bets like this (La Liga 2 (Spain 2) winner bets at middle odds).",
-        "Draw at 3.40 is +1.78% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.25 (0.5% of my fund). The result feeds my learning."
-      ]
-    },
-    {
-      "id": "7576fe8739527b9a6246c78bb6329d70-lizard-h2h",
-      "strategy": "lizard",
-      "placed_at": "2026-11-24T21:01:00Z",
-      "league_key": "soccer_england_league2",
-      "league": "League Two (England 4)",
-      "sport": "Football",
-      "event_id": "7576fe8739527b9a6246c78bb6329d70",
-      "game": "Walsall vs Northampton Town",
-      "home": "Walsall",
-      "away": "Northampton Town",
-      "start": "2026-11-28T15:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Northampton Town",
-      "point": null,
-      "pick": "Northampton Town",
-      "book": "Coolbet",
-      "book_key": "coolbet",
-      "odds": 3.1,
-      "eff_odds": 3.1,
-      "fair_odds": 2.951,
-      "edge": 0.0506,
-      "stake": 6.94,
-      "status": "lost",
-      "closing_fair_odds": 3.274,
-      "clv": -0.0532,
-      "profit": -6.94,
-      "score": "Walsall 3 - 0 Northampton Town",
-      "settled_at": "2026-11-28T21:45:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Northampton Town at 33.9%. That makes the fair price 2.95.",
-        "Coolbet pays 3.10. That is +5.1% above fair. My bar is +2.0%.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.4% of my fund. I play 0.5× Kelly, capped at 7%: 6.94 of my 500.53.",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-11-30T22:30:44Z",
-      "text": "🗑️ 🦈 The Shark retired 🎯 Precision day: on those days it did worse (+1.0% vs the market, against +1.6% normally)."
-    },
-    {
-      "t": "2026-11-30T22:30:44Z",
-      "text": "🗑️ 🦈 The Shark retired 🦅 Sharp eye: on those days it did worse (-7.4% vs the market, against +2.6% normally)."
-    },
     {
       "t": "2026-11-30T22:30:44Z",
       "text": "Results:\n- Lost -1.10: Celta Fortuna (Winner) in Oviedo vs Celta Fortuna (Oviedo 2 - 2 Celta Fortuna)"
@@ -12834,6 +12833,14 @@
     {
       "t": "2026-12-01T19:30:46Z",
       "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.77 → 0.76."
+    },
+    {
+      "t": "2026-12-01T20:00:58Z",
+      "text": "Placed 4 practice bets:\n- The Quant: **Penn State Nittany Lions -18.5** (Spread) in Penn State Nittany Lions vs Albany Great Danes (College basketball (US)) at 2.0 on 888sport, stake 20.32, edge +3.1%\n- The Quant: **Auburn Tigers -3** (Spread) in Clemson Tigers vs Auburn Tigers (College basketball (US)) at 1.96 on GTbets, stake 12.38, edge +1.8%\n- The Quant: **The Citadel Bulldogs** (Winner) in Charleston Southern Buccaneers vs The Citadel Bulldogs (College basketball (US)) at 2.7 on Unibet (NL), stake 12.86, edge +2.6%\n- The Quant: **North Carolina Tar Heels** (Winner) in North Carolina Tar Heels vs Arkansas Razorbacks (College basketball (US)) at 2.05 on Unibet (NL), stake 9.46, edge +1.2%"
+    },
+    {
+      "t": "2026-12-01T20:00:58Z",
+      "text": "Results:\n- Lost -2.24: 1. FC Köln (Winner) in Holstein Kiel vs 1. FC Köln (Holstein Kiel 5 - 2 1. FC Köln)"
     }
   ]
 }
