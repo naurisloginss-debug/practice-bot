@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:15:33Z",
+  "updated": "2026-12-02T02:30:45Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -222,7 +222,7 @@
       "quant": {
         "iq": 160,
         "iq_gain": 2,
-        "streak": 3,
+        "streak": 4,
         "best_streak": 9,
         "achievements": [
           {
@@ -333,12 +333,12 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 42
+            "now": 43
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 57,
+            "now": 58,
             "unit": "%",
             "pending": false
           }
@@ -551,14 +551,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 136,
+          "measured": 137,
           "need": 0,
-          "clv": 0.0259,
-          "cautious": 0.0203,
-          "beat": 0.6544,
+          "clv": 0.0258,
+          "cautious": 0.0201,
+          "beat": 0.6569,
           "challenges": 0.737,
           "traits": 3,
-          "score": 33.04
+          "score": 32.97
         },
         {
           "who": "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19474,
+  "credits_left": 19473,
   "last_scan": "2026-12-02@2",
   "strategies": {
     "lizard": {
@@ -2226,12 +2226,12 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+3.0% vs the market, beat it on 68% of 100 bets"
+          "detail": "+3.0% vs the market, beat it on 68% of 101 bets"
         },
         {
           "kind": "favour",
           "text": "Backing harder: NBA · winner",
-          "detail": "+1.8% vs the market, beat it on 67% of 39 bets"
+          "detail": "+1.7% vs the market, beat it on 68% of 40 bets"
         },
         {
           "kind": "favour",
@@ -2247,9 +2247,9 @@
       "profit": 0.26,
       "roi": 0.0002,
       "avg_edge": 0.0285,
-      "avg_clv": 0.0245,
-      "beat_close": 0.6,
-      "clv_count": 210,
+      "avg_clv": 0.0244,
+      "beat_close": 0.6019,
+      "clv_count": 211,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -3098,9 +3098,9 @@
           "bets": 68,
           "profit": 5.53,
           "roi": 0.0223,
-          "avg_clv": 0.0269,
-          "beat_close": 0.5714,
-          "clv_count": 63
+          "avg_clv": 0.0265,
+          "beat_close": 0.5781,
+          "clv_count": 64
         },
         {
           "name": "College basketball (US)",
@@ -3127,9 +3127,9 @@
           "bets": 192,
           "profit": -0.02,
           "roi": -0.0,
-          "avg_clv": 0.0282,
-          "beat_close": 0.6211,
-          "clv_count": 190
+          "avg_clv": 0.0281,
+          "beat_close": 0.623,
+          "clv_count": 191
         },
         {
           "name": "Spread",
@@ -3156,9 +3156,9 @@
           "bets": 241,
           "profit": 0.26,
           "roi": 0.0002,
-          "avg_clv": 0.0245,
-          "beat_close": 0.6,
-          "clv_count": 210
+          "avg_clv": 0.0244,
+          "beat_close": 0.6019,
+          "clv_count": 211
         }
       ],
       "gut": {
@@ -3271,9 +3271,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 136,
-        "clv": 0.0259,
-        "beat": 0.6544,
+        "measured": 137,
+        "clv": 0.0258,
+        "beat": 0.6569,
         "cold": false
       },
       "explorer": {
@@ -3608,10 +3608,10 @@
           },
           {
             "conf": "solid",
-            "n": 155,
+            "n": 156,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 63% of the time.",
-            "detail": "155 bets measured"
+            "detail": "156 bets measured"
           },
           {
             "conf": "solid",
@@ -6452,8 +6452,8 @@
       "edge": 0.0128,
       "stake": 6.31,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.714,
+      "clv": 0.0039,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
