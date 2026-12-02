@@ -25,7 +25,7 @@
   "closing_window_minutes": 40,
   "settle_after_hours": 3,
   "settle_every_hours": 6,
-  "daily_credit_budget": 700,
+  "daily_credit_budget": 660,
   "keep_credits": 1500,
   "learning": {
     "min_bets": 8,
@@ -118,7 +118,17 @@
       "curiosity": 0.5,
       "explore_group": "Soccer",
       "start_fund": 500,
-      "stop_below": 100
+      "stop_below": 100,
+      "scan_hours_utc": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ]
     },
     "quant": {
       "name": "The Quant",
@@ -169,17 +179,29 @@
       "stop_below": 100,
       "scan_hours_utc": [
         0,
+        1,
         2,
+        3,
         4,
+        5,
         6,
+        7,
         8,
+        9,
         10,
+        11,
         12,
+        13,
         14,
+        15,
         16,
+        17,
         18,
+        19,
         20,
-        22
+        21,
+        22,
+        23
       ]
     },
     "shark": {
@@ -227,7 +249,21 @@
       "curiosity": 0.5,
       "explore_group": "American Football",
       "start_fund": 500,
-      "stop_below": 100
+      "stop_below": 100,
+      "scan_hours_utc": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
     }
   },
   "commission": {
