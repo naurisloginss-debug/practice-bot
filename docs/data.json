@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:30:51Z",
+  "updated": "2026-12-02T23:45:35Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -594,7 +594,7 @@
       "motto": "Patience is a weapon.",
       "backtest": "all",
       "risk": {
-        "kelly": 0.76,
+        "kelly": 0.78,
         "max_stake_pct": 10,
         "min_edge": 0.02,
         "odds": [
@@ -1920,7 +1920,7 @@
           "from": "Study day",
           "since": "2026-11-21T14:45:34Z",
           "on": 0.0145,
-          "off": 0.0097,
+          "off": 0.0105,
           "bets": 11
         },
         {
@@ -1931,7 +1931,7 @@
           "from": "Sharp eye",
           "since": "2026-11-28T12:30:56Z",
           "on": 0.029,
-          "off": 0.006,
+          "off": 0.0068,
           "bets": 24
         },
         {
@@ -1942,7 +1942,7 @@
           "from": "Discipline day",
           "since": "2026-11-28T14:00:55Z",
           "on": 0.0158,
-          "off": 0.0086,
+          "off": 0.0095,
           "bets": 28
         },
         {
@@ -1953,14 +1953,14 @@
           "from": "New ground",
           "since": "2026-11-30T22:30:44Z",
           "on": 0.0155,
-          "off": 0.0091,
+          "off": 0.0099,
           "bets": 22
         }
       ],
       "self_rules": {
         "min_edge": 0.02,
         "max_odds": 4.5,
-        "kelly_fraction": 0.76,
+        "kelly_fraction": 0.78,
         "max_bets_per_day": 999
       },
       "mind": {
@@ -3569,7 +3569,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0211,
+          "off": 0.026,
           "bets": 24
         },
         {
@@ -3579,9 +3579,9 @@
           "effect": "Looks a day further ahead.",
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
-          "on": 0.0273,
+          "on": 0.05,
           "off": 0.0222,
-          "bets": 19
+          "bets": 28
         },
         {
           "id": "new_ground",
@@ -3591,7 +3591,7 @@
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
           "on": 0.05,
-          "off": 0.0162,
+          "off": 0.0216,
           "bets": 31
         }
       ],
@@ -12900,10 +12900,6 @@
   "log": [
     {
       "t": "2026-12-02T00:01:06Z",
-      "text": "🎯 🦎 The Lizard's challenge today: 🧘 Discipline day. No gut calls, no wild bets, nothing above odds 3.0, and still beat the market."
-    },
-    {
-      "t": "2026-12-02T00:01:06Z",
       "text": "🎯 🧮 The Quant's challenge today: 📚 Study day. Study at least 137 games today."
     },
     {
@@ -13017,6 +13013,10 @@
     {
       "t": "2026-12-02T23:30:51Z",
       "text": "🏁 🧮 The Quant now leads the race to go live (2 days to selection)."
+    },
+    {
+      "t": "2026-12-02T23:45:35Z",
+      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.76 → 0.78."
     }
   ]
 }
