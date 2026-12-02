@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:45:31Z",
+  "updated": "2026-12-02T06:00:56Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19404,
-  "last_scan": "2026-12-02@5",
+  "credits_left": 19395,
+  "last_scan": "2026-12-02@6",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2243,14 +2243,14 @@
           "detail": "+3.5% vs the market, beat it on 67% of 88 bets"
         }
       ],
-      "bets": 250,
-      "open": 39,
+      "bets": 254,
+      "open": 43,
       "won": 82,
       "lost": 129,
       "staked": 1257.05,
       "profit": 7.07,
       "roi": 0.0056,
-      "avg_edge": 0.0287,
+      "avg_edge": 0.0283,
       "avg_clv": 0.0244,
       "beat_close": 0.6019,
       "clv_count": 211,
@@ -3107,7 +3107,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 69,
+          "bets": 70,
           "profit": 12.34,
           "roi": 0.0481,
           "avg_clv": 0.0265,
@@ -3116,7 +3116,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 164,
+          "bets": 167,
           "profit": 51.41,
           "roi": 0.0556,
           "avg_clv": 0.0249,
@@ -3136,7 +3136,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 200,
+          "bets": 204,
           "profit": 6.79,
           "roi": 0.0092,
           "avg_clv": 0.0281,
@@ -3165,7 +3165,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 250,
+          "bets": 254,
           "profit": 7.07,
           "roi": 0.0056,
           "avg_clv": 0.0244,
@@ -3174,7 +3174,7 @@
         }
       ],
       "gut": {
-        "bets": 38,
+        "bets": 39,
         "measured": 36,
         "avg_clv": 0.0203,
         "beat": 0.5556,
@@ -3185,7 +3185,7 @@
         "profit": -11.44
       },
       "wild": {
-        "bets": 20,
+        "bets": 22,
         "won": 3,
         "lost": 12,
         "profit": 3.9,
@@ -3249,49 +3249,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T04:00:54Z",
+        "t": "2026-12-02T06:00:56Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
         "looked": 38,
-        "placed": 9,
-        "wild_choice": "Feeling sharp after beating the market 4 times in a row. Took a shot: Charlotte Hornets at 6.20, Dartmouth Big Green at 9.60.",
+        "placed": 4,
+        "wild_choice": "Feeling sharp after beating the market 4 times in a row. Took a shot: Stanford Cardinal at 6.50, Brooklyn Nets at 5.75.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Texas State Bobcats vs Louisiana Tech Bulldogs",
+            "game": "Eastern Michigan Eagles vs Massachusetts Minutemen",
             "league": "College basketball (US)",
-            "pick": "Louisiana Tech Bulldogs",
-            "odds": 7.37,
-            "book": "BetOnline.ag",
-            "edge": 0.1179,
-            "reason": "+11.8% looks too good to be true. Worth a careful pounce to find out."
+            "pick": "Massachusetts Minutemen",
+            "odds": 2.2,
+            "book": "888sport",
+            "edge": 0.0093,
+            "reason": "Only +0.93% edge. I need +1.0% before I move."
           },
           {
-            "game": "Boston Celtics vs Charlotte Hornets",
+            "game": "USC Trojans vs Washington Huskies",
+            "league": "College basketball (US)",
+            "pick": "USC Trojans -14.5",
+            "odds": 2.0,
+            "book": "888sport",
+            "edge": 0.0078,
+            "reason": "Only +0.78% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Texas A&M Aggies vs Stanford Cardinal",
+            "league": "College basketball (US)",
+            "pick": "Stanford Cardinal",
+            "odds": 6.5,
+            "book": "GTbets",
+            "edge": 0.0068,
+            "reason": "Odds 6.50 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Oklahoma City Thunder vs Brooklyn Nets",
             "league": "NBA",
-            "pick": "Charlotte Hornets",
-            "odds": 6.2,
-            "book": "Matchbook",
-            "edge": 0.0353,
-            "reason": "Odds 6.20 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "Utah Utes vs California Golden Bears",
-            "league": "College basketball (US)",
-            "pick": "California Golden Bears",
-            "odds": 1.98,
-            "book": "BetOnline.ag",
-            "edge": 0.0106,
-            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
-          },
-          {
-            "game": "Indiana St Sycamores vs SIU-Edwardsville Cougars",
-            "league": "College basketball (US)",
-            "pick": "SIU-Edwardsville Cougars",
-            "odds": 2.7,
-            "book": "BetOnline.ag",
-            "edge": 0.0076,
-            "reason": "Only +0.76% edge. I need +1.0% before I move."
+            "pick": "Oklahoma City Thunder",
+            "odds": 1.21,
+            "book": "Unibet (SE)",
+            "edge": 0.0011,
+            "reason": "Odds 1.21 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -3603,14 +3603,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 5444,
+            "n": 5534,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1904,
+            "n": 1920,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -6269,6 +6269,45 @@
       ]
     },
     {
+      "id": "20caafb28642d5facde418736bf29eee-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T06:00:56Z",
+      "wild": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "20caafb28642d5facde418736bf29eee",
+      "game": "Texas A&M Aggies vs Stanford Cardinal",
+      "home": "Texas A&M Aggies",
+      "away": "Stanford Cardinal",
+      "start": "2026-12-03T02:15:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Stanford Cardinal",
+      "point": null,
+      "pick": "Stanford Cardinal",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 6.5,
+      "eff_odds": 6.5,
+      "fair_odds": 6.456,
+      "edge": 0.0068,
+      "stake": 1.27,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: Stanford Cardinal at 6.50. The market gives it 15%.",
+        "Feeling sharp after beating the market 4 times in a row.",
+        "Statistically silly. Doing it anyway, for science.",
+        "I read 1 article about Texas A&M Aggies lately (nothing that changes much): “Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more”",
+        "My choice, tiny stake: 1.27 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
       "id": "3acd5ec39419a358617ff6c83ffd146d-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-02T04:00:54Z",
@@ -6384,6 +6423,46 @@
         "I'm 👑 Mastermind: stakes ×1.3.",
         "Full Kelly says 1.2% of my fund. I play 1× Kelly, capped at 10%: 10.50 of my 507.07.",
         "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "08eea00093454e2dd82966653810392e-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T06:00:56Z",
+      "wild": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "08eea00093454e2dd82966653810392e",
+      "game": "Oklahoma City Thunder vs Brooklyn Nets",
+      "home": "Oklahoma City Thunder",
+      "away": "Brooklyn Nets",
+      "start": "2026-12-03T01:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Brooklyn Nets",
+      "point": null,
+      "pick": "Brooklyn Nets",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 5.75,
+      "eff_odds": 5.75,
+      "fair_odds": 5.793,
+      "edge": -0.0074,
+      "stake": 1.27,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: Brooklyn Nets at 5.75. The market gives it 17%.",
+        "Feeling sharp after beating the market 4 times in a row.",
+        "Statistically silly. Doing it anyway, for science.",
+        "I read 2 articles about Oklahoma City Thunder lately (nothing that changes much): “Nets’ crunch-time woes becoming a growing trend after brutal collapse to Thunder”",
+        "I read 1 article about Brooklyn Nets lately (nothing that changes much): “Nets’ crunch-time woes becoming a growing trend after brutal collapse to Thunder”",
+        "My choice, tiny stake: 1.27 (0.25% of my fund). Kept out of my serious record."
       ]
     },
     {
@@ -7038,6 +7117,83 @@
         "Statistically silly. Doing it anyway, for science.",
         "I read 1 article about Dartmouth Big Green lately (nothing that changes much): “Georges Niang blasts ‘idiotic&#39; critics questioning Draymond Green&#39;s impact”",
         "My choice, tiny stake: 1.27 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
+      "id": "6dc78ff8cc0da7ff4ed0f912601182e7-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T06:00:56Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "6dc78ff8cc0da7ff4ed0f912601182e7",
+      "game": "UIC Flames vs Valparaiso Beacons",
+      "home": "UIC Flames",
+      "away": "Valparaiso Beacons",
+      "start": "2026-12-03T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Valparaiso Beacons",
+      "point": null,
+      "pick": "Valparaiso Beacons",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.65,
+      "eff_odds": 2.65,
+      "fair_odds": 2.615,
+      "edge": 0.0132,
+      "stake": 6.87,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Valparaiso Beacons at 38.2%. That makes the fair price 2.62.",
+        "BetOnline.ag pays 2.65. That is +1.3% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 10%: 6.87 of my 507.07.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "9f136a9fcf18819aeff46dcb5b9e7f70-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T06:00:56Z",
+      "gut": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "9f136a9fcf18819aeff46dcb5b9e7f70",
+      "game": "Eastern Michigan Eagles vs Massachusetts Minutemen",
+      "home": "Eastern Michigan Eagles",
+      "away": "Massachusetts Minutemen",
+      "start": "2026-12-02T23:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Massachusetts Minutemen",
+      "point": null,
+      "pick": "Massachusetts Minutemen",
+      "book": "888sport",
+      "book_key": "sport888",
+      "odds": 2.2,
+      "eff_odds": 2.2,
+      "fair_odds": 2.18,
+      "edge": 0.0093,
+      "stake": 2.54,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Only +0.93% edge, just under my +1.0% bar. Can't prove it, but I like it.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 1 article about Eastern Michigan Eagles lately (nothing that changes much): “AJ Dybantsa named Eastern Conference Rookie of the Month”",
+        "A hunch gets a small stake: 2.54 (0.5% of my fund). My gut is trusted 70% right now, and every hunch is graded against the market."
       ]
     },
     {
@@ -12607,171 +12763,9 @@
         "I read 25 articles about Penn State Nittany Lions lately (nothing that changes much): “Penn State football flips 2027 QB from Boston College”",
         "Scout stake: 2.46 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "ab91c66dfce2e452eb546cde1cf61879-shark-h2h-gut",
-      "strategy": "shark",
-      "placed_at": "2026-11-26T05:00:56Z",
-      "gut": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "ab91c66dfce2e452eb546cde1cf61879",
-      "game": "UCLA Bruins vs USC Trojans",
-      "home": "UCLA Bruins",
-      "away": "USC Trojans",
-      "start": "2026-11-28T20:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "UCLA Bruins",
-      "point": null,
-      "pick": "UCLA Bruins",
-      "book": "Everygame",
-      "book_key": "everygame",
-      "odds": 3.2,
-      "eff_odds": 3.2,
-      "fair_odds": 3.155,
-      "edge": 0.0143,
-      "stake": 2.46,
-      "status": "lost",
-      "closing_fair_odds": 2.752,
-      "clv": 0.1629,
-      "profit": -2.46,
-      "score": "UCLA Bruins 10 - 45 USC Trojans",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "I read that USC Trojans have trouble: “UCLA QB Ty Dieffenbach officially questionable for Battle of Los Angeles vs. USC”. The price on UCLA Bruins may not have caught up yet.",
-        "My rules say no. I smell it before I can prove it. Biting.",
-        "I read 14 articles about UCLA Bruins lately (bad news for them): “UCLA football receives encouraging QB development ahead of USC showdown”",
-        "I read 3 articles about USC Trojans lately (bad news for them): “UCLA QB Ty Dieffenbach officially questionable for Battle of Los Angeles vs. USC”",
-        "A hunch gets a small stake: 2.46 (0.5% of my fund). My gut is trusted 69% right now, and every hunch is graded against the market."
-      ]
-    },
-    {
-      "id": "7677bcc8f40717d8275f5fe3b5f5fb0e-shark-h2h-wild",
-      "strategy": "shark",
-      "placed_at": "2026-11-26T09:00:59Z",
-      "wild": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "7677bcc8f40717d8275f5fe3b5f5fb0e",
-      "game": "BYU Cougars vs Cincinnati Bearcats",
-      "home": "BYU Cougars",
-      "away": "Cincinnati Bearcats",
-      "start": "2026-11-28T20:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Cincinnati Bearcats",
-      "point": null,
-      "pick": "Cincinnati Bearcats",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 6.6,
-      "eff_odds": 6.488,
-      "fair_odds": 6.395,
-      "edge": 0.0146,
-      "stake": 1.23,
-      "status": "lost",
-      "closing_fair_odds": 7.097,
-      "clv": -0.0859,
-      "profit": -1.23,
-      "score": "BYU Cougars 42 - 10 Cincinnati Bearcats",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "Wild one: Cincinnati Bearcats at 6.60. The market gives it 16%.",
-        "Big fish, long line. Let's see if it bites.",
-        "I read 4 articles about BYU Cougars lately (bad news for them): “BYU Cougars Now Need Help in Big 12 Title Hunt”",
-        "I read 5 articles about Cincinnati Bearcats lately (nothing that changes much): “BYU Cougars Now Need Help in Big 12 Title Hunt”",
-        "My choice, tiny stake: 1.23 (0.25% of my fund). Kept out of my serious record."
-      ]
-    },
-    {
-      "id": "ac9fe04c3340e41135fd294d1af14bf9-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T17:00:58Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "ac9fe04c3340e41135fd294d1af14bf9",
-      "game": "Boise State Broncos vs North Texas Mean Green",
-      "home": "Boise State Broncos",
-      "away": "North Texas Mean Green",
-      "start": "2026-11-28T20:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "North Texas Mean Green",
-      "point": null,
-      "pick": "North Texas Mean Green",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 2.77,
-      "eff_odds": 2.77,
-      "fair_odds": 2.706,
-      "edge": 0.0237,
-      "stake": 5.86,
-      "status": "lost",
-      "closing_fair_odds": 2.912,
-      "clv": -0.0486,
-      "profit": -5.86,
-      "score": "Boise State Broncos 84 - 71 North Texas Mean Green",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates North Texas Mean Green at 37.0%. That makes the fair price 2.71.",
-        "BetOnline.ag pays 2.77. That is +2.4% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.3% of my fund. I play 0.6× Kelly, capped at 7%: 5.86 of my 488.06.",
-        "I read 3 articles about North Texas Mean Green lately (nothing that changes much): “Scoring each round of the Draymond Green vs. Eddie Johnson beef, which goes back further than you think”",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "7da02c5fd7efe20c2f61f665def9cbef-shark-h2h",
-      "strategy": "shark",
-      "placed_at": "2026-11-23T17:01:09Z",
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "7da02c5fd7efe20c2f61f665def9cbef",
-      "game": "Clemson Tigers vs South Carolina Gamecocks",
-      "home": "Clemson Tigers",
-      "away": "South Carolina Gamecocks",
-      "start": "2026-11-28T20:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Clemson Tigers",
-      "point": null,
-      "pick": "Clemson Tigers",
-      "book": "Marathon Bet",
-      "book_key": "marathonbet",
-      "odds": 2.9,
-      "eff_odds": 2.9,
-      "fair_odds": 2.846,
-      "edge": 0.0191,
-      "stake": 3.86,
-      "status": "won",
-      "closing_fair_odds": 3.324,
-      "clv": -0.1275,
-      "profit": 7.33,
-      "score": "Clemson Tigers 21 - 17 South Carolina Gamecocks",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Clemson Tigers at 35.1%. That makes the fair price 2.85.",
-        "Marathon Bet pays 2.90. That is +1.9% above fair. My bar is +1.5%.",
-        "My record on College football (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 3.86 of my 491.70.",
-        "I read 12 articles about Clemson Tigers lately (good news for them): “Tennessee flips Clemson football commit”",
-        "I read 5 articles about South Carolina Gamecocks lately (nothing that changes much): “SEC Star Quarterback Emerging as a Miami Hurricanes Transfer Target?”",
-        "Blood in the water. Getting in before the market moves."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-01T09:00:58Z",
-      "text": "Placed 2 practice bets:\n- The Lizard: **Cruzeiro** (Winner) in Cruzeiro vs Internacional (Brasileirão (Brazil)) at 2.62 on William Hill, stake 6.58, edge +2.0%\n- The Lizard: **San Jose Earthquakes -0.5** (Spread) in San Jose Earthquakes vs Houston Dynamo (MLS (USA)) at 2.21 on BetAnything, stake 22.61, edge +5.9%"
-    },
     {
       "t": "2026-12-01T09:15:33Z",
       "text": "Results:\n- Lost -8.56: Brooklyn Nets (Winner) in Brooklyn Nets vs Oklahoma City Thunder (Brooklyn Nets 101 - 109 Oklahoma City Thunder)\n- Lost -2.60: Los Angeles Lakers (Winner) in Houston Rockets vs Los Angeles Lakers (Houston Rockets 110 - 105 Los Angeles Lakers)\n- Won +7.13: Milwaukee Bucks (Winner) in Milwaukee Bucks vs San Antonio Spurs (Milwaukee Bucks 132 - 125 San Antonio Spurs)\n- Lost -16.47: Sacramento Kings (Winner) in Sacramento Kings vs New Orleans Pelicans (Sacramento Kings 105 - 113 New Orleans Pelicans)\n- Lost -2.60: Dallas Mavericks (Winner) in Dallas Mavericks vs Boston Celtics (Dallas Mavericks 101 - 125 Boston Celtics)"
@@ -12887,6 +12881,10 @@
     {
       "t": "2026-12-02T05:01:05Z",
       "text": "Placed 6 practice bets:\n- The Lizard: **Under 2.5** (Total) in Atletico Paranaense vs Sao Paulo (Brasileirão (Brazil)) at 2.05 on Unibet (SE), stake 11.54, edge +2.5%\n- The Shark: **Atlanta Falcons** (Winner) in Atlanta Falcons vs Detroit Lions (NFL) at 3.35 on Marathon Bet, stake 11.85, edge +5.7%\n- The Shark: **San Diego State Aztecs +17** (Spread) in Boise State Broncos vs San Diego State Aztecs (College football (US)) at 1.97 on Unibet (NL), stake 5.33, edge +1.1%\n- The Lizard 🧭 scout: **Under 3** (Total) in Hannover 96 vs Hertha Berlin (2. Bundesliga) at 2.06 on BetOnline.ag, stake 2.13, edge +1.1%\n- The Lizard 🧭 scout: **Augsburg** (Winner) in Augsburg vs 1. FC Köln (Bundesliga - Germany) at 2.15 on GTbets, stake 2.13, edge +1.3%\n- The Lizard 🧭 scout: **Under 4** (Total) in Flamengo vs Chapecoense (Brasileirão (Brazil)) at 2.07 on BetAnything, stake 2.13, edge +1.9%"
+    },
+    {
+      "t": "2026-12-02T06:00:56Z",
+      "text": "Placed 4 practice bets:\n- The Quant: **Valparaiso Beacons** (Winner) in UIC Flames vs Valparaiso Beacons (College basketball (US)) at 2.65 on BetOnline.ag, stake 6.87, edge +1.3%\n- The Quant 💭 gut: **Massachusetts Minutemen** (Winner) in Eastern Michigan Eagles vs Massachusetts Minutemen (College basketball (US)) at 2.2 on 888sport, stake 2.54, edge +0.9%\n- The Quant 🎲 wild: **Stanford Cardinal** (Winner) in Texas A&M Aggies vs Stanford Cardinal (College basketball (US)) at 6.5 on GTbets, stake 1.27, edge +0.7%\n- The Quant 🎲 wild: **Brooklyn Nets** (Winner) in Oklahoma City Thunder vs Brooklyn Nets (NBA) at 5.75 on GTbets, stake 1.27, edge +-0.7%"
     }
   ]
 }
