@@ -1,6 +1,6 @@
 {
   "last_scan": "2026-12-02@1",
-  "credits_left": 19490,
+  "credits_left": 19488,
   "league_names": {
     "soccer_italy_serie_b": "Serie B (Italy 2)",
     "soccer_efl_champ": "Championship (England 2)",
@@ -37,7 +37,7 @@
     "basketball_nba": "2026-12-01T09:15:33Z",
     "basketball_euroleague": "2026-11-26T01:15:32Z",
     "americanfootball_ncaaf": "2026-11-29T08:15:34Z",
-    "basketball_ncaab": "2026-12-01T19:00:59Z",
+    "basketball_ncaab": "2026-12-02T01:15:33Z",
     "basketball_nbl": "2026-11-15T13:15:30Z",
     "soccer_england_league2": "2026-12-01T22:45:38Z",
     "soccer_england_league1": "2026-12-01T22:00:55Z",
@@ -53,14 +53,6 @@
     "soccer_germany_dfb_pokal": "2026-12-01T20:00:58Z"
   },
   "log": [
-    {
-      "t": "2026-12-01T04:01:00Z",
-      "text": "Placed 9 practice bets:\n- The Quant: **Atlanta Hawks** (Winner) in Miami Heat vs Atlanta Hawks (NBA) at 2.25 on Unibet (NL), stake 7.05, edge +1.0%\n- The Quant: **UNC Greensboro Spartans** (Winner) in VMI Keydets vs UNC Greensboro Spartans (College basketball (US)) at 2.43 on Unibet (NL), stake 12.82, edge +2.1%\n- The Quant: **Clemson Tigers** (Winner) in Clemson Tigers vs Auburn Tigers (College basketball (US)) at 2.53 on BetOnline.ag, stake 7.49, edge +1.3%\n- The Quant: **North Alabama Lions +23.5** (Spread) in DePaul Blue Demons vs North Alabama Lions (College basketball (US)) at 2.06 on Unibet (NL), stake 20.49, edge +3.3%\n- The Quant: **Texas Longhorns** (Winner) in Louisville Cardinals vs Texas Longhorns (College basketball (US)) at 3.1 on LeoVegas (SE), stake 22.70, edge +5.5%\n- The Quant: **Duke Blue Devils** (Winner) in Florida Gators vs Duke Blue Devils (College basketball (US)) at 2.63 on Unibet (NL), stake 22.70, edge +4.3%\n- The Quant: **Hawai'i Rainbow Warriors** (Winner) in San Diego Toreros vs Hawai'i Rainbow Warriors (College basketball (US)) at 3.3 on BetOnline.ag, stake 9.83, edge +2.6%\n- The Quant 💭 gut: **Troy Trojans** (Winner) in Troy Trojans vs Furman Paladins (College basketball (US)) at 2.43 on LeoVegas (SE), stake 2.56, edge +1.0%\n- The Quant 🎲 wild: **UT-Arlington Mavericks** (Winner) in Colorado St Rams vs UT-Arlington Mavericks (College basketball (US)) at 8.6 on GTbets, stake 1.28, edge +3.9%"
-    },
-    {
-      "t": "2026-12-01T04:15:33Z",
-      "text": "✅ 🧮 The Quant completed 📰 Read and react: Used the news in Atlanta Hawks."
-    },
     {
       "t": "2026-12-01T04:15:33Z",
       "text": "🗑️ 🧮 The Quant retired 📰 Read and react: on those days it did worse (-1.0% vs the market, against +2.5% normally)."
@@ -172,6 +164,14 @@
     {
       "t": "2026-12-02T01:00:55Z",
       "text": "Placed 5 practice bets:\n- The Lizard: **Santos** (Winner) in Santos vs Botafogo (Brasileirão (Brazil)) at 1.81 on GTbets, stake 13.02, edge +2.1%\n- The Shark: **New Orleans Saints** (Winner) in New Orleans Saints vs Green Bay Packers (NFL) at 4.0 on 888sport, stake 15.11, edge +7.1%\n- The Shark: **Under 45.5** (Total) in Tennessee Titans vs Washington Commanders (NFL) at 2.0 on 888sport, stake 8.88, edge +1.8%\n- The Shark: **Dallas Cowboys** (Winner) in Seattle Seahawks vs Dallas Cowboys (NFL) at 3.75 on Unibet (NL), stake 10.38, edge +4.5%\n- The Shark 💭 gut: **Carolina Panthers** (Winner) in Minnesota Vikings vs Carolina Panthers (NFL) at 3.55 on Matchbook, stake 2.14, edge +-0.1%"
+    },
+    {
+      "t": "2026-12-02T01:15:33Z",
+      "text": "✅ 🦈 The Shark completed 🗺️ New ground: Bet Under 45.5 (total)."
+    },
+    {
+      "t": "2026-12-02T01:15:33Z",
+      "text": "Results:\n- Lost -2.51: Boston College Eagles (Winner) in Georgia Bulldogs vs Boston College Eagles (Georgia Bulldogs 68 - 61 Boston College Eagles)"
     }
   ],
   "levels": {
@@ -3430,10 +3430,11 @@
         "emoji": "🗺️",
         "title": "New ground",
         "text": "Make a bet in the bet type I use least: total.",
-        "status": "active",
+        "status": "done",
         "market": "totals",
         "target": 214,
-        "league": null
+        "league": null,
+        "detail": "Bet Under 45.5 (total)."
       }
     ]
   },
@@ -3518,13 +3519,13 @@
       "precision": {
         "since": "2026-11-23T18:30:49Z",
         "on": 0.0324,
-        "off": 0.0216,
+        "off": 0.0215,
         "bets": 24
       },
       "study": {
         "since": "2026-11-25T23:45:38Z",
         "on": 0.0291,
-        "off": 0.0226,
+        "off": 0.0225,
         "bets": 17
       },
       "new_ground": {

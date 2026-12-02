@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:00:55Z",
+  "updated": "2026-12-02T01:15:33Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -516,7 +516,7 @@
             "pending": true
           }
         ],
-        "score": 229,
+        "score": 232,
         "trophies": [
           {
             "kind": "sharpshooter",
@@ -544,9 +544,9 @@
           "clv": 0.0276,
           "cautious": 0.0166,
           "beat": 0.7049,
-          "challenges": 0.722,
+          "challenges": 0.737,
           "traits": 5,
-          "score": 34.32
+          "score": 34.4
         },
         {
           "who": "quant",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19490,
+  "credits_left": 19488,
   "last_scan": "2026-12-02@1",
   "strategies": {
     "lizard": {
@@ -2201,7 +2201,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 502.77,
+      "fund": 500.26,
       "lessons": [
         {
           "kind": "avoid",
@@ -2240,12 +2240,12 @@
         }
       ],
       "bets": 241,
-      "open": 33,
+      "open": 32,
       "won": 81,
-      "lost": 127,
-      "staked": 1245.51,
-      "profit": 2.77,
-      "roi": 0.0022,
+      "lost": 128,
+      "staked": 1248.02,
+      "profit": 0.26,
+      "roi": 0.0002,
       "avg_edge": 0.0285,
       "avg_clv": 0.0247,
       "beat_close": 0.599,
@@ -3086,6 +3086,10 @@
         {
           "t": "2026-12-01T09:15:33Z",
           "fund": 502.77
+        },
+        {
+          "t": "2026-12-02T01:15:33Z",
+          "fund": 500.26
         }
       ],
       "by_league": [
@@ -3101,8 +3105,8 @@
         {
           "name": "College basketball (US)",
           "bets": 156,
-          "profit": 53.92,
-          "roi": 0.0585,
+          "profit": 51.41,
+          "roi": 0.0556,
           "avg_clv": 0.0253,
           "beat_close": 0.6142,
           "clv_count": 127
@@ -3121,8 +3125,8 @@
         {
           "name": "Winner",
           "bets": 192,
-          "profit": 2.49,
-          "roi": 0.0034,
+          "profit": -0.02,
+          "roi": -0.0,
           "avg_clv": 0.0285,
           "beat_close": 0.6209,
           "clv_count": 182
@@ -3150,8 +3154,8 @@
         {
           "name": "Basketball",
           "bets": 241,
-          "profit": 2.77,
-          "roi": 0.0022,
+          "profit": 0.26,
+          "roi": 0.0002,
           "avg_clv": 0.0247,
           "beat_close": 0.599,
           "clv_count": 202
@@ -3165,8 +3169,8 @@
         "trust": 0.704,
         "base": 0.4,
         "won": 13,
-        "lost": 20,
-        "profit": -6.42
+        "lost": 21,
+        "profit": -8.93
       },
       "wild": {
         "bets": 18,
@@ -3431,7 +3435,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0216,
+          "off": 0.0215,
           "bets": 24
         },
         {
@@ -3442,7 +3446,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0291,
-          "off": 0.0226,
+          "off": 0.0225,
           "bets": 17
         },
         {
@@ -3601,10 +3605,10 @@
           },
           {
             "conf": "solid",
-            "n": 896,
+            "n": 897,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 896 games"
+            "detail": "49% happened, 50% priced, 897 games"
           },
           {
             "conf": "solid",
@@ -3644,7 +3648,7 @@
         ],
         "rules": 0,
         "studied": 1189,
-        "resolved": 1130
+        "resolved": 1131
       }
     },
     "shark": {
@@ -4615,10 +4619,11 @@
           "emoji": "🗺️",
           "title": "New ground",
           "text": "Make a bet in the bet type I use least: total.",
-          "status": "active",
+          "status": "done",
           "market": "totals",
           "target": 214,
-          "league": null
+          "league": null,
+          "detail": "Bet Under 45.5 (total)."
         },
         "recent": [
           {
@@ -4627,10 +4632,11 @@
             "emoji": "🗺️",
             "title": "New ground",
             "text": "Make a bet in the bet type I use least: total.",
-            "status": "active",
+            "status": "done",
             "market": "totals",
             "target": 214,
-            "league": null
+            "league": null,
+            "detail": "Bet Under 45.5 (total)."
           },
           {
             "day": "2026-12-01",
@@ -4716,14 +4722,14 @@
             "detail": "1 bet beat the market."
           }
         ],
-        "done": 13,
+        "done": 14,
         "retired": [
           "🧘 Discipline day",
           "🎯 Precision day",
           "🦅 Sharp eye"
         ],
-        "judged": 18,
-        "streak": 1
+        "judged": 19,
+        "streak": 2
       },
       "traits": [
         {
@@ -7720,12 +7726,12 @@
       "fair_odds": 4.46,
       "edge": 0.009,
       "stake": 2.51,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 4.61,
       "clv": -0.0238,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.51,
+      "score": "Georgia Bulldogs 68 - 61 Boston College Eagles",
+      "settled_at": "2026-12-02T01:15:33Z",
       "thoughts": [
         "Only +0.90% edge, just under my +1.0% bar. Can't prove it, but I like it.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
@@ -12749,14 +12755,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-01T04:01:00Z",
-      "text": "Placed 9 practice bets:\n- The Quant: **Atlanta Hawks** (Winner) in Miami Heat vs Atlanta Hawks (NBA) at 2.25 on Unibet (NL), stake 7.05, edge +1.0%\n- The Quant: **UNC Greensboro Spartans** (Winner) in VMI Keydets vs UNC Greensboro Spartans (College basketball (US)) at 2.43 on Unibet (NL), stake 12.82, edge +2.1%\n- The Quant: **Clemson Tigers** (Winner) in Clemson Tigers vs Auburn Tigers (College basketball (US)) at 2.53 on BetOnline.ag, stake 7.49, edge +1.3%\n- The Quant: **North Alabama Lions +23.5** (Spread) in DePaul Blue Demons vs North Alabama Lions (College basketball (US)) at 2.06 on Unibet (NL), stake 20.49, edge +3.3%\n- The Quant: **Texas Longhorns** (Winner) in Louisville Cardinals vs Texas Longhorns (College basketball (US)) at 3.1 on LeoVegas (SE), stake 22.70, edge +5.5%\n- The Quant: **Duke Blue Devils** (Winner) in Florida Gators vs Duke Blue Devils (College basketball (US)) at 2.63 on Unibet (NL), stake 22.70, edge +4.3%\n- The Quant: **Hawai'i Rainbow Warriors** (Winner) in San Diego Toreros vs Hawai'i Rainbow Warriors (College basketball (US)) at 3.3 on BetOnline.ag, stake 9.83, edge +2.6%\n- The Quant 💭 gut: **Troy Trojans** (Winner) in Troy Trojans vs Furman Paladins (College basketball (US)) at 2.43 on LeoVegas (SE), stake 2.56, edge +1.0%\n- The Quant 🎲 wild: **UT-Arlington Mavericks** (Winner) in Colorado St Rams vs UT-Arlington Mavericks (College basketball (US)) at 8.6 on GTbets, stake 1.28, edge +3.9%"
-    },
-    {
-      "t": "2026-12-01T04:15:33Z",
-      "text": "✅ 🧮 The Quant completed 📰 Read and react: Used the news in Atlanta Hawks."
-    },
-    {
       "t": "2026-12-01T04:15:33Z",
       "text": "🗑️ 🧮 The Quant retired 📰 Read and react: on those days it did worse (-1.0% vs the market, against +2.5% normally)."
     },
@@ -12867,6 +12865,14 @@
     {
       "t": "2026-12-02T01:00:55Z",
       "text": "Placed 5 practice bets:\n- The Lizard: **Santos** (Winner) in Santos vs Botafogo (Brasileirão (Brazil)) at 1.81 on GTbets, stake 13.02, edge +2.1%\n- The Shark: **New Orleans Saints** (Winner) in New Orleans Saints vs Green Bay Packers (NFL) at 4.0 on 888sport, stake 15.11, edge +7.1%\n- The Shark: **Under 45.5** (Total) in Tennessee Titans vs Washington Commanders (NFL) at 2.0 on 888sport, stake 8.88, edge +1.8%\n- The Shark: **Dallas Cowboys** (Winner) in Seattle Seahawks vs Dallas Cowboys (NFL) at 3.75 on Unibet (NL), stake 10.38, edge +4.5%\n- The Shark 💭 gut: **Carolina Panthers** (Winner) in Minnesota Vikings vs Carolina Panthers (NFL) at 3.55 on Matchbook, stake 2.14, edge +-0.1%"
+    },
+    {
+      "t": "2026-12-02T01:15:33Z",
+      "text": "✅ 🦈 The Shark completed 🗺️ New ground: Bet Under 45.5 (total)."
+    },
+    {
+      "t": "2026-12-02T01:15:33Z",
+      "text": "Results:\n- Lost -2.51: Boston College Eagles (Winner) in Georgia Bulldogs vs Boston College Eagles (Georgia Bulldogs 68 - 61 Boston College Eagles)"
     }
   ]
 }
