@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:45:34Z",
+  "updated": "2026-12-02T16:01:01Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -328,7 +328,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 132
+            "now": 155
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19251,
-  "last_scan": "2026-12-02@14",
+  "credits_left": 19242,
+  "last_scan": "2026-12-02@16",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2243,8 +2243,8 @@
           "detail": "+3.5% vs the market, beat it on 67% of 88 bets"
         }
       ],
-      "bets": 263,
-      "open": 22,
+      "bets": 268,
+      "open": 27,
       "won": 95,
       "lost": 146,
       "staked": 1548.85,
@@ -3227,7 +3227,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 74,
+          "bets": 75,
           "profit": 49.82,
           "roi": 0.1687,
           "avg_clv": 0.0265,
@@ -3236,7 +3236,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 172,
+          "bets": 176,
           "profit": 172.71,
           "roi": 0.1467,
           "avg_clv": 0.0249,
@@ -3256,7 +3256,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 213,
+          "bets": 218,
           "profit": 153.86,
           "roi": 0.1574,
           "avg_clv": 0.0281,
@@ -3285,7 +3285,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 263,
+          "bets": 268,
           "profit": 165.85,
           "roi": 0.1071,
           "avg_clv": 0.0244,
@@ -3369,11 +3369,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T14:01:01Z",
+        "t": "2026-12-02T16:01:01Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 51,
-        "placed": 4,
+        "looked": 72,
+        "placed": 5,
         "wild_choice": null,
         "scouts": 0,
         "passed": [
@@ -3383,35 +3383,35 @@
             "pick": "Detroit Mercy Titans",
             "odds": 7.13,
             "book": "BetOnline.ag",
-            "edge": 0.0173,
+            "edge": 0.0225,
             "reason": "Odds 7.13 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Philadelphia 76ers vs Denver Nuggets",
-            "league": "NBA",
-            "pick": "Philadelphia 76ers",
-            "odds": 3.2,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0098,
-            "reason": "Only +0.98% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Oklahoma St Cowboys vs Grand Canyon Antelopes",
+            "game": "Marshall Thundering Herd vs UNC Wilmington Seahawks",
             "league": "College basketball (US)",
-            "pick": "Grand Canyon Antelopes",
-            "odds": 3.0,
+            "pick": "Marshall Thundering Herd",
+            "odds": 2.53,
             "book": "BetOnline.ag",
-            "edge": 0.0093,
-            "reason": "Only +0.93% edge. I need +1.0% before I move."
+            "edge": 0.007,
+            "reason": "Only +0.70% edge. I need +1.0% before I move."
           },
           {
-            "game": "New Orleans Pelicans vs Los Angeles Lakers",
-            "league": "NBA",
-            "pick": "New Orleans Pelicans",
-            "odds": 4.2,
-            "book": "BetAnything",
-            "edge": 0.0067,
-            "reason": "Only +0.67% edge. I need +1.0% before I move."
+            "game": "South Carolina Upstate Spartans vs Georgia Southern Eagles",
+            "league": "College basketball (US)",
+            "pick": "South Carolina Upstate Spartans",
+            "odds": 2.55,
+            "book": "GTbets",
+            "edge": 0.0061,
+            "reason": "Only +0.61% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Maryland Terrapins vs American Eagles",
+            "league": "College basketball (US)",
+            "pick": "Maryland Terrapins -18.5",
+            "odds": 1.96,
+            "book": "GTbets",
+            "edge": 0.0054,
+            "reason": "Only +0.54% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3725,14 +3725,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 5928,
+            "n": 6068,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2036,
+            "n": 2080,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3781,7 +3781,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1240,
+        "studied": 1263,
         "resolved": 1189
       }
     },
@@ -6432,6 +6432,46 @@
       ]
     },
     {
+      "id": "5766d2e354a9bec31d848846edcf899e-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T16:01:01Z",
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "5766d2e354a9bec31d848846edcf899e",
+      "game": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "home": "Los Angeles Clippers",
+      "away": "Minnesota Timberwolves",
+      "start": "2026-12-03T03:40:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Los Angeles Clippers",
+      "point": null,
+      "pick": "Los Angeles Clippers",
+      "book": "Matchbook",
+      "book_key": "matchbook",
+      "odds": 2.86,
+      "eff_odds": 2.8228,
+      "fair_odds": 2.719,
+      "edge": 0.0382,
+      "stake": 23.58,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Los Angeles Clippers at 36.8%. That makes the fair price 2.72.",
+        "Matchbook pays 2.86 (2.82 after the exchange fee). That is +3.8% above fair. My bar is +1.0%.",
+        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.1% of my fund. I play 1× Kelly, capped at 10%: 23.58 of my 665.85.",
+        "I read 1 article about Los Angeles Clippers lately (nothing that changes much): “Game Recap: Poor shooting and costly turnovers doom Suns against Clippers, 104-94”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "a6702828a0bbc145fc7bbe318f0896a5-lizard-spreads",
       "strategy": "lizard",
       "placed_at": "2026-12-01T09:00:58Z",
@@ -7715,6 +7755,124 @@
       ]
     },
     {
+      "id": "5846bfa8bdc8537f95d434dece96e9db-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T16:01:01Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "5846bfa8bdc8537f95d434dece96e9db",
+      "game": "High Point Panthers vs George Mason Patriots",
+      "home": "High Point Panthers",
+      "away": "George Mason Patriots",
+      "start": "2026-12-03T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "George Mason Patriots",
+      "point": null,
+      "pick": "George Mason Patriots",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.65,
+      "eff_odds": 2.65,
+      "fair_odds": 2.615,
+      "edge": 0.0132,
+      "stake": 9.03,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates George Mason Patriots at 38.2%. That makes the fair price 2.62.",
+        "BetOnline.ag pays 2.65. That is +1.3% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 10%: 9.03 of my 665.85.",
+        "I read 2 articles about High Point Panthers lately (nothing that changes much): “Kings&#39; Darius Acuff Jr. is scoring like Michael Jordan as a rookie”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "d1397f6836338d80ac362c9e85b28c8e-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T16:01:01Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "d1397f6836338d80ac362c9e85b28c8e",
+      "game": "South Carolina Upstate Spartans vs Georgia Southern Eagles",
+      "home": "South Carolina Upstate Spartans",
+      "away": "Georgia Southern Eagles",
+      "start": "2026-12-03T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "South Carolina Upstate Spartans",
+      "point": null,
+      "pick": "South Carolina Upstate Spartans",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.65,
+      "eff_odds": 2.65,
+      "fair_odds": 2.535,
+      "edge": 0.0455,
+      "stake": 31.05,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates South Carolina Upstate Spartans at 39.5%. That makes the fair price 2.54.",
+        "Unibet (NL) pays 2.65. That is +4.5% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.8% of my fund. I play 1× Kelly, capped at 10%: 31.05 of my 665.85.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "71a2a535dcef24543ec9ee4c52cb97c5-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T16:01:01Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "71a2a535dcef24543ec9ee4c52cb97c5",
+      "game": "Marshall Thundering Herd vs UNC Wilmington Seahawks",
+      "home": "Marshall Thundering Herd",
+      "away": "UNC Wilmington Seahawks",
+      "start": "2026-12-03T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Marshall Thundering Herd",
+      "point": null,
+      "pick": "Marshall Thundering Herd",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.55,
+      "eff_odds": 2.55,
+      "fair_odds": 2.512,
+      "edge": 0.0149,
+      "stake": 10.84,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Marshall Thundering Herd at 39.8%. That makes the fair price 2.51.",
+        "Unibet (NL) pays 2.55. That is +1.5% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.0% of my fund. I play 1× Kelly, capped at 10%: 10.84 of my 665.85.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "9f136a9fcf18819aeff46dcb5b9e7f70-quant-h2h-gut",
       "strategy": "quant",
       "placed_at": "2026-12-02T06:00:56Z",
@@ -7789,6 +7947,45 @@
         "I'm 👑 Mastermind: stakes ×1.3.",
         "Full Kelly says 0.6% of my fund. I play 1× Kelly, capped at 10%: 6.31 of my 665.85.",
         "I read 10 articles about Minnesota Golden Gophers lately (good news for them): “Warriors blow 21-point lead in loss to Jazz in possibly last game without Stephen Curry”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "8bc9422a52aff7c8b1c861e4132f98bb-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T16:01:01Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
+      "game": "IUPUI Jaguars vs Robert Morris Colonials",
+      "home": "IUPUI Jaguars",
+      "away": "Robert Morris Colonials",
+      "start": "2026-12-02T23:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Robert Morris Colonials",
+      "point": null,
+      "pick": "Robert Morris Colonials",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.25,
+      "eff_odds": 2.25,
+      "fair_odds": 2.223,
+      "edge": 0.0122,
+      "stake": 10.99,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Robert Morris Colonials at 45.0%. That makes the fair price 2.22.",
+        "BetOnline.ag pays 2.25. That is +1.2% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.0% of my fund. I play 1× Kelly, capped at 10%: 10.99 of my 665.85.",
         "The numbers don't lie. Betting it."
       ]
     },
@@ -12697,206 +12894,9 @@
         "I read 3 articles about Portland St Vikings lately (bad news for them): “What we learned as Warriors&#39; valiant comeback attempt falls short vs. Blazers”",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "6f8b860fa7f8ce3ef4dd841450840e5f-shark-h2h-gut",
-      "strategy": "shark",
-      "placed_at": "2026-11-24T01:00:55Z",
-      "gut": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "6f8b860fa7f8ce3ef4dd841450840e5f",
-      "game": "Washington State Cougars vs San Diego State Aztecs",
-      "home": "Washington State Cougars",
-      "away": "San Diego State Aztecs",
-      "start": "2026-11-28T23:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Washington State Cougars",
-      "point": null,
-      "pick": "Washington State Cougars",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 1.75,
-      "eff_odds": 1.75,
-      "fair_odds": 1.74,
-      "edge": 0.0057,
-      "stake": 2.46,
-      "status": "won",
-      "closing_fair_odds": 1.661,
-      "clv": 0.0534,
-      "profit": 1.84,
-      "score": "Washington State Cougars 20 - 14 San Diego State Aztecs",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "The sharp money is moving to Washington State Cougars: its chance went from 50% to 57% since I first looked.",
-        "My rules say no. I smell it before I can prove it. Biting.",
-        "I read 12 articles about Washington State Cougars lately (bad news for them): “Curt Cignetti Calls Out Bigger Indiana Concern After Washington Loss: “Was Looking for a Little Bit More Ownership””",
-        "A hunch gets a small stake: 2.46 (0.5% of my fund). My gut is trusted 69% right now, and every hunch is graded against the market."
-      ]
-    },
-    {
-      "id": "b44740574e1eeefbada9e7ac3bbadafe-lizard-h2h",
-      "strategy": "lizard",
-      "placed_at": "2026-11-25T01:00:51Z",
-      "league_key": "soccer_usa_mls",
-      "league": "MLS (USA)",
-      "sport": "Football",
-      "event_id": "b44740574e1eeefbada9e7ac3bbadafe",
-      "game": "FC Cincinnati vs Nashville SC",
-      "home": "FC Cincinnati",
-      "away": "Nashville SC",
-      "start": "2026-11-28T23:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Nashville SC",
-      "point": null,
-      "pick": "Nashville SC",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 2.25,
-      "eff_odds": 2.25,
-      "fair_odds": 2.182,
-      "edge": 0.0312,
-      "stake": 6.6,
-      "status": "lost",
-      "closing_fair_odds": 2.155,
-      "clv": 0.0442,
-      "profit": -6.6,
-      "score": "FC Cincinnati 1 - 0 Nashville SC",
-      "settled_at": "2026-11-29T02:45:31Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Nashville SC at 45.8%. That makes the fair price 2.18.",
-        "LeoVegas (SE) pays 2.25. That is +3.1% above fair. My bar is +2.0%.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.5% of my fund. I play 0.5× Kelly, capped at 7%: 6.60 of my 460.43.",
-        "I read 1 article about FC Cincinnati lately (nothing that changes much): “Dead hippo to be honoured on football club tifo”",
-        "I read 1 article about Nashville SC lately (nothing that changes much): “Dead hippo to be honoured on football club tifo”",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
-    },
-    {
-      "id": "b44740574e1eeefbada9e7ac3bbadafe-lizard-spreads",
-      "strategy": "lizard",
-      "placed_at": "2026-11-26T05:00:56Z",
-      "league_key": "soccer_usa_mls",
-      "league": "MLS (USA)",
-      "sport": "Football",
-      "event_id": "b44740574e1eeefbada9e7ac3bbadafe",
-      "game": "FC Cincinnati vs Nashville SC",
-      "home": "FC Cincinnati",
-      "away": "Nashville SC",
-      "start": "2026-11-28T23:30:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Nashville SC",
-      "point": -0.5,
-      "pick": "Nashville SC -0.5",
-      "book": "BetAnything",
-      "book_key": "betanysports",
-      "odds": 2.19,
-      "eff_odds": 2.19,
-      "fair_odds": 2.133,
-      "edge": 0.0269,
-      "stake": 5.23,
-      "status": "lost",
-      "closing_fair_odds": 2.142,
-      "clv": 0.0224,
-      "profit": -5.23,
-      "score": "FC Cincinnati 1 - 0 Nashville SC",
-      "settled_at": "2026-11-29T02:45:31Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Nashville SC -0.5 at 46.9%. That makes the fair price 2.13.",
-        "BetAnything pays 2.19. That is +2.7% above fair. My bar is +2.0%.",
-        "Full Kelly says 2.3% of my fund. I play 0.5× Kelly, capped at 7%: 5.23 of my 462.07.",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
-    },
-    {
-      "id": "b44740574e1eeefbada9e7ac3bbadafe-lizard-totals",
-      "strategy": "lizard",
-      "placed_at": "2026-11-28T13:01:01Z",
-      "league_key": "soccer_usa_mls",
-      "league": "MLS (USA)",
-      "sport": "Football",
-      "event_id": "b44740574e1eeefbada9e7ac3bbadafe",
-      "game": "FC Cincinnati vs Nashville SC",
-      "home": "FC Cincinnati",
-      "away": "Nashville SC",
-      "start": "2026-11-28T23:30:00Z",
-      "market": "totals",
-      "market_name": "Total",
-      "name": "Under",
-      "point": 3.0,
-      "pick": "Under 3",
-      "book": "BetAnything",
-      "book_key": "betanysports",
-      "odds": 2.15,
-      "eff_odds": 2.15,
-      "fair_odds": 2.091,
-      "edge": 0.028,
-      "stake": 6.58,
-      "status": "won",
-      "closing_fair_odds": 2.016,
-      "clv": 0.0667,
-      "profit": 7.57,
-      "score": "FC Cincinnati 1 - 0 Nashville SC",
-      "settled_at": "2026-11-29T02:45:31Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Under 3 at 47.8%. That makes the fair price 2.09.",
-        "BetAnything pays 2.15. That is +2.8% above fair. My bar is +2.0%.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.4% of my fund. I play 0.5× Kelly, capped at 7%: 6.58 of my 469.71.",
-        "Gap spotted. Striking while the bookmakers sleep."
-      ]
-    },
-    {
-      "id": "fc256824e407a09580ec73661749dc2e-shark-h2h-wild",
-      "strategy": "shark",
-      "placed_at": "2026-11-24T05:01:01Z",
-      "wild": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "fc256824e407a09580ec73661749dc2e",
-      "game": "Colorado State Rams vs Boise State Broncos",
-      "home": "Colorado State Rams",
-      "away": "Boise State Broncos",
-      "start": "2026-11-28T23:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Colorado State Rams",
-      "point": null,
-      "pick": "Colorado State Rams",
-      "book": "Marathon Bet",
-      "book_key": "marathonbet",
-      "odds": 12.75,
-      "eff_odds": 12.75,
-      "fair_odds": 10.33,
-      "edge": 0.2342,
-      "stake": 1.23,
-      "status": "lost",
-      "closing_fair_odds": 11.065,
-      "clv": 0.1522,
-      "profit": -1.23,
-      "score": "Colorado State Rams 28 - 49 Boise State Broncos",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "Wild one: Colorado State Rams at 12.75. The market gives it 10%.",
-        "Feeling sharp after beating the market 3 times in a row.",
-        "Big fish, long line. Let's see if it bites.",
-        "I read 20 articles about Colorado State Rams lately (bad news for them): “Is the Rams 2027 draft set to be one of their worst ever?”",
-        "I read 9 articles about Boise State Broncos lately (good news for them): “Fernando Mendoza gave Raiders a glimpse of their future with ownership after loss”",
-        "My choice, tiny stake: 1.23 (0.25% of my fund). Kept out of my serious record."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-01T18:00:59Z",
-      "text": "Placed 3 practice bets:\n- The Quant: **Utah Jazz** (Winner) in Golden State Warriors vs Utah Jazz (NBA) at 2.76 on Matchbook, stake 6.31, edge +1.3%\n- The Quant: **Middle Tennessee Blue Raiders** (Winner) in Middle Tennessee Blue Raiders vs Tennessee Tech Golden Eagles (College basketball (US)) at 2.55 on Unibet (NL), stake 9.57, edge +1.8%\n- The Quant 💭 gut: **Memphis Grizzlies** (Winner) in Philadelphia 76ers vs Memphis Grizzlies (NBA) at 2.58 on Matchbook, stake 2.51, edge +0.6%"
-    },
     {
       "t": "2026-12-01T19:30:46Z",
       "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.77 → 0.76."
@@ -13012,6 +13012,10 @@
     {
       "t": "2026-12-02T14:01:01Z",
       "text": "Placed 4 practice bets:\n- The Quant: **Philadelphia 76ers** (Winner) in Philadelphia 76ers vs Denver Nuggets (NBA) at 3.25 on Winamax (DE), stake 12.78, edge +2.6%\n- The Quant: **New Orleans Pelicans** (Winner) in New Orleans Pelicans vs Los Angeles Lakers (NBA) at 4.3 on Matchbook, stake 5.18, edge +1.5%\n- The Quant: **Milwaukee Bucks** (Winner) in Milwaukee Bucks vs New York Knicks (NBA) at 3.6 on Coolbet, stake 6.32, edge +1.5%\n- The Quant: **Alabama Crimson Tide** (Winner) in Miami Hurricanes vs Alabama Crimson Tide (College basketball (US)) at 3.3 on Everygame, stake 16.42, edge +3.4%"
+    },
+    {
+      "t": "2026-12-02T16:01:01Z",
+      "text": "Placed 5 practice bets:\n- The Quant: **Los Angeles Clippers** (Winner) in Los Angeles Clippers vs Minnesota Timberwolves (NBA) at 2.86 on Matchbook, stake 23.58, edge +3.8%\n- The Quant: **Robert Morris Colonials** (Winner) in IUPUI Jaguars vs Robert Morris Colonials (College basketball (US)) at 2.25 on BetOnline.ag, stake 10.99, edge +1.2%\n- The Quant: **George Mason Patriots** (Winner) in High Point Panthers vs George Mason Patriots (College basketball (US)) at 2.65 on BetOnline.ag, stake 9.03, edge +1.3%\n- The Quant: **South Carolina Upstate Spartans** (Winner) in South Carolina Upstate Spartans vs Georgia Southern Eagles (College basketball (US)) at 2.65 on Unibet (NL), stake 31.05, edge +4.5%\n- The Quant: **Marshall Thundering Herd** (Winner) in Marshall Thundering Herd vs UNC Wilmington Seahawks (College basketball (US)) at 2.55 on Unibet (NL), stake 10.84, edge +1.5%"
     }
   ]
 }
