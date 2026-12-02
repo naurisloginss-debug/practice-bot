@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:15:35Z",
+  "updated": "2026-12-02T21:30:56Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -328,7 +328,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 155
+            "now": 162
           },
           {
             "text": "Bets checked against the market",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19119,
+  "credits_left": 19104,
   "last_scan": "2026-12-02@21",
   "strategies": {
     "lizard": {
@@ -2243,14 +2243,14 @@
           "detail": "+3.5% vs the market, beat it on 67% of 88 bets"
         }
       ],
-      "bets": 272,
-      "open": 31,
+      "bets": 274,
+      "open": 33,
       "won": 95,
       "lost": 146,
       "staked": 1548.85,
       "profit": 165.85,
       "roi": 0.1071,
-      "avg_edge": 0.0278,
+      "avg_edge": 0.0281,
       "avg_clv": 0.0244,
       "beat_close": 0.6019,
       "clv_count": 211,
@@ -3227,7 +3227,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 77,
+          "bets": 78,
           "profit": 49.82,
           "roi": 0.1687,
           "avg_clv": 0.0265,
@@ -3236,7 +3236,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 178,
+          "bets": 179,
           "profit": 172.71,
           "roi": 0.1467,
           "avg_clv": 0.0249,
@@ -3256,7 +3256,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 222,
+          "bets": 224,
           "profit": 153.86,
           "roi": 0.1574,
           "avg_clv": 0.0281,
@@ -3285,7 +3285,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 272,
+          "bets": 274,
           "profit": 165.85,
           "roi": 0.1071,
           "avg_clv": 0.0244,
@@ -3314,7 +3314,7 @@
         "appetite": 0.55
       },
       "pounce": {
-        "bets": 3,
+        "bets": 4,
         "won": 0,
         "lost": 2,
         "profit": -12.09,
@@ -3369,11 +3369,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T20:00:59Z",
+        "t": "2026-12-02T21:30:56Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 72,
-        "placed": 1,
+        "looked": 78,
+        "placed": 2,
         "wild_choice": null,
         "scouts": 0,
         "passed": [
@@ -3381,37 +3381,37 @@
             "game": "San Antonio Spurs vs Toronto Raptors",
             "league": "NBA",
             "pick": "Toronto Raptors",
-            "odds": 7.5,
-            "book": "Unibet (NL)",
-            "edge": 0.066,
-            "reason": "Odds 7.50 are outside my game (1.6–4.5)."
+            "odds": 8.0,
+            "book": "LeoVegas (SE)",
+            "edge": 0.1256,
+            "reason": "+12.6% looks too good to be true. Worth a careful pounce to find out."
           },
           {
             "game": "Fort Wayne Mastodons vs Detroit Mercy Titans",
             "league": "College basketball (US)",
             "pick": "Detroit Mercy Titans",
-            "odds": 6.86,
-            "book": "BetOnline.ag",
-            "edge": 0.0173,
-            "reason": "Odds 6.86 are outside my game (1.6–4.5)."
+            "odds": 6.75,
+            "book": "Everygame",
+            "edge": 0.0469,
+            "reason": "Odds 6.75 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Phoenix Suns vs Sacramento Kings",
-            "league": "NBA",
-            "pick": "Sacramento Kings",
-            "odds": 4.16,
-            "book": "BetOnline.ag",
-            "edge": 0.0063,
-            "reason": "Only +0.63% edge. I need +1.0% before I move."
+            "game": "Fenerbahce SK vs KK Crvena zvezda",
+            "league": "EuroLeague",
+            "pick": "Fenerbahce SK",
+            "odds": 1.38,
+            "book": "Winamax (DE)",
+            "edge": 0.0126,
+            "reason": "Odds 1.38 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Miami Hurricanes vs Alabama Crimson Tide",
+            "game": "Florida Int'l Golden Panthers vs Florida Atlantic Owls",
             "league": "College basketball (US)",
-            "pick": "Miami Hurricanes -5.5",
-            "odds": 1.95,
+            "pick": "Florida Atlantic Owls",
+            "odds": 2.05,
             "book": "BetOnline.ag",
-            "edge": 0.0053,
-            "reason": "Only +0.53% edge. I need +1.0% before I move."
+            "edge": 0.009,
+            "reason": "Only +0.90% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3725,14 +3725,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 6360,
+            "n": 6508,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2160,
+            "n": 2198,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3746,10 +3746,10 @@
           },
           {
             "conf": "solid",
-            "n": 494,
+            "n": 520,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
-            "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -3781,7 +3781,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1263,
+        "studied": 1270,
         "resolved": 1191
       }
     },
@@ -4654,7 +4654,7 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T21:00:58Z",
+        "t": "2026-12-02T21:30:56Z",
         "mood": "The market's sharp this week. Circling, not biting.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 24,
@@ -5052,17 +5052,17 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2082,
-            "z": 0,
-            "text": "Betfair is the softest bookmaker in College football (US).",
-            "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
-          },
-          {
-            "conf": "solid",
-            "n": 2076,
+            "n": 2104,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 2% across all bookmakers"
+          },
+          {
+            "conf": "solid",
+            "n": 2100,
+            "z": 0,
+            "text": "Betfair is the softest bookmaker in College football (US).",
+            "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -7064,6 +7064,45 @@
       ]
     },
     {
+      "id": "f25c768a00d5a173b1e5e22a7176427c-quant-h2h-pounce",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T21:30:56Z",
+      "pounce": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "f25c768a00d5a173b1e5e22a7176427c",
+      "game": "San Antonio Spurs vs Toronto Raptors",
+      "home": "San Antonio Spurs",
+      "away": "Toronto Raptors",
+      "start": "2026-12-03T01:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Toronto Raptors",
+      "point": null,
+      "pick": "Toronto Raptors",
+      "book": "LeoVegas (SE)",
+      "book_key": "leovegas_se",
+      "odds": 8.0,
+      "eff_odds": 8.0,
+      "fair_odds": 7.107,
+      "edge": 0.1256,
+      "stake": 5.97,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "⚡ LeoVegas (SE) pays 8.00 for Toronto Raptors. Fair is 7.11: +12.6%. That's huge.",
+        "Either they're slow to update, or I'm missing something. I'll pounce carefully and let the final price tell me.",
+        "I read 4 articles about San Antonio Spurs lately (nothing that changes much): “Open Thread: “The Underdog” highlights Spurs Julian Champagnie”",
+        "I read 7 articles about Toronto Raptors lately (nothing that changes much): “Raptors coach Darko Rajaković shreds officials after loss to Rockets: 'I think this is complete BS'”",
+        "Pounce stake: 5.97 (at most 1.5% of my fund)."
+      ]
+    },
+    {
       "id": "0d391388425ed0aef7921cc3879e6671-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-02T04:00:54Z",
@@ -8067,6 +8106,45 @@
         "The sharp money is moving to Saint Peter's Peacocks: its chance went from 36% to 39% since I first looked.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
         "A hunch gets a small stake: 3.33 (0.5% of my fund). My gut is trusted 70% right now, and every hunch is graded against the market."
+      ]
+    },
+    {
+      "id": "f13f259e5da189c34f3cce02c303fdc2-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T21:30:56Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "f13f259e5da189c34f3cce02c303fdc2",
+      "game": "LIU Sharks vs Cornell Big Red",
+      "home": "LIU Sharks",
+      "away": "Cornell Big Red",
+      "start": "2026-12-03T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Cornell Big Red",
+      "point": null,
+      "pick": "Cornell Big Red",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.06,
+      "eff_odds": 2.06,
+      "fair_odds": 2.005,
+      "edge": 0.0273,
+      "stake": 29.01,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Cornell Big Red at 49.9%. That makes the fair price 2.00.",
+        "Unibet (NL) pays 2.06. That is +2.7% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.6% of my fund. I play 1× Kelly, capped at 10%: 29.01 of my 665.85.",
+        "The numbers don't lie. Betting it."
       ]
     },
     {
@@ -12814,93 +12892,9 @@
         "Full Kelly says 4.9% of my fund. I play 0.5× Kelly, capped at 7%: 11.68 of my 472.25.",
         "Gap spotted. Striking while the bookmakers sleep."
       ]
-    },
-    {
-      "id": "638cefeed67cdd691e1686e024981563-quant-h2h-wild",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T05:00:56Z",
-      "wild": true,
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "638cefeed67cdd691e1686e024981563",
-      "game": "Milwaukee Bucks vs Oklahoma City Thunder",
-      "home": "Milwaukee Bucks",
-      "away": "Oklahoma City Thunder",
-      "start": "2026-11-29T01:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Milwaukee Bucks",
-      "point": null,
-      "pick": "Milwaukee Bucks",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 5.3,
-      "eff_odds": 5.214,
-      "fair_odds": 5.261,
-      "edge": -0.0088,
-      "stake": 1.18,
-      "status": "won",
-      "closing_fair_odds": 5.661,
-      "clv": -0.079,
-      "profit": 4.97,
-      "score": "Milwaukee Bucks 119 - 111 Oklahoma City Thunder",
-      "settled_at": "2026-11-29T07:15:32Z",
-      "thoughts": [
-        "Wild one: Milwaukee Bucks at 5.30. The market gives it 19%.",
-        "Statistically silly. Doing it anyway, for science.",
-        "I read 5 articles about Milwaukee Bucks lately (nothing that changes much): “Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double”",
-        "I read 1 article about Oklahoma City Thunder lately (nothing that changes much): “T-Wolves rule out LaMelo Ball for NBA Cup game against Grizzlies due to ankle sprain”",
-        "My choice, tiny stake: 1.18 (0.25% of my fund). Kept out of my serious record."
-      ]
-    },
-    {
-      "id": "2969a91168251baffa46c87c548deab4-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T05:00:56Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "2969a91168251baffa46c87c548deab4",
-      "game": "Minnesota Golden Gophers vs California Golden Bears",
-      "home": "Minnesota Golden Gophers",
-      "away": "California Golden Bears",
-      "start": "2026-11-29T01:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "California Golden Bears",
-      "point": null,
-      "pick": "California Golden Bears",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 3.75,
-      "eff_odds": 3.75,
-      "fair_odds": 3.652,
-      "edge": 0.027,
-      "stake": 4.16,
-      "status": "won",
-      "closing_fair_odds": 3.38,
-      "clv": 0.1096,
-      "profit": 11.44,
-      "score": "Minnesota Golden Gophers 54 - 66 California Golden Bears",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates California Golden Bears at 27.4%. That makes the fair price 3.65.",
-        "Unibet (NL) pays 3.75. That is +2.7% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 4.16 of my 473.41.",
-        "I read 4 articles about Minnesota Golden Gophers lately (bad news for them): “Warriors share Steph Curry oblique injury update; star to miss next three games”",
-        "I read 4 articles about California Golden Bears lately (bad news for them): “Warriors share Steph Curry oblique injury update; star to miss next three games”",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-01T21:01:00Z",
-      "text": "Placed 1 practice bet:\n- The Lizard 💭 gut: **Bragantino-SP** (Winner) in Bragantino-SP vs Fluminense (Brasileirão (Brazil)) at 1.67 on Matchbook, stake 2.26, edge +-0.3%"
-    },
     {
       "t": "2026-12-01T22:00:55Z",
       "text": "Placed 1 practice bet:\n- The Quant 🎲 wild: **Boston Univ. Terriers** (Winner) in Fordham Rams vs Boston Univ. Terriers (College basketball (US)) at 4.6 on Unibet (SE), stake 1.26, edge +-2.1%"
@@ -13016,6 +13010,10 @@
     {
       "t": "2026-12-02T20:00:59Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Sacramento Kings** (Winner) in Phoenix Suns vs Sacramento Kings (NBA) at 4.35 on Unibet (SE), stake 17.56, edge +5.2%"
+    },
+    {
+      "t": "2026-12-02T21:30:56Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Cornell Big Red** (Winner) in LIU Sharks vs Cornell Big Red (College basketball (US)) at 2.06 on Unibet (NL), stake 29.01, edge +2.7%\n- The Quant ⚡ pounce: **Toronto Raptors** (Winner) in San Antonio Spurs vs Toronto Raptors (NBA) at 8.0 on LeoVegas (SE), stake 5.97, edge +12.6%"
     }
   ]
 }
