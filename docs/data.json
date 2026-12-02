@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T11:45:33Z",
+  "updated": "2026-12-02T12:01:00Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -328,7 +328,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 120
+            "now": 128
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19320,
-  "last_scan": "2026-12-02@10",
+  "credits_left": 19311,
+  "last_scan": "2026-12-02@12",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2243,14 +2243,14 @@
           "detail": "+3.5% vs the market, beat it on 67% of 88 bets"
         }
       ],
-      "bets": 257,
-      "open": 16,
+      "bets": 259,
+      "open": 18,
       "won": 95,
       "lost": 146,
       "staked": 1548.85,
       "profit": 165.85,
       "roi": 0.1071,
-      "avg_edge": 0.028,
+      "avg_edge": 0.0279,
       "avg_clv": 0.0244,
       "beat_close": 0.6019,
       "clv_count": 211,
@@ -3227,7 +3227,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 70,
+          "bets": 71,
           "profit": 49.82,
           "roi": 0.1687,
           "avg_clv": 0.0265,
@@ -3236,7 +3236,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 170,
+          "bets": 171,
           "profit": 172.71,
           "roi": 0.1467,
           "avg_clv": 0.0249,
@@ -3256,7 +3256,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 207,
+          "bets": 209,
           "profit": 153.86,
           "roi": 0.1574,
           "avg_clv": 0.0281,
@@ -3285,7 +3285,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 257,
+          "bets": 259,
           "profit": 165.85,
           "roi": 0.1071,
           "avg_clv": 0.0244,
@@ -3369,14 +3369,23 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T10:00:58Z",
+        "t": "2026-12-02T12:01:00Z",
         "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 39,
-        "placed": 1,
-        "wild_choice": "No long shot worth a look today.",
+        "looked": 47,
+        "placed": 2,
+        "wild_choice": null,
         "scouts": 0,
         "passed": [
+          {
+            "game": "Detroit Pistons vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Detroit Pistons",
+            "odds": 1.45,
+            "book": "Matchbook",
+            "edge": 0.0115,
+            "reason": "Odds 1.45 are outside my game (1.6–4.5)."
+          },
           {
             "game": "Miami Hurricanes vs Alabama Crimson Tide",
             "league": "College basketball (US)",
@@ -3390,28 +3399,19 @@
             "game": "Dallas Mavericks vs Orlando Magic",
             "league": "NBA",
             "pick": "Orlando Magic",
-            "odds": 2.08,
-            "book": "Matchbook",
-            "edge": 0.0027,
-            "reason": "Only +0.27% edge. I need +1.0% before I move."
+            "odds": 2.04,
+            "book": "Unibet (SE)",
+            "edge": 0.0016,
+            "reason": "Only +0.16% edge. I need +1.0% before I move."
           },
           {
-            "game": "Kent State Golden Flashes vs Bowling Green Falcons",
-            "league": "College basketball (US)",
-            "pick": "Under 146.5",
+            "game": "Los Angeles Clippers vs Minnesota Timberwolves",
+            "league": "NBA",
+            "pick": "Minnesota Timberwolves -4.5",
             "odds": 1.91,
-            "book": "MyBookie.ag",
-            "edge": -0.005,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
-          {
-            "game": "Marshall Thundering Herd vs UNC Wilmington Seahawks",
-            "league": "College basketball (US)",
-            "pick": "Under 156",
-            "odds": 1.91,
-            "book": "BetOnline.ag",
-            "edge": -0.005,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+            "book": "William Hill",
+            "edge": 0.0016,
+            "reason": "Only +0.16% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3725,14 +3725,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 5722,
+            "n": 5820,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1948,
+            "n": 1992,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3781,7 +3781,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1228,
+        "studied": 1236,
         "resolved": 1189
       }
     },
@@ -7204,6 +7204,46 @@
       ]
     },
     {
+      "id": "3b94066b7b4f0aebb4edf86db90eedfe-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T12:01:00Z",
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "3b94066b7b4f0aebb4edf86db90eedfe",
+      "game": "Detroit Pistons vs Memphis Grizzlies",
+      "home": "Detroit Pistons",
+      "away": "Memphis Grizzlies",
+      "start": "2026-12-03T00:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Memphis Grizzlies",
+      "point": null,
+      "pick": "Memphis Grizzlies",
+      "book": "Everygame",
+      "book_key": "everygame",
+      "odds": 3.4,
+      "eff_odds": 3.4,
+      "fair_odds": 3.355,
+      "edge": 0.0134,
+      "stake": 6.28,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Memphis Grizzlies at 29.8%. That makes the fair price 3.35.",
+        "Everygame pays 3.40. That is +1.3% above fair. My bar is +1.0%.",
+        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.6% of my fund. I play 1× Kelly, capped at 10%: 6.28 of my 665.85.",
+        "I read 4 articles about Memphis Grizzlies lately (good news for them): “Sixers finally turn up the defense late to get another clutch win vs. Grizzlies”",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "4e268555616b85f94cede3ec3c3f855c-lizard-h2h",
       "strategy": "lizard",
       "placed_at": "2026-11-30T01:00:54Z",
@@ -7514,6 +7554,46 @@
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
         "I read 1 article about Eastern Michigan Eagles lately (nothing that changes much): “AJ Dybantsa named Eastern Conference Rookie of the Month”",
         "A hunch gets a small stake: 2.54 (0.5% of my fund). My gut is trusted 70% right now, and every hunch is graded against the market."
+      ]
+    },
+    {
+      "id": "69a0e178740a6c0a9a4eddaed77ed36e-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-02T12:01:00Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "69a0e178740a6c0a9a4eddaed77ed36e",
+      "game": "Michigan St Spartans vs Minnesota Golden Gophers",
+      "home": "Michigan St Spartans",
+      "away": "Minnesota Golden Gophers",
+      "start": "2026-12-02T23:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Minnesota Golden Gophers",
+      "point": null,
+      "pick": "Minnesota Golden Gophers",
+      "book": "LeoVegas (SE)",
+      "book_key": "leovegas_se",
+      "odds": 4.35,
+      "eff_odds": 4.35,
+      "fair_odds": 4.27,
+      "edge": 0.0188,
+      "stake": 6.31,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Minnesota Golden Gophers at 23.4%. That makes the fair price 4.27.",
+        "LeoVegas (SE) pays 4.35. That is +1.9% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.6% of my fund. I play 1× Kelly, capped at 10%: 6.31 of my 665.85.",
+        "I read 10 articles about Minnesota Golden Gophers lately (good news for them): “Warriors blow 21-point lead in loss to Jazz in possibly last game without Stephen Curry”",
+        "The numbers don't lie. Betting it."
       ]
     },
     {
@@ -12808,92 +12888,9 @@
         "I read 7 articles about Oklahoma Sooners lately (bad news for them): “Legacy recruit Jace Montgomery commits to Iowa, choosing Hawkeyes over Oklahoma and Michigan”",
         "A hunch gets a small stake: 2.52 (0.5% of my fund). My gut is trusted 67% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "7e42ee2b96752d8e1bc6fab8c0ad998f-shark-h2h-gut",
-      "strategy": "shark",
-      "placed_at": "2026-11-25T05:00:53Z",
-      "gut": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "7e42ee2b96752d8e1bc6fab8c0ad998f",
-      "game": "North Texas Mean Green vs UAB Blazers",
-      "home": "North Texas Mean Green",
-      "away": "UAB Blazers",
-      "start": "2026-11-28T21:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "UAB Blazers",
-      "point": null,
-      "pick": "UAB Blazers",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 2.49,
-      "eff_odds": 2.49,
-      "fair_odds": 2.481,
-      "edge": 0.0034,
-      "stake": 2.52,
-      "status": "lost",
-      "closing_fair_odds": 2.183,
-      "clv": 0.1405,
-      "profit": -2.52,
-      "score": "North Texas Mean Green 23 - 8 UAB Blazers",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "I read that North Texas Mean Green have trouble: “Micah Parsons injury update: Packers star activated, cleared to make 2026 debut vs. Rams in Week 12”. The price on UAB Blazers may not have caught up yet.",
-        "My rules say no. I smell it before I can prove it. Biting.",
-        "I read 22 articles about North Texas Mean Green lately (nothing that changes much): “Longhorns leap Alabama in new College Football Playoff Rankings”",
-        "A hunch gets a small stake: 2.52 (0.5% of my fund). My gut is trusted 69% right now, and every hunch is graded against the market."
-      ]
-    },
-    {
-      "id": "53a900069a7d4e77c1e6962800e3c409-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T13:01:01Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "53a900069a7d4e77c1e6962800e3c409",
-      "game": "Eastern Kentucky Colonels vs Tennessee Tech Golden Eagles",
-      "home": "Eastern Kentucky Colonels",
-      "away": "Tennessee Tech Golden Eagles",
-      "start": "2026-11-28T21:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Eastern Kentucky Colonels",
-      "point": null,
-      "pick": "Eastern Kentucky Colonels",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 2.75,
-      "eff_odds": 2.75,
-      "fair_odds": 2.675,
-      "edge": 0.0279,
-      "stake": 6.98,
-      "status": "lost",
-      "closing_fair_odds": 3.221,
-      "clv": -0.1463,
-      "profit": -6.98,
-      "score": "Eastern Kentucky Colonels 70 - 95 Tennessee Tech Golden Eagles",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Eastern Kentucky Colonels at 37.4%. That makes the fair price 2.67.",
-        "Unibet (SE) pays 2.75. That is +2.8% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.6% of my fund. I play 0.6× Kelly, capped at 7%: 6.98 of my 488.06.",
-        "I read 1 article about Eastern Kentucky Colonels lately (bad news for them): “Brown out again with hamstring injury for Sixers&#39; last NBA Cup group game”",
-        "I read 6 articles about Tennessee Tech Golden Eagles lately (bad news for them): “Warriors again prove they can&#39;t afford slow starts with Steph Curry sidelined”",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-01T16:01:00Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Denver Pioneers** (Winner) in Air Force Falcons vs Denver Pioneers (College basketball (US)) at 2.61 on BetOnline.ag, stake 10.95, edge +2.1%\n- The Quant 💭 gut: **Belmont Bruins** (Winner) in Western Kentucky Hilltoppers vs Belmont Bruins (College basketball (US)) at 3.96 on BetOnline.ag, stake 2.51, edge +0.2%"
-    },
     {
       "t": "2026-12-01T17:01:02Z",
       "text": "Placed 4 practice bets:\n- The Lizard: **Tranmere Rovers** (Winner) in Tranmere Rovers vs Salford City (League Two (England 4)) at 3.25 on Unibet (NL), stake 6.58, edge +2.8%\n- The Lizard: **Under 2.5** (Total) in San Jose Earthquakes vs Houston Dynamo (MLS (USA)) at 2.18 on Unibet (NL), stake 15.71, edge +3.1%\n- The Lizard 💭 gut: **SC Freiburg** (Winner) in SC Freiburg vs TSG Hoffenheim (Bundesliga - Germany) at 1.9 on GTbets, stake 2.27, edge +1.9%\n- The Lizard 🎲 wild: **Derby County** (Winner) in Middlesbrough vs Derby County (Championship (England 2)) at 13.0 on LeoVegas (SE), stake 1.13, edge +22.5%"
@@ -13009,6 +13006,10 @@
     {
       "t": "2026-12-02T10:15:42Z",
       "text": "✅ 🧮 The Quant completed 📚 Study day: Studied 175 games."
+    },
+    {
+      "t": "2026-12-02T12:01:00Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Memphis Grizzlies** (Winner) in Detroit Pistons vs Memphis Grizzlies (NBA) at 3.4 on Everygame, stake 6.28, edge +1.3%\n- The Quant: **Minnesota Golden Gophers** (Winner) in Michigan St Spartans vs Minnesota Golden Gophers (College basketball (US)) at 4.35 on LeoVegas (SE), stake 6.31, edge +1.9%"
     }
   ]
 }
