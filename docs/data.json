@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:45:35Z",
+  "updated": "2026-12-02T17:01:02Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -137,7 +137,7 @@
           {
             "text": "Games studied",
             "target": 181,
-            "now": 134
+            "now": 145
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19242,
-  "last_scan": "2026-12-02@16",
+  "credits_left": 19191,
+  "last_scan": "2026-12-02@17",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -675,14 +675,14 @@
           "detail": "+2.3% vs the market, beat it on 78% of 9 bets"
         }
       ],
-      "bets": 211,
-      "open": 23,
+      "bets": 212,
+      "open": 24,
       "won": 61,
       "lost": 127,
       "staked": 690.36,
       "profit": -73.59,
       "roi": -0.1066,
-      "avg_edge": 0.0328,
+      "avg_edge": 0.0327,
       "avg_clv": 0.0138,
       "beat_close": 0.6257,
       "clv_count": 179,
@@ -1546,7 +1546,7 @@
         },
         {
           "name": "Serie B (Italy 2)",
-          "bets": 17,
+          "bets": 18,
           "profit": -13.81,
           "roi": -0.2614,
           "avg_clv": -0.0002,
@@ -1593,7 +1593,7 @@
         },
         {
           "name": "Total",
-          "bets": 35,
+          "bets": 36,
           "profit": -9.11,
           "roi": -0.0564,
           "avg_clv": 0.0211,
@@ -1613,7 +1613,7 @@
       "by_sport": [
         {
           "name": "Football",
-          "bets": 211,
+          "bets": 212,
           "profit": -73.59,
           "roi": -0.1066,
           "avg_clv": 0.0138,
@@ -1697,10 +1697,10 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T13:00:59Z",
+        "t": "2026-12-02T17:01:02Z",
         "mood": "Gap spotted. Striking while the bookmakers sleep.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
-        "looked": 102,
+        "looked": 111,
         "placed": 1,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
@@ -1709,19 +1709,10 @@
             "game": "Flamengo vs Chapecoense",
             "league": "Brasileirão (Brazil)",
             "pick": "Chapecoense",
-            "odds": 29.0,
-            "book": "Betsson",
-            "edge": 0.1688,
-            "reason": "+16.9% looks too good to be true. Worth a careful pounce to find out."
-          },
-          {
-            "game": "Celta Fortuna vs Mallorca",
-            "league": "La Liga 2 (Spain 2)",
-            "pick": "Celta Fortuna",
-            "odds": 4.6,
-            "book": "Unibet (SE)",
-            "edge": 0.1318,
-            "reason": "+13.2% looks too good to be true. Worth a careful pounce to find out."
+            "odds": 28.0,
+            "book": "Matchbook",
+            "edge": 0.1776,
+            "reason": "+17.8% looks too good to be true. Worth a careful pounce to find out."
           },
           {
             "game": "Paris FC vs Le Mans FC",
@@ -1733,13 +1724,22 @@
             "reason": "+11.3% looks too good to be true. Worth a careful pounce to find out."
           },
           {
-            "game": "Wimborne Town FC vs Bradford City",
-            "league": "FA Cup (England)",
-            "pick": "Wimborne Town FC",
-            "odds": 12.0,
-            "book": "Betfair",
-            "edge": 0.0994,
-            "reason": "Odds 12.00 are outside my game (1.6–3.0)."
+            "game": "Bayer Leverkusen vs Borussia Monchengladbach",
+            "league": "Bundesliga - Germany",
+            "pick": "Borussia Monchengladbach",
+            "odds": 10.5,
+            "book": "Unibet (NL)",
+            "edge": 0.0932,
+            "reason": "Odds 10.50 are outside my game (1.6–3.0)."
+          },
+          {
+            "game": "Burnley vs Preston North End",
+            "league": "Championship (England 2)",
+            "pick": "Preston North End",
+            "odds": 5.3,
+            "book": "LeoVegas (SE)",
+            "edge": 0.0823,
+            "reason": "Odds 5.30 are outside my game (1.6–3.0)."
           }
         ]
       },
@@ -2087,91 +2087,91 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 3185,
+            "n": 3195,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in League Two (England 4).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2994,
+            "n": 3046,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in Brasileirão (Brazil).",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2517,
+            "n": 2561,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
             "detail": "beats fair by 2%+ on 9% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2397,
+            "n": 2400,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
-            "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2297,
+            "n": 2334,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1725,
+            "n": 1747,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in La Liga 2 (Spain 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1684,
+            "n": 1718,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1282,
+            "n": 1312,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Ligue 1 (France).",
             "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1263,
+            "n": 1290,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1197,
+            "n": 1215,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
-            "detail": "beats fair by 2%+ on 14% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 13% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 806,
+            "n": 837,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
             "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 692,
+            "n": 726,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Ligue 2 (France 2).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 0% across all bookmakers"
           }
         ],
         "rules": 0,
-        "studied": 506,
+        "studied": 517,
         "resolved": 400
       }
     },
@@ -3832,14 +3832,14 @@
           "detail": "+2.3% vs the market, beat it on 65% of 49 bets"
         }
       ],
-      "bets": 190,
-      "open": 24,
+      "bets": 191,
+      "open": 25,
       "won": 54,
       "lost": 111,
       "staked": 566.71,
       "profit": -72.92,
       "roi": -0.1287,
-      "avg_edge": 0.03,
+      "avg_edge": 0.0299,
       "avg_clv": 0.0217,
       "beat_close": 0.5874,
       "clv_count": 143,
@@ -4530,7 +4530,7 @@
         },
         {
           "name": "College football (US)",
-          "bets": 120,
+          "bets": 121,
           "profit": -82.39,
           "roi": -0.2249,
           "avg_clv": 0.0189,
@@ -4559,7 +4559,7 @@
         },
         {
           "name": "Total",
-          "bets": 13,
+          "bets": 14,
           "profit": -13.31,
           "roi": -0.4805,
           "avg_clv": -0.0016,
@@ -4570,7 +4570,7 @@
       "by_sport": [
         {
           "name": "American football",
-          "bets": 190,
+          "bets": 191,
           "profit": -72.92,
           "roi": -0.1287,
           "avg_clv": 0.0217,
@@ -4654,49 +4654,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-02T13:00:59Z",
-        "mood": "The market's sharp this week. Circling, not biting.",
+        "t": "2026-12-02T17:01:02Z",
+        "mood": "Blood in the water. Getting in before the market moves.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 24,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": "No long shot worth a look today.",
-        "scouts": 0,
+        "scouts": 1,
         "passed": [
+          {
+            "game": "Los Angeles Rams vs Kansas City Chiefs",
+            "league": "NFL",
+            "pick": "Kansas City Chiefs",
+            "odds": 1.83,
+            "book": "Matchbook",
+            "edge": 0.0105,
+            "reason": "I've learned to stay away from NFL winner at these odds."
+          },
           {
             "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
             "league": "College football (US)",
             "pick": "Under 52.5",
             "odds": 1.95,
             "book": "Everygame",
-            "edge": 0.0055,
-            "reason": "Only +0.55% edge. I need +1.0% before I move."
+            "edge": 0.0053,
+            "reason": "Only +0.53% edge. I need +1.0% before I move."
           },
           {
-            "game": "Los Angeles Rams vs Kansas City Chiefs",
+            "game": "New England Patriots vs Buffalo Bills",
             "league": "NFL",
-            "pick": "Kansas City Chiefs",
-            "odds": 1.82,
-            "book": "Matchbook",
-            "edge": 0.0051,
-            "reason": "I've learned to stay away from NFL winner at these odds."
+            "pick": "New England Patriots +10.5",
+            "odds": 1.84,
+            "book": "Marathon Bet",
+            "edge": 0.0045,
+            "reason": "Only +0.45% edge. I need +1.0% before I move."
           },
           {
-            "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
-            "league": "College football (US)",
-            "pick": "Georgia Southern Eagles",
-            "odds": 1.75,
-            "book": "BetOnline.ag",
-            "edge": -0.0051,
-            "reason": "I've learned to stay away from College football (US) winner at these odds."
-          },
-          {
-            "game": "Arizona Cardinals vs Philadelphia Eagles",
+            "game": "Chicago Bears vs Jacksonville Jaguars",
             "league": "NFL",
-            "pick": "Philadelphia Eagles",
-            "odds": 1.49,
+            "pick": "Chicago Bears",
+            "odds": 1.57,
             "book": "Matchbook",
-            "edge": -0.0109,
-            "reason": "Odds 1.49 are outside my game (1.6–5.5)."
+            "edge": -0.0105,
+            "reason": "Odds 1.57 are outside my game (1.6–5.5)."
           }
         ]
       },
@@ -4742,7 +4742,7 @@
           "americanfootball_ncaaf_fcs"
         ],
         "curiosity": 0.65,
-        "scouts": 40,
+        "scouts": 41,
         "scout_clv": -0.0119,
         "scout_measured": 25
       },
@@ -5052,14 +5052,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2046,
+            "n": 2064,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2020,
+            "n": 2048,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 2% across all bookmakers"
@@ -5704,6 +5704,45 @@
       ]
     },
     {
+      "id": "c3b9d25eaab51babad61c0e8ece9ee8b-lizard-totals",
+      "strategy": "lizard",
+      "placed_at": "2026-12-02T17:01:02Z",
+      "league_key": "soccer_italy_serie_b",
+      "league": "Serie B (Italy 2)",
+      "sport": "Football",
+      "event_id": "c3b9d25eaab51babad61c0e8ece9ee8b",
+      "game": "Avellino vs Südtirol",
+      "home": "Avellino",
+      "away": "Südtirol",
+      "start": "2026-12-06T14:00:00Z",
+      "market": "totals",
+      "market_name": "Total",
+      "name": "Over",
+      "point": 2.5,
+      "pick": "Over 2.5",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 2.04,
+      "eff_odds": 2.04,
+      "fair_odds": 2.0,
+      "edge": 0.02,
+      "stake": 9.32,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Over 2.5 at 50.0%. That makes the fair price 2.00.",
+        "Unibet (SE) pays 2.04. That is +2.0% above fair. My bar is +2.0%.",
+        "My record on Serie B (Italy 2) total bets beats the market, so I'm pressing a little harder here.",
+        "I'm ⚡ Sharp: stakes ×1.15.",
+        "Full Kelly says 1.9% of my fund. I play 0.76× Kelly, capped at 10%: 9.32 of my 426.41.",
+        "Gap spotted. Striking while the bookmakers sleep."
+      ]
+    },
+    {
       "id": "a07d1c516bad77e1089d3950962abd1b-lizard-h2h-pounce",
       "strategy": "lizard",
       "placed_at": "2026-12-02T13:00:59Z",
@@ -6317,6 +6356,45 @@
         "Big fish, long line. Let's see if it bites.",
         "I read 5 articles about Jacksonville State Gamecocks lately (bad news for them): “Dabo Swinney sends pointed message about CFP rankings after Clemson’s walk-off win over South Carolina”",
         "My choice, tiny stake: 1.14 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
+      "id": "948338a4774b4264af4f2c4b4d603099-shark-totals-scout",
+      "strategy": "shark",
+      "placed_at": "2026-12-02T17:01:02Z",
+      "scout": true,
+      "league_key": "americanfootball_ncaaf",
+      "league": "College football (US)",
+      "sport": "American football",
+      "event_id": "948338a4774b4264af4f2c4b4d603099",
+      "game": "Georgia Southern Eagles vs Louisiana Tech Bulldogs",
+      "home": "Georgia Southern Eagles",
+      "away": "Louisiana Tech Bulldogs",
+      "start": "2026-12-05T00:00:00Z",
+      "market": "totals",
+      "market_name": "Total",
+      "name": "Under",
+      "point": 52.5,
+      "pick": "Under 52.5",
+      "book": "Everygame",
+      "book_key": "everygame",
+      "odds": 1.95,
+      "eff_odds": 1.95,
+      "fair_odds": 1.94,
+      "edge": 0.0053,
+      "stake": 2.14,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "🧭 Exploring. I've only made 6 bets like this (College football (US) total bets at favourites).",
+        "Under 52.5 at 1.95 is +0.53% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
+        "I read 25 articles about Georgia Southern Eagles lately (good news for them): “Edge rusher Jaxon Holly signs with FSU”",
+        "I read 12 articles about Louisiana Tech Bulldogs lately (nothing that changes much): “FLIP: Four-star athlete Braxton Salster signs with Auburn over Virginia Tech”",
+        "Scout stake: 2.14 (0.5% of my fund). The result feeds my learning."
       ]
     },
     {
@@ -12815,92 +12893,9 @@
         "I read 34 articles about Tennessee Volunteers lately (good news for them): “Former Miami Hurricanes Five-Star Signee Narrows Down SEC Pathways”",
         "Pounce stake: 4.29 (at most 1% of my fund)."
       ]
-    },
-    {
-      "id": "7f3768e75aa0ea31e6a30cff6cf631be-shark-h2h-wild",
-      "strategy": "shark",
-      "placed_at": "2026-11-25T13:00:58Z",
-      "wild": true,
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "7f3768e75aa0ea31e6a30cff6cf631be",
-      "game": "Indiana Hoosiers vs Purdue Boilermakers",
-      "home": "Indiana Hoosiers",
-      "away": "Purdue Boilermakers",
-      "start": "2026-11-29T00:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Purdue Boilermakers",
-      "point": null,
-      "pick": "Purdue Boilermakers",
-      "book": "GTbets",
-      "book_key": "gtbets",
-      "odds": 12.7,
-      "eff_odds": 12.7,
-      "fair_odds": 11.543,
-      "edge": 0.1002,
-      "stake": 1.23,
-      "status": "lost",
-      "closing_fair_odds": 13.562,
-      "clv": -0.0636,
-      "profit": -1.23,
-      "score": "Indiana Hoosiers 41 - 14 Purdue Boilermakers",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "Wild one: Purdue Boilermakers at 12.70. The market gives it 9%.",
-        "Big fish, long line. Let's see if it bites.",
-        "I read 16 articles about Indiana Hoosiers lately (nothing that changes much): “Curt Cignetti Left Extremely Hurt by CFP, Makes Feelings Public After Indiana Gets Disrespected”",
-        "I read 2 articles about Purdue Boilermakers lately (nothing that changes much): “Opening Odds | Purdue (3-8) @ #12 Indiana (9-2)”",
-        "My choice, tiny stake: 1.23 (0.25% of my fund). Kept out of my serious record."
-      ]
-    },
-    {
-      "id": "675af2e2acc87f1c2e6733db1fae1e4e-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T09:00:56Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "675af2e2acc87f1c2e6733db1fae1e4e",
-      "game": "Southern Illinois Salukis vs Portland St Vikings",
-      "home": "Southern Illinois Salukis",
-      "away": "Portland St Vikings",
-      "start": "2026-11-29T00:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Portland St Vikings",
-      "point": null,
-      "pick": "Portland St Vikings",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 3.7,
-      "eff_odds": 3.7,
-      "fair_odds": 3.602,
-      "edge": 0.0273,
-      "stake": 4.36,
-      "status": "won",
-      "closing_fair_odds": 3.496,
-      "clv": 0.0583,
-      "profit": 11.77,
-      "score": "Southern Illinois Salukis 80 - 85 Portland St Vikings",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Portland St Vikings at 27.8%. That makes the fair price 3.60.",
-        "LeoVegas (SE) pays 3.70. That is +2.7% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 4.36 of my 479.49.",
-        "I read 3 articles about Portland St Vikings lately (bad news for them): “What we learned as Warriors&#39; valiant comeback attempt falls short vs. Blazers”",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-01T19:30:46Z",
-      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.77 → 0.76."
-    },
     {
       "t": "2026-12-01T20:00:58Z",
       "text": "Placed 4 practice bets:\n- The Quant: **Penn State Nittany Lions -18.5** (Spread) in Penn State Nittany Lions vs Albany Great Danes (College basketball (US)) at 2.0 on 888sport, stake 20.32, edge +3.1%\n- The Quant: **Auburn Tigers -3** (Spread) in Clemson Tigers vs Auburn Tigers (College basketball (US)) at 1.96 on GTbets, stake 12.38, edge +1.8%\n- The Quant: **The Citadel Bulldogs** (Winner) in Charleston Southern Buccaneers vs The Citadel Bulldogs (College basketball (US)) at 2.7 on Unibet (NL), stake 12.86, edge +2.6%\n- The Quant: **North Carolina Tar Heels** (Winner) in North Carolina Tar Heels vs Arkansas Razorbacks (College basketball (US)) at 2.05 on Unibet (NL), stake 9.46, edge +1.2%"
@@ -13016,6 +13011,10 @@
     {
       "t": "2026-12-02T16:01:01Z",
       "text": "Placed 5 practice bets:\n- The Quant: **Los Angeles Clippers** (Winner) in Los Angeles Clippers vs Minnesota Timberwolves (NBA) at 2.86 on Matchbook, stake 23.58, edge +3.8%\n- The Quant: **Robert Morris Colonials** (Winner) in IUPUI Jaguars vs Robert Morris Colonials (College basketball (US)) at 2.25 on BetOnline.ag, stake 10.99, edge +1.2%\n- The Quant: **George Mason Patriots** (Winner) in High Point Panthers vs George Mason Patriots (College basketball (US)) at 2.65 on BetOnline.ag, stake 9.03, edge +1.3%\n- The Quant: **South Carolina Upstate Spartans** (Winner) in South Carolina Upstate Spartans vs Georgia Southern Eagles (College basketball (US)) at 2.65 on Unibet (NL), stake 31.05, edge +4.5%\n- The Quant: **Marshall Thundering Herd** (Winner) in Marshall Thundering Herd vs UNC Wilmington Seahawks (College basketball (US)) at 2.55 on Unibet (NL), stake 10.84, edge +1.5%"
+    },
+    {
+      "t": "2026-12-02T17:01:02Z",
+      "text": "Placed 2 practice bets:\n- The Lizard: **Over 2.5** (Total) in Avellino vs Südtirol (Serie B (Italy 2)) at 2.04 on Unibet (SE), stake 9.32, edge +2.0%\n- The Shark 🧭 scout: **Under 52.5** (Total) in Georgia Southern Eagles vs Louisiana Tech Bulldogs (College football (US)) at 1.95 on Everygame, stake 2.14, edge +0.5%"
     }
   ]
 }
