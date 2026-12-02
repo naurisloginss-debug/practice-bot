@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:00:59Z",
+  "updated": "2026-12-02T03:15:39Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,7 +581,7 @@
       "leader": "shark"
     }
   },
-  "credits_left": 19473,
+  "credits_left": 19471,
   "last_scan": "2026-12-02@2",
   "strategies": {
     "lizard": {
@@ -1646,7 +1646,7 @@
         "measured": 8
       },
       "reading": {
-        "week": 89,
+        "week": 121,
         "latest": [
           {
             "t": "2026-12-01T22:51:38Z",
@@ -2201,7 +2201,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 500.26,
+      "fund": 507.07,
       "lessons": [
         {
           "kind": "avoid",
@@ -2240,12 +2240,12 @@
         }
       ],
       "bets": 241,
-      "open": 32,
-      "won": 81,
-      "lost": 128,
-      "staked": 1248.02,
-      "profit": 0.26,
-      "roi": 0.0002,
+      "open": 30,
+      "won": 82,
+      "lost": 129,
+      "staked": 1257.05,
+      "profit": 7.07,
+      "roi": 0.0056,
       "avg_edge": 0.0285,
       "avg_clv": 0.0244,
       "beat_close": 0.6019,
@@ -3090,14 +3090,22 @@
         {
           "t": "2026-12-02T01:15:33Z",
           "fund": 500.26
+        },
+        {
+          "t": "2026-12-02T03:15:39Z",
+          "fund": 509.58
+        },
+        {
+          "t": "2026-12-02T03:15:39Z",
+          "fund": 507.07
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 68,
-          "profit": 5.53,
-          "roi": 0.0223,
+          "profit": 12.34,
+          "roi": 0.0481,
           "avg_clv": 0.0265,
           "beat_close": 0.5781,
           "clv_count": 64
@@ -3125,8 +3133,8 @@
         {
           "name": "Winner",
           "bets": 192,
-          "profit": -0.02,
-          "roi": -0.0,
+          "profit": 6.79,
+          "roi": 0.0092,
           "avg_clv": 0.0281,
           "beat_close": 0.623,
           "clv_count": 191
@@ -3154,8 +3162,8 @@
         {
           "name": "Basketball",
           "bets": 241,
-          "profit": 0.26,
-          "roi": 0.0002,
+          "profit": 7.07,
+          "roi": 0.0056,
           "avg_clv": 0.0244,
           "beat_close": 0.6019,
           "clv_count": 211
@@ -3169,8 +3177,8 @@
         "trust": 0.704,
         "base": 0.4,
         "won": 13,
-        "lost": 21,
-        "profit": -8.93
+        "lost": 22,
+        "profit": -11.44
       },
       "wild": {
         "bets": 18,
@@ -3190,8 +3198,22 @@
         "measured": 2
       },
       "reading": {
-        "week": 88,
+        "week": 105,
         "latest": [
+          {
+            "t": "2026-12-02T02:26:18Z",
+            "title": "Lakers starter lands on injury report after first left-handed dunk",
+            "link": "https://sports.yahoo.com/nba/articles/lakers-starter-lands-injury-report-022618510.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-02T02:25:23Z",
+            "title": "Tyrese Haliburton plays well in limited return from 16-game absence as Pacers hand reeling Cavs another loss",
+            "link": "https://sports.yahoo.com/nba/breaking-news/article/tyrese-haliburton-plays-well-in-limited-return-from-16-game-absence-as-pacers-hand-reeling-cavs-another-loss-025225333.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-12-01T23:16:04Z",
             "title": "Another Cavaliers forward added to the injury report",
@@ -3214,23 +3236,9 @@
             "tone": -1
           },
           {
-            "t": "2026-12-01T13:40:14Z",
-            "title": "Luka Dončić reportedly asked NBA not to punish fan who shoved him after flinging wristband",
-            "link": "https://www.cbssports.com/nba/news/luka-doncic-fan-wristband-punishment/",
-            "source": "www.cbssports.com",
-            "tone": -1
-          },
-          {
             "t": "2026-12-01T13:19:00Z",
             "title": "Quickley using criticism to quiet doubters ahead of matchup vs. Houston",
             "link": "https://sports.yahoo.com/nba/articles/quickley-using-criticism-quiet-doubters-131900357.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T13:00:00Z",
-            "title": "Houston Rockets vs. Toronto Raptors game preview",
-            "link": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-toronto-raptors-130000224.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -3601,10 +3609,10 @@
           },
           {
             "conf": "solid",
-            "n": 179,
+            "n": 182,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 179 games"
+            "detail": "47% happened, 50% priced, 182 games"
           },
           {
             "conf": "solid",
@@ -3615,22 +3623,22 @@
           },
           {
             "conf": "solid",
-            "n": 149,
+            "n": 152,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "51% happened, 53% priced, 149 games"
+            "detail": "51% happened, 53% priced, 152 games"
           },
           {
             "conf": "solid",
-            "n": 149,
+            "n": 152,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "49% happened, 47% priced, 149 games"
+            "detail": "49% happened, 47% priced, 152 games"
           }
         ],
         "rules": 0,
         "studied": 1189,
-        "resolved": 1131
+        "resolved": 1134
       }
     },
     "shark": {
@@ -4455,8 +4463,29 @@
         "measured": 6
       },
       "reading": {
-        "week": 423,
+        "week": 374,
         "latest": [
+          {
+            "t": "2026-12-02T02:09:12Z",
+            "title": "Lincoln Kienholz will return to Louisville for 2027 season",
+            "link": "https://sports.yahoo.com/college-football/articles/lincoln-kienholz-return-louisville-2027-020912674.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-02T01:41:51Z",
+            "title": "Andy Reid on Justin Tucker: &quot;You guys know how I am about second chances&quot;",
+            "link": "https://sports.yahoo.com/nfl/articles/andy-reid-justin-tucker-guys-014151865.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-02T01:10:00Z",
+            "title": "Dolphins place two players on IR",
+            "link": "https://sports.yahoo.com/nfl/articles/dolphins-place-two-players-ir-011000616.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-12-01T23:41:01Z",
             "title": "NFL roster news: Seahawks work out 3 defensive backs and a long snapper",
@@ -4477,27 +4506,6 @@
             "link": "https://sports.yahoo.com/college-football/articles/uconn-football-star-running-back-225334021.html",
             "source": "sports.yahoo.com",
             "tone": 1
-          },
-          {
-            "t": "2026-12-01T22:38:44Z",
-            "title": "Drew Lock lands on IR with elbow injury, pausing Seahawks QB controversy",
-            "link": "https://sports.yahoo.com/nfl/articles/drew-lock-lands-ir-elbow-223844641.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T22:31:11Z",
-            "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
-            "link": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/",
-            "source": "www.cbssports.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-01T22:21:06Z",
-            "title": "Seahawks place Drew Lock on injured reserve a day after announcing Sam Darnold would continue to start at QB",
-            "link": "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-place-drew-lock-on-injured-reserve-a-day-after-announcing-sam-darnold-would-continue-to-start-at-qb-231539171.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
           }
         ]
       },
@@ -7123,12 +7131,12 @@
       "fair_odds": 2.404,
       "edge": 0.011,
       "stake": 6.52,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.13,
       "clv": 0.1406,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 9.32,
+      "score": "Cleveland Cavaliers 107 - 124 Indiana Pacers",
+      "settled_at": "2026-12-02T03:15:39Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Indiana Pacers at 41.6%. That makes the fair price 2.40.",
         "Unibet (SE) pays 2.43. That is +1.1% above fair. My bar is +1.0%.",
@@ -7165,12 +7173,12 @@
       "fair_odds": 2.534,
       "edge": 0.0056,
       "stake": 2.51,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.553,
       "clv": -0.0017,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.51,
+      "score": "Philadelphia 76ers 103 - 97 Memphis Grizzlies",
+      "settled_at": "2026-12-02T03:15:39Z",
       "thoughts": [
         "The sharp money is moving to Memphis Grizzlies: its chance went from 35% to 39% since I first looked.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
@@ -12737,10 +12745,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-01T04:15:33Z",
-      "text": "🗑️ 🧮 The Quant retired 📰 Read and react: on those days it did worse (-1.0% vs the market, against +2.5% normally)."
-    },
-    {
       "t": "2026-12-01T05:00:55Z",
       "text": "Placed 1 practice bet:\n- The Lizard: **Nagoya Grampus** (Winner) in Urawa Red Diamonds vs Nagoya Grampus (J-League (Japan)) at 3.35 on Unibet (SE), stake 12.32, edge +4.8%"
     },
@@ -12855,6 +12859,10 @@
     {
       "t": "2026-12-02T01:15:33Z",
       "text": "Results:\n- Lost -2.51: Boston College Eagles (Winner) in Georgia Bulldogs vs Boston College Eagles (Georgia Bulldogs 68 - 61 Boston College Eagles)"
+    },
+    {
+      "t": "2026-12-02T03:15:39Z",
+      "text": "Results:\n- Won +9.32: Indiana Pacers (Winner) in Cleveland Cavaliers vs Indiana Pacers (Cleveland Cavaliers 107 - 124 Indiana Pacers)\n- Lost -2.51: Memphis Grizzlies (Winner) in Philadelphia 76ers vs Memphis Grizzlies (Philadelphia 76ers 103 - 97 Memphis Grizzlies)"
     }
   ]
 }
