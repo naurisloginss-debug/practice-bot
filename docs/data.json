@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:15:35Z",
+  "updated": "2026-12-03T03:30:47Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,7 +581,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18915,
+  "credits_left": 18913,
   "last_scan": "2026-12-03@3",
   "strategies": {
     "lizard": {
@@ -627,7 +627,7 @@
         "Total"
       ],
       "start_fund": 500,
-      "fund": 470.22,
+      "fund": 471.45,
       "lessons": [
         {
           "kind": "avoid",
@@ -681,12 +681,12 @@
         }
       ],
       "bets": 216,
-      "open": 27,
-      "won": 62,
-      "lost": 127,
-      "staked": 709.83,
-      "profit": -29.78,
-      "roi": -0.042,
+      "open": 17,
+      "won": 68,
+      "lost": 131,
+      "staked": 785.77,
+      "profit": -28.55,
+      "roi": -0.0363,
       "avg_edge": 0.0328,
       "avg_clv": 0.0157,
       "beat_close": 0.6283,
@@ -1451,6 +1451,46 @@
         {
           "t": "2026-12-03T03:00:59Z",
           "fund": 470.22
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 446.04
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 442.96
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 445.27
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 436.63
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 447.29
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 445.02
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 446.5
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 457.05
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 469.17
+        },
+        {
+          "t": "2026-12-03T03:30:47Z",
+          "fund": 471.45
         }
       ],
       "by_league": [
@@ -1529,8 +1569,8 @@
         {
           "name": "Brasileirão (Brazil)",
           "bets": 25,
-          "profit": -14.49,
-          "roi": -0.2059,
+          "profit": -13.26,
+          "roi": -0.0906,
           "avg_clv": 0.0195,
           "beat_close": 0.6667,
           "clv_count": 24
@@ -1603,8 +1643,8 @@
         {
           "name": "Spread",
           "bets": 11,
-          "profit": 0.02,
-          "roi": 0.0004,
+          "profit": -24.16,
+          "roi": -0.3226,
           "avg_clv": 0.0362,
           "beat_close": 1.0,
           "clv_count": 7
@@ -1612,8 +1652,8 @@
         {
           "name": "Total",
           "bets": 36,
-          "profit": -9.11,
-          "roi": -0.0564,
+          "profit": 7.6,
+          "roi": 0.0428,
           "avg_clv": 0.0264,
           "beat_close": 0.7778,
           "clv_count": 27
@@ -1621,8 +1661,8 @@
         {
           "name": "Winner",
           "bets": 169,
-          "profit": -20.69,
-          "roi": -0.0416,
+          "profit": -11.99,
+          "roi": -0.0225,
           "avg_clv": 0.0129,
           "beat_close": 0.586,
           "clv_count": 157
@@ -1632,8 +1672,8 @@
         {
           "name": "Football",
           "bets": 216,
-          "profit": -29.78,
-          "roi": -0.042,
+          "profit": -28.55,
+          "roi": -0.0363,
           "avg_clv": 0.0157,
           "beat_close": 0.6283,
           "clv_count": 191
@@ -1646,9 +1686,9 @@
         "beat": 0.5238,
         "trust": 0.1,
         "base": 0.45,
-        "won": 11,
-        "lost": 9,
-        "profit": 9.6
+        "won": 12,
+        "lost": 10,
+        "profit": 8.81
       },
       "wild": {
         "bets": 23,
@@ -1662,8 +1702,8 @@
       "pounce": {
         "bets": 10,
         "won": 1,
-        "lost": 7,
-        "profit": -8.54,
+        "lost": 8,
+        "profit": -11.62,
         "avg_clv": 0.0764,
         "measured": 9
       },
@@ -2208,7 +2248,7 @@
         ],
         "rules": 0,
         "studied": 524,
-        "resolved": 405
+        "resolved": 415
       }
     },
     "quant": {
@@ -7526,12 +7566,12 @@
       "fair_odds": 2.027,
       "edge": 0.0609,
       "stake": 24.18,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.11,
       "clv": 0.019,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -24.18,
+      "score": "Remo 0 - 3 Corinthians",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Remo +0.5 at 49.3%. That makes the fair price 2.03.",
         "MyBookie.ag pays 2.15. That is +6.1% above fair. My bar is +3.0%.",
@@ -7565,12 +7605,12 @@
       "fair_odds": 6.121,
       "edge": 0.1027,
       "stake": 3.08,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 7.348,
       "clv": -0.0813,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -3.08,
+      "score": "Vasco da Gama 3 - 0 Vitoria",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "⚡ Coolbet pays 6.75 for Vitoria. Fair is 6.12: +10.3%. That's huge.",
         "Either they're slow to update, or I'm missing something. I'll pounce carefully and let the final price tell me.",
@@ -7602,12 +7642,12 @@
       "fair_odds": 2.016,
       "edge": 0.0069,
       "stake": 2.24,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.925,
       "clv": 0.0545,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 2.31,
+      "score": "Grêmio 1 - 0 Mirassol",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "🧭 Exploring. I've only made 1 bet like this (Brasileirão (Brazil) total bets at middle odds).",
         "Under 2.5 at 2.03 is +0.69% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -7638,12 +7678,12 @@
       "fair_odds": 3.286,
       "edge": 0.0348,
       "stake": 8.64,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.431,
       "clv": -0.0092,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -8.64,
+      "score": "Palmeiras 1 - 1 Coritiba",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Coritiba at 30.4%. That makes the fair price 3.29.",
         "GTbets pays 3.40. That is +3.5% above fair. My bar is +3.0%.",
@@ -7677,12 +7717,12 @@
       "fair_odds": 2.568,
       "edge": 0.0204,
       "stake": 6.58,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.155,
       "clv": 0.2159,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 10.66,
+      "score": "Cruzeiro 3 - 2 Internacional",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Cruzeiro at 38.9%. That makes the fair price 2.57.",
         "William Hill pays 2.62. That is +2.0% above fair. My bar is +2.0%.",
@@ -7717,12 +7757,12 @@
       "fair_odds": 1.608,
       "edge": 0.0014,
       "stake": 2.27,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 1.535,
       "clv": 0.0485,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.27,
+      "score": "Atletico Paranaense 1 - 1 Sao Paulo",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "The sharp money is moving to Atletico Paranaense: its chance went from 55% to 62% since I first looked.",
         "My rules say no. But something in the grass is moving. I'm taking a nibble.",
@@ -7754,12 +7794,12 @@
       "fair_odds": 1.662,
       "edge": -0.0033,
       "stake": 2.26,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.703,
       "clv": -0.0273,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 1.48,
+      "score": "Bragantino-SP 2 - 1 Fluminense",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "The sharp money is moving to Bragantino-SP: its chance went from 44% to 60% since I first looked.",
         "My rules say no. But something in the grass is moving. I'm taking a nibble.",
@@ -7790,12 +7830,12 @@
       "fair_odds": 1.772,
       "edge": 0.0213,
       "stake": 13.02,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.814,
       "clv": -0.0021,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 10.55,
+      "score": "Santos 4 - 0 Botafogo",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Santos at 56.4%. That makes the fair price 1.77.",
         "GTbets pays 1.81. That is +2.1% above fair. My bar is +2.0%.",
@@ -7829,12 +7869,12 @@
       "fair_odds": 2.0,
       "edge": 0.025,
       "stake": 11.54,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 1.995,
       "clv": 0.0277,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 12.12,
+      "score": "Atletico Paranaense 1 - 1 Sao Paulo",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Under 2.5 at 50.0%. That makes the fair price 2.00.",
         "Unibet (SE) pays 2.05. That is +2.5% above fair. My bar is +2.0%.",
@@ -7869,12 +7909,12 @@
       "fair_odds": 2.032,
       "edge": 0.0187,
       "stake": 2.13,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": null,
       "clv": null,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 2.28,
+      "score": "Flamengo 0 - 0 Chapecoense",
+      "settled_at": "2026-12-03T03:30:47Z",
       "thoughts": [
         "🧭 Exploring. I've only made 3 bets like this (Brasileirão (Brazil) total bets at middle odds).",
         "Under 4 at 2.07 is +1.87% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
@@ -12946,10 +12986,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-02T09:30:48Z",
-      "text": "Results:\n- Lost -7.05: Atlanta Hawks (Winner) in Miami Heat vs Atlanta Hawks (Miami Heat 105 - 100 Atlanta Hawks)\n- Won +11.68: Chicago Bulls (Winner) in Chicago Bulls vs New York Knicks (Chicago Bulls 123 - 117 New York Knicks)\n- Lost -7.72: Toronto Raptors (Winner) in Houston Rockets vs Toronto Raptors (Houston Rockets 119 - 114 Toronto Raptors)\n- Won +29.69: Los Angeles Clippers (Winner) in Phoenix Suns vs Los Angeles Clippers (Phoenix Suns 94 - 104 Los Angeles Clippers)\n- Won +10.88: Utah Jazz (Winner) in Golden State Warriors vs Utah Jazz (Golden State Warriors 110 - 114 Utah Jazz)"
-    },
-    {
       "t": "2026-12-02T10:00:58Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Toledo Rockets** (Winner) in Ohio Bobcats vs Toledo Rockets (College basketball (US)) at 2.49 on BetOnline.ag, stake 8.29, edge +1.1%"
     },
@@ -13064,6 +13100,10 @@
     {
       "t": "2026-12-03T03:15:35Z",
       "text": "Results:\n- Lost -6.28: Memphis Grizzlies (Winner) in Detroit Pistons vs Memphis Grizzlies (Detroit Pistons 97 - 89 Memphis Grizzlies)\n- Won +28.75: Philadelphia 76ers (Winner) in Philadelphia 76ers vs Denver Nuggets (Philadelphia 76ers 119 - 103 Denver Nuggets)"
+    },
+    {
+      "t": "2026-12-03T03:30:47Z",
+      "text": "Results:\n- Lost -24.18: Remo +0.5 (Spread) in Remo vs Corinthians (Remo 0 - 3 Corinthians)\n- Lost -3.08: Vitoria (Winner) in Vasco da Gama vs Vitoria (Vasco da Gama 3 - 0 Vitoria)\n- Won +2.31: Under 2.5 (Total) in Grêmio vs Mirassol (Grêmio 1 - 0 Mirassol)\n- Lost -8.64: Coritiba (Winner) in Palmeiras vs Coritiba (Palmeiras 1 - 1 Coritiba)\n- Won +10.66: Cruzeiro (Winner) in Cruzeiro vs Internacional (Cruzeiro 3 - 2 Internacional)\n- Lost -2.27: Atletico Paranaense (Winner) in Atletico Paranaense vs Sao Paulo (Atletico Paranaense 1 - 1 Sao Paulo)\n- Won +1.48: Bragantino-SP (Winner) in Bragantino-SP vs Fluminense (Bragantino-SP 2 - 1 Fluminense)\n- Won +10.55: Santos (Winner) in Santos vs Botafogo (Santos 4 - 0 Botafogo)\n- Won +12.12: Under 2.5 (Total) in Atletico Paranaense vs Sao Paulo (Atletico Paranaense 1 - 1 Sao Paulo)\n- Won +2.28: Under 4 (Total) in Flamengo vs Chapecoense (Flamengo 0 - 0 Chapecoense)"
     }
   ]
 }
