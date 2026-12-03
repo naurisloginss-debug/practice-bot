@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:45:34Z",
+  "updated": "2026-12-03T17:01:05Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -222,7 +222,7 @@
       "quant": {
         "iq": 163,
         "iq_gain": 5,
-        "streak": 1,
+        "streak": 0,
         "best_streak": 9,
         "achievements": [
           {
@@ -333,7 +333,7 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 76
+            "now": 77
           },
           {
             "text": "Beat the market on",
@@ -539,14 +539,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 158,
+          "measured": 159,
           "need": 0,
-          "clv": 0.0327,
-          "cautious": 0.0268,
-          "beat": 0.6899,
+          "clv": 0.0324,
+          "cautious": 0.0265,
+          "beat": 0.6855,
           "challenges": 0.762,
           "traits": 3,
-          "score": 40.38
+          "score": 39.97
         },
         {
           "who": "shark",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18576,
-  "last_scan": "2026-12-03@16",
+  "credits_left": 18566,
+  "last_scan": "2026-12-03@17",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2314,7 +2314,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+3.3% vs the market, beat it on 70% of 115 bets"
+          "detail": "+3.3% vs the market, beat it on 70% of 116 bets"
         },
         {
           "kind": "favour",
@@ -2335,9 +2335,9 @@
       "profit": 336.9,
       "roi": 0.1778,
       "avg_edge": 0.0274,
-      "avg_clv": 0.0302,
-      "beat_close": 0.6311,
-      "clv_count": 244,
+      "avg_clv": 0.0299,
+      "beat_close": 0.6286,
+      "clv_count": 245,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -3472,9 +3472,9 @@
           "bets": 22,
           "profit": -56.68,
           "roi": -0.7442,
-          "avg_clv": 0.0087,
-          "beat_close": 0.6154,
-          "clv_count": 13
+          "avg_clv": 0.0064,
+          "beat_close": 0.5714,
+          "clv_count": 14
         }
       ],
       "by_market": [
@@ -3483,9 +3483,9 @@
           "bets": 239,
           "profit": 316.3,
           "roi": 0.2406,
-          "avg_clv": 0.0338,
-          "beat_close": 0.6518,
-          "clv_count": 224
+          "avg_clv": 0.0335,
+          "beat_close": 0.6489,
+          "clv_count": 225
         },
         {
           "name": "Spread",
@@ -3512,9 +3512,9 @@
           "bets": 290,
           "profit": 336.9,
           "roi": 0.1778,
-          "avg_clv": 0.0302,
-          "beat_close": 0.6311,
-          "clv_count": 244
+          "avg_clv": 0.0299,
+          "beat_close": 0.6286,
+          "clv_count": 245
         }
       ],
       "gut": {
@@ -3593,32 +3593,14 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T16:00:59Z",
-        "mood": "The numbers don't lie. Betting it.",
+        "t": "2026-12-03T17:01:05Z",
+        "mood": "The lines are tight tonight. No edge, no bet.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 34,
-        "placed": 2,
-        "wild_choice": "No long shot worth a look today.",
+        "looked": 32,
+        "placed": 0,
+        "wild_choice": "Saw Missouri St Bears at 5.35. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "North Dakota St Bison vs UC Davis Aggies",
-            "league": "College basketball (US)",
-            "pick": "UC Davis Aggies",
-            "odds": 2.85,
-            "book": "Unibet (SE)",
-            "edge": 0.0087,
-            "reason": "Only +0.87% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Anadolu Efes vs Valencia Basket",
-            "league": "EuroLeague",
-            "pick": "Anadolu Efes",
-            "odds": 2.12,
-            "book": "Nordic Bet",
-            "edge": 0.0051,
-            "reason": "Only +0.51% edge. I need +1.0% before I move."
-          },
           {
             "game": "Miami Heat vs Washington Wizards",
             "league": "NBA",
@@ -3629,13 +3611,31 @@
             "reason": "I've learned to stay away from NBA total at these odds."
           },
           {
-            "game": "Howard Bison vs Grambling St Tigers",
+            "game": "North Florida Ospreys vs South Dakota Coyotes",
             "league": "College basketball (US)",
-            "pick": "Over 145.5",
-            "odds": 1.96,
+            "pick": "South Dakota Coyotes",
+            "odds": 2.1,
             "book": "GTbets",
-            "edge": -0.0149,
+            "edge": 0.001,
+            "reason": "Only +0.10% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "VCU Rams vs Coppin St Eagles",
+            "league": "College basketball (US)",
+            "pick": "Under 138.5",
+            "odds": 1.91,
+            "book": "BetOnline.ag",
+            "edge": -0.01,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "UC Irvine Anteaters vs UC Riverside Highlanders",
+            "league": "College basketball (US)",
+            "pick": "UC Riverside Highlanders",
+            "odds": 5.5,
+            "book": "BetAnything",
+            "edge": -0.013,
+            "reason": "Odds 5.50 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -3645,9 +3645,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 158,
-        "clv": 0.0327,
-        "beat": 0.6899,
+        "measured": 159,
+        "clv": 0.0324,
+        "beat": 0.6855,
         "cold": false
       },
       "explorer": {
@@ -3953,21 +3953,21 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7254,
+            "n": 7316,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2490,
+            "n": 2504,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1028,
+            "n": 1038,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3988,10 +3988,10 @@
           },
           {
             "conf": "solid",
-            "n": 177,
+            "n": 178,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 66% of the time.",
-            "detail": "177 bets measured"
+            "detail": "178 bets measured"
           },
           {
             "conf": "solid",
@@ -7889,8 +7889,8 @@
       "edge": 0.0506,
       "stake": 58.84,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.267,
+      "clv": -0.0227,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
