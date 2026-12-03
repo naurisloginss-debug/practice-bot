@@ -1853,7 +1853,7 @@ def freedom_of(strategy, bets, state):
         if l["kind"] == "avoid":
             brakes.append({"what": l["text"], "why": l["detail"], "until": "re-tested as its evidence ages out (30 days)"})
     for t in traits_of(state, strategy):
-        if t["id"] in ("precision", "discipline"):
+        if t["id"] == "discipline":
             brakes.append({"what": f"{t['emoji']} {t['title']}: {t['effect']}", "why": f"its challenge days beat the market by {t['on']*100:+.1f}% vs {t['off']*100:+.1f}% normally",
                            "until": "dropped automatically if that stops being true"})
     lv = level_of(bets, strategy)
