@@ -32812,7 +32812,10 @@
       "point": 3.0,
       "over": 0.5092
     },
-    "result": null
+    "result": [
+      2.0,
+      1.0
+    ]
   },
   "3774e9d166bf244dff3b36a77d128780": {
     "league": "soccer_usa_mls",
@@ -38049,6 +38052,37 @@
     "tot": {
       "point": 175.5,
       "over": 0.4987
+    },
+    "result": null
+  },
+  "19c45728502706e35a83345865846755": {
+    "league": "soccer_argentina_primera_division",
+    "start": "2026-12-07T01:00:00Z",
+    "home": "Rosario Central",
+    "away": "Boca Juniors",
+    "h2h": {
+      "away": 0.3552,
+      "home": 0.3295,
+      "draw": 0.3153
+    },
+    "tot": {
+      "point": 2.0,
+      "over": 0.5415
+    },
+    "result": null
+  },
+  "8710b631f69438db26a552b01d05929e": {
+    "league": "basketball_nba",
+    "start": "2026-12-04T00:40:00Z",
+    "home": "Miami Heat",
+    "away": "Washington Wizards",
+    "h2h": {
+      "home": 0.7942,
+      "away": 0.2058
+    },
+    "tot": {
+      "point": 230.5,
+      "over": 0.4935
     },
     "result": null
   }
