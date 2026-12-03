@@ -145,7 +145,9 @@ def competitions(api, state):
 
 
 # ---------- prices ----------
-MARKET_NAMES = {"h2h": "Winner", "spreads": "Spread", "totals": "Total"}
+MARKET_NAMES = {"h2h": "Winner", "spreads": "Spread", "totals": "Total",
+                "player_points": "Player points", "player_rebounds": "Player rebounds", "player_assists": "Player assists"}
+PROP_STAT = {"player_points": "PTS", "player_rebounds": "REB", "player_assists": "AST"}
 
 
 def market_rows(event):
@@ -1501,6 +1503,213 @@ def place_wild_bets(bets, wild_pool, placed, now, today):
     return choices
 
 
+# ---------- player props (a treat from Nauris) ----------
+# Prop prices come per game, mostly from US bookmakers, and Pinnacle rarely prices them. So the fair price is the
+# consensus of several bookmakers with their margins removed, and The Quant bets when one bookmaker clearly beats
+# it. Results come from ESPN's public box scores. Learning, levels and challenges treat props like any other bet.
+
+def prop_prices(event, markets):
+    """{(market, player, point): {book_title: {'Over': price, 'Under': price}}}, plus book keys."""
+    lines = {}
+    for bk in event.get("bookmakers", []):
+        for m in bk.get("markets", []):
+            if m["key"] not in markets:
+                continue
+            for o in m["outcomes"]:
+                if o.get("point") is None or not o.get("description"):
+                    continue
+                k = (m["key"], o["description"], o["point"])
+                lines.setdefault(k, {}).setdefault((bk["key"], bk["title"]), {})[o["name"]] = o["price"]
+    return lines
+
+
+def prop_fair(books):
+    """Consensus fair chance of Over: median of each bookmaker's own no-margin chance."""
+    ps = []
+    for prices in books.values():
+        if "Over" in prices and "Under" in prices:
+            io, iu = 1 / prices["Over"], 1 / prices["Under"]
+            ps.append(io / (io + iu))
+    if len(ps) < CONFIG["props"]["min_books"]:
+        return None
+    ps.sort()
+    mid = len(ps) // 2
+    return ps[mid] if len(ps) % 2 else (ps[mid - 1] + ps[mid]) / 2
+
+
+def props_scan(api, bets, state, now, notes, strategy="quant"):
+    PR = CONFIG.get("props")
+    if not PR or strategy not in CONFIG["strategies"]:
+        return
+    hours = [h for h in PR["scan_hours_utc"] if h <= now.hour]
+    if not hours:
+        return
+    slot = f"{now.date().isoformat()}@{max(hours)}"
+    if state.get("props_scan") == slot or api.low_on_credits():
+        return
+    state["props_scan"] = slot
+    try:
+        events = api.get(f"/sports/{PR['sport']}/events", dateFormat="iso",
+                         commenceTimeFrom=iso(now + timedelta(hours=1)), commenceTimeTo=iso(now + timedelta(hours=PR["hours_ahead"])))
+    except Exception as e:
+        notes.append(f"Could not list games for player props: {e}")
+        return
+    fund = fund_of(bets, strategy)
+    min_edge = max(P(strategy, "min_edge"), PR["min_edge"])
+    placed, looked = [], 0
+    for ev in events:
+        if api.low_on_credits():
+            break
+        try:
+            data = api.get(f"/sports/{PR['sport']}/events/{ev['id']}/odds", regions=PR["regions"], markets=",".join(PR["markets"]),
+                           oddsFormat="decimal", dateFormat="iso")
+        except Exception:
+            continue
+        looked += 1
+        for (market, player, point), books in prop_prices(data, PR["markets"]).items():
+            p_over = prop_fair(books)
+            if p_over is None:
+                continue
+            best = None
+            for (bkey, btitle), prices in books.items():
+                for side, prob in (("Over", p_over), ("Under", 1 - p_over)):
+                    odds = prices.get(side)
+                    if not odds or not P(strategy, "min_odds") <= odds <= P(strategy, "max_odds"):
+                        continue
+                    edge = odds * prob - 1
+                    if min_edge <= edge <= PR["max_edge"] and (best is None or edge > best[4]):
+                        best = (side, bkey, btitle, odds, edge, prob)
+            if not best:
+                continue
+            side, bkey, btitle, odds, edge, prob = best
+            bid = f"{ev['id']}-{strategy}-{market}-{player}-{point}"
+            if any(b["id"] == bid for b in bets) or sum(1 for b in placed if b["event_id"] == ev["id"]) >= PR["per_game"]:
+                continue
+            stake = kelly_stake(odds, prob, fund, strategy, levels_stake(bets, strategy))
+            if stake < CONFIG["min_stake"]:
+                continue
+            pick = f"{player} {side} {point:g} {PROP_STAT[market].lower()}"
+            bet = {
+                "id": bid, "strategy": strategy, "placed_at": iso(now), "prop": True,
+                "league_key": PR["sport"], "league": league_name(PR["sport"]), "sport": sport_of(PR["sport"]), "event_id": ev["id"],
+                "game": f"{ev['home_team']} vs {ev['away_team']}", "home": ev["home_team"], "away": ev["away_team"],
+                "start": ev["commence_time"], "market": market, "market_name": MARKET_NAMES[market],
+                "name": side, "player": player, "point": point, "pick": pick, "book": btitle, "book_key": bkey,
+                "odds": odds, "eff_odds": odds, "fair_odds": round(1 / prob, 3), "edge": round(edge, 4),
+                "stake": stake, "status": "open", "closing_fair_odds": None, "clv": None, "profit": 0.0, "score": None, "settled_at": None,
+                "stake_frac": round(stake / max(1.0, fund), 5), "min_odds_real": round((1 / prob) * (1 + min_edge), 2),
+                "thoughts": [f"{len(books)} bookmakers price {player} {side.lower()} {point:g} {PROP_STAT[market].lower()}. "
+                             f"With their margins removed, they agree on {prob*100:.1f}%: fair price {1/prob:.2f}.",
+                             f"{btitle} pays {odds:.2f}. That's +{edge*100:.1f}% above the consensus. Props are where bookmakers are weakest.",
+                             f"Stake {stake:.2f}. " + CONFIG["strategies"][strategy].get("voice", {}).get("strike", "Betting it.")],
+            }
+            bets.append(bet)
+            placed.append(bet)
+    if placed:
+        real = CONFIG.get("real_money", {})
+        notes.append(f"🏀 Player props: placed {len(placed)} practice bet{'s' if len(placed) != 1 else ''} after checking {looked} NBA games:\n" + "\n".join(
+            f"- **{b['pick']}** in {b['game']} at {b['odds']} on {b['book']}, edge +{b['edge']*100:.1f}%"
+            + (f", at {real['bookmaker']} take it at {b['min_odds_real']:.2f} or higher" if real.get("bookmaker") else "") for b in placed))
+
+
+def levels_stake(bets, strategy):
+    lv = level_of(bets, strategy)
+    return lv["stake"]
+
+
+def props_closing(api, bets, now, notes):
+    PR = CONFIG.get("props")
+    if not PR:
+        return
+    window = timedelta(minutes=CONFIG["closing_window_minutes"])
+    due = [b for b in bets if b.get("prop") and b["closing_fair_odds"] is None and b["status"] == "open" and now <= parse(b["start"]) <= now + window]
+    for ev_id in sorted({b["event_id"] for b in due}):
+        if api.low_on_credits():
+            return
+        group = [b for b in due if b["event_id"] == ev_id]
+        try:
+            data = api.get(f"/sports/{PR['sport']}/events/{ev_id}/odds", regions=PR["regions"],
+                           markets=",".join(sorted({b["market"] for b in group})), oddsFormat="decimal", dateFormat="iso")
+        except Exception:
+            continue
+        lines = prop_prices(data, PR["markets"])
+        for b in group:
+            books = lines.get((b["market"], b["player"], b["point"]))
+            p_over = prop_fair(books) if books else None
+            if p_over is None:
+                continue
+            prob = p_over if b["name"] == "Over" else 1 - p_over
+            b["closing_fair_odds"] = round(1 / prob, 3)
+            b["clv"] = round(b["eff_odds"] * prob - 1, 4)
+
+
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
+
+
+def espn_json(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "practice-bot"})
+    with urllib.request.urlopen(req, timeout=20) as res:
+        return json.loads(res.read())
+
+
+def box_score(game_date, home, away, cache):
+    """Player stats for one NBA game from ESPN's public scoreboard: {player: {'PTS': n, 'REB': n, 'AST': n}}."""
+    key = (game_date, home, away)
+    if key in cache:
+        return cache[key]
+    cache[key] = None
+    board = espn_json(f"{ESPN}/scoreboard?dates={game_date.replace('-', '')}")
+    for e in board.get("events", []):
+        comp = e.get("competitions", [{}])[0]
+        names = {t["team"]["displayName"] for t in comp.get("competitors", [])}
+        if home in names and away in names:
+            if not comp.get("status", {}).get("type", {}).get("completed"):
+                return None
+            summary = espn_json(f"{ESPN}/summary?event={e['id']}")
+            stats = {}
+            for team in summary.get("boxscore", {}).get("players", []):
+                for group in team.get("statistics", []):
+                    labels = group.get("labels") or group.get("names") or []
+                    for a in group.get("athletes", []):
+                        row = dict(zip(labels, a.get("stats", [])))
+                        nm = a.get("athlete", {}).get("displayName")
+                        if nm:
+                            stats[nm] = {k: float(row[k]) for k in ("PTS", "REB", "AST") if k in row and row[k] not in ("", "--")}
+            cache[key] = stats
+            return stats
+    return None
+
+
+def settle_props(bets, now, notes):
+    waiting = [b for b in bets if b.get("prop") and b["status"] == "open" and parse(b["start"]) + timedelta(hours=4) <= now]
+    if not waiting:
+        return
+    cache, results = {}, []
+    for b in waiting:
+        game_date = (parse(b["start"]) - timedelta(hours=6)).date().isoformat()  # US date of the game
+        try:
+            stats = box_score(game_date, b["home"], b["away"], cache)
+        except Exception:
+            stats = None
+        if stats is None:
+            if parse(b["start"]) + timedelta(days=3) <= now:
+                b.update(status="void", profit=0.0, settled_at=iso(now), score="no box score found")
+            continue
+        player = stats.get(b["player"])
+        val = player.get(PROP_STAT[b["market"]]) if player else None
+        if val is None:  # didn't play: bookmakers void the bet
+            b.update(status="void", profit=0.0, settled_at=iso(now), score=f"{b['player']} did not play")
+            continue
+        margin = (val - b["point"]) if b["name"] == "Over" else (b["point"] - val)
+        mult = b["eff_odds"] if margin > 0 else (1.0 if margin == 0 else 0.0)
+        profit = round(b["stake"] * (mult - 1), 2)
+        b.update(status="won" if profit > 0 else "lost" if profit < 0 else "void", profit=profit, settled_at=iso(now),
+                 score=f"{b['player']}: {val:g} {PROP_STAT[b['market']].lower()}")
+        results.append(b)
+    if results:
+        notes.append("🏀 Player prop results:\n" + "\n".join(f"- {b['status'].title()} {b['profit']:+.2f}: {b['pick']} ({b['score']})" for b in results))
+
+
 def scan(api, bets, state, now, notes):
     due = {s: due_scan(state, now, s) for s in CONFIG["strategies"]}
     due = {s: slot for s, slot in due.items() if slot}
@@ -1676,7 +1885,7 @@ def scan(api, bets, state, now, notes):
 def record_closing(api, bets, now, notes):
     """Fetch the final fair price for bets starting within the next window."""
     window = timedelta(minutes=CONFIG["closing_window_minutes"])
-    due = [b for b in bets if b["closing_fair_odds"] is None and b["status"] == "open"
+    due = [b for b in bets if b["closing_fair_odds"] is None and b["status"] == "open" and not b.get("prop")
            and now <= parse(b["start"]) <= now + window]
     by_league = {}
     for b in due:
@@ -1726,7 +1935,7 @@ def result_of(b, home, away):
 
 
 def settle(api, bets, state, now, notes):
-    waiting = [b for b in bets if b["status"] == "open" and parse(b["start"]) + timedelta(hours=CONFIG["settle_after_hours"]) <= now]
+    waiting = [b for b in bets if b["status"] == "open" and not b.get("prop") and parse(b["start"]) + timedelta(hours=CONFIG["settle_after_hours"]) <= now]
     by_league = {}
     for b in waiting:
         by_league.setdefault(b["league_key"], []).append(b)
@@ -1914,6 +2123,7 @@ def write_dashboard(bets, state, now, notes, arena=None):
         "start_fund": CONFIG["start_fund"],
         "order": list(CONFIG["strategies"]),
         "real_money": CONFIG.get("real_money"),
+        "treats": CONFIG.get("treats", []),
         "arena": arena,
         "credits_left": state.get("credits_left"),
         "last_scan": state.get("last_scan"),
@@ -1961,8 +2171,11 @@ def main():
     update_traits(bets, state, now, notes)
     run_challenges(bets, state, now, notes)
     scan(api, bets, state, now, notes)
+    props_scan(api, bets, state, now, notes)
     record_closing(api, bets, now, notes)
+    props_closing(api, bets, now, notes)
     settle(api, bets, state, now, notes)
+    settle_props(bets, now, notes)
     for s, c in CONFIG["strategies"].items():  # announce level changes
         lv = level_of(bets, s)
         before = state.setdefault("levels", {}).get(s)

@@ -355,5 +355,30 @@
     "start": "2026-12-05",
     "boldness": "same as practice",
     "strategy": "quant"
-  }
+  },
+  "props": {
+    "sport": "basketball_nba",
+    "markets": [
+      "player_points",
+      "player_rebounds",
+      "player_assists"
+    ],
+    "regions": "us",
+    "scan_hours_utc": [
+      16,
+      22
+    ],
+    "hours_ahead": 30,
+    "min_books": 3,
+    "min_edge": 0.02,
+    "max_edge": 0.15,
+    "per_game": 4
+  },
+  "treats": [
+    {
+      "date": "2026-12-03",
+      "gift": "🏀 Player props",
+      "thanks": "Partner gave me player props, where bookmakers are weakest. New hunting ground. I won't waste it."
+    }
+  ]
 }

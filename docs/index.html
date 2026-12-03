@@ -166,6 +166,8 @@
   .scoutchip { background: rgba(31,157,85,.16) !important; color: var(--good) !important; margin-left: 4px; }
   .race { border-top: 4px solid #c9a227; }
   .real { border-top: 4px solid var(--good); }
+  .treats { border-top: 4px solid #d6609a; }
+  .propchip { background: rgba(57,135,229,.16) !important; color: var(--accent) !important; margin-left: 4px; }
   .rbtn { font: inherit; font-size: 13px; font-weight: 700; border: 0; border-radius: 10px; padding: 6px 12px; cursor: pointer; background: var(--good); color: #fff; display: inline-block; }
   .rbtn.ghost { background: transparent; color: var(--ink-2); border: 1px solid var(--line); font-weight: 500; }
   .race-top { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
@@ -333,6 +335,8 @@ function render() {
     <div class="hero-note">${esc(s.style || '')}</div>
   </section>
 
+  ${treatsCard()}
+
   ${challengeCard(s)}
 
   ${character(s)}
@@ -391,6 +395,7 @@ function render() {
     <dt>Daily challenge</dt><dd>Every morning each character gets a challenge aimed at its weak spot: precision, discipline, new bet types, sharp edges, study, exploring, using the news, or underdogs. Challenges reward skill, never risk. Completed ones count in the Arena.</dd>
     <dt>Race to go live</dt><dd>After the test only one character continues with real money. It's chosen on proven skill: a cautious measure of how reliably it beats the market's final price (at least 30 measured bets), plus a little for challenges and traits. Profit and lucky streaks don't decide it.</dd>
     <dt>Free will</dt><dd>Each character sets its own edge bar, odds range and boldness every day from its own record against the market. Only two laws remain: a serious bet needs some edge, and the fund can't drop below 100.</dd>
+    <dt>Player props</dt><dd>Bets on a player's points, rebounds or assists (NBA). The fair price is the consensus of several bookmakers with their margins removed. Results come from the official box scores.</dd>
     <dt>Character traits</dt><dd>As soon as a character completes a daily challenge and its bets that day beat the market, that strength becomes a trait that changes how it bets. If later bets show the trait doesn't hold up, it's dropped. Up to 4 at a time.</dd>
     <dt>Pounce</dt><dd>A price 10–25% above fair is either a slow bookmaker or a trap. Characters test these with small stakes (⚡) and the market's final price shows which it was.</dd>
     <dt>Explorer</dt><dd>Each character keeps trying new things in small amounts: 🧭 scout bets on kinds of bets it has barely tried, and one new competition each week. What works, it keeps; what doesn't, it drops.</dd>
@@ -437,7 +442,7 @@ function matchCard(b) {
   const clv = b.clv == null ? '' : ` · ${b.clv > 0 ? 'beat' : 'missed'} the market by ${Math.abs(b.clv * 100).toFixed(1)}%`;
   return `<div class="match"><div>
       <div class="teams">${esc(b.home)} <span class="sub">vs</span> ${esc(b.away)}</div>
-      <div class="pick">${esc(b.pick)} <span class="odds num">${Number(b.odds).toFixed(2)}</span>${b.gut ? '<span class="gutchip" title="A hunch, not a calculated edge">💭 gut</span>' : ''}${b.wild ? '<span class="gutchip wildchip" title="A wild long shot with a tiny stake">🎲 wild</span>' : ''}${b.scout ? '<span class="gutchip scoutchip" title="A small scout bet to explore a kind of bet it has barely tried">🧭 scout</span>' : ''}${b.pounce ? '<span class="gutchip pouncechip" title="Testing a price that looks too good to be true">⚡ pounce</span>' : ''}</div>
+      <div class="pick">${esc(b.pick)} <span class="odds num">${Number(b.odds).toFixed(2)}</span>${b.gut ? '<span class="gutchip" title="A hunch, not a calculated edge">💭 gut</span>' : ''}${b.wild ? '<span class="gutchip wildchip" title="A wild long shot with a tiny stake">🎲 wild</span>' : ''}${b.scout ? '<span class="gutchip scoutchip" title="A small scout bet to explore a kind of bet it has barely tried">🧭 scout</span>' : ''}${b.pounce ? '<span class="gutchip pouncechip" title="Testing a price that looks too good to be true">⚡ pounce</span>' : ''}${b.prop ? '<span class="gutchip propchip" title="Player prop">🏀 prop</span>' : ''}</div>
       <div class="meta">${esc(b.league)} · ${open ? day(b.start) + ' · ' + rel(b.start) : (b.score ? esc(b.score) : day(b.start))}</div>
       <div class="meta">${esc(b.book)} · ${pct(b.edge)} edge${clv}</div>
       ${b.thoughts ? `<details class="think"><summary>${b.wild ? '🎲 Why I went wild' : b.gut ? '💭 Why I followed my gut' : b.scout ? '🧭 Why I explored' : b.pounce ? '⚡ Why I pounced' : '🧠 See my thinking'}</summary><ol>${b.thoughts.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>` : ''}
@@ -517,6 +522,15 @@ function character(s) {
       <span class="pchip">stops below <b>${r.stop_below}</b></span>
       <span class="pchip">${esc((s.leagues || []).join(', '))} · ${esc((s.markets || []).join(', ').toLowerCase())}</span>
     </div></section>`;
+}
+
+function treatsCard() {
+  const t = data.treats || [];
+  if (!t.length) return '';
+  return `<section class="card treats"><h2>🎁 Treats from Nauris</h2>
+    <ul class="facts">${t.slice().reverse().map(x => `<li><span class="chip c-won">${esc(x.gift)}</span>
+      <span><b>“${esc(x.thanks)}”</b><small>${new Date(x.date + 'T12:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' })}</small></span></li>`).join('')}</ul>
+  </section>`;
 }
 
 function challengeCard(s) {
