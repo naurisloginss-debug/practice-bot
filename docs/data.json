@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:45:34Z",
+  "updated": "2026-12-03T13:00:59Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18666,
-  "last_scan": "2026-12-03@12",
+  "credits_left": 18657,
+  "last_scan": "2026-12-03@13",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2327,14 +2327,14 @@
           "detail": "+3.8% vs the market, beat it on 72% of 102 bets"
         }
       ],
-      "bets": 283,
-      "open": 7,
+      "bets": 285,
+      "open": 9,
       "won": 110,
       "lost": 166,
       "staked": 1894.46,
       "profit": 336.9,
       "roi": 0.1778,
-      "avg_edge": 0.0278,
+      "avg_edge": 0.0277,
       "avg_clv": 0.0302,
       "beat_close": 0.6311,
       "clv_count": 244,
@@ -3469,7 +3469,7 @@
         },
         {
           "name": "EuroLeague",
-          "bets": 18,
+          "bets": 20,
           "profit": -56.68,
           "roi": -0.7442,
           "avg_clv": 0.0087,
@@ -3480,7 +3480,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 232,
+          "bets": 234,
           "profit": 316.3,
           "roi": 0.2406,
           "avg_clv": 0.0338,
@@ -3509,7 +3509,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 283,
+          "bets": 285,
           "profit": 336.9,
           "roi": 0.1778,
           "avg_clv": 0.0302,
@@ -3593,22 +3593,22 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T12:01:02Z",
-        "mood": "The lines are tight tonight. No edge, no bet.",
+        "t": "2026-12-03T13:00:59Z",
+        "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
         "looked": 25,
-        "placed": 0,
-        "wild_choice": "No long shot worth a look today.",
+        "placed": 2,
+        "wild_choice": "Saw UC Riverside Highlanders at 5.61. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
           {
-            "game": "FC Bayern München vs Paris Basketball",
+            "game": "Real Madrid vs FC Barcelona Bàsquet",
             "league": "EuroLeague",
-            "pick": "Paris Basketball",
-            "odds": 1.94,
-            "book": "Winamax (DE)",
-            "edge": 0.0152,
-            "reason": "I've learned to stay away from EuroLeague winner at these odds."
+            "pick": "Under 182.5",
+            "odds": 1.92,
+            "book": "Coolbet",
+            "edge": 0.0121,
+            "reason": "I've learned to stay away from EuroLeague total at these odds."
           },
           {
             "game": "Indiana Hoosiers vs Western Illinois Leathernecks",
@@ -3622,20 +3622,20 @@
           {
             "game": "Fenerbahce SK vs KK Crvena zvezda",
             "league": "EuroLeague",
-            "pick": "KK Crvena zvezda",
-            "odds": 3.75,
-            "book": "Betfair",
-            "edge": 0.0031,
-            "reason": "Only +0.31% edge. I need +1.0% before I move."
+            "pick": "Under 162.5",
+            "odds": 1.93,
+            "book": "BetOnline.ag",
+            "edge": 0.01,
+            "reason": "I've learned to stay away from EuroLeague total at these odds."
           },
           {
-            "game": "Milwaukee Panthers vs Wright St Raiders",
-            "league": "College basketball (US)",
-            "pick": "Wright St Raiders",
-            "odds": 1.58,
-            "book": "BetOnline.ag",
-            "edge": -0.0053,
-            "reason": "Odds 1.58 are outside my game (1.6–4.5)."
+            "game": "FC Bayern München vs Paris Basketball",
+            "league": "EuroLeague",
+            "pick": "Paris Basketball",
+            "odds": 1.9,
+            "book": "GTbets",
+            "edge": 0.0091,
+            "reason": "I've learned to stay away from EuroLeague winner at these odds."
           }
         ]
       },
@@ -3953,14 +3953,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7054,
+            "n": 7088,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2432,
+            "n": 2448,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -3974,7 +3974,7 @@
           },
           {
             "conf": "solid",
-            "n": 944,
+            "n": 964,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
@@ -7518,6 +7518,45 @@
       ]
     },
     {
+      "id": "7a79498f7d917143e130d512d0521bbe-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-03T13:00:59Z",
+      "league_key": "basketball_euroleague",
+      "league": "EuroLeague",
+      "sport": "Basketball",
+      "event_id": "7a79498f7d917143e130d512d0521bbe",
+      "game": "Saski Baskonia vs Maccabi Tel Aviv",
+      "home": "Saski Baskonia",
+      "away": "Maccabi Tel Aviv",
+      "start": "2026-12-03T20:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Saski Baskonia",
+      "point": null,
+      "pick": "Saski Baskonia",
+      "book": "Betfair",
+      "book_key": "betfair_ex_eu",
+      "odds": 2.1,
+      "eff_odds": 2.045,
+      "fair_odds": 2.016,
+      "edge": 0.0145,
+      "stake": 19.67,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Saski Baskonia at 49.6%. That makes the fair price 2.02.",
+        "Betfair pays 2.10 (2.04 after the exchange fee). That is +1.5% above fair. My bar is +1.0%.",
+        "My record on EuroLeague winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.4% of my fund. I play 1× Kelly, capped at 10%: 19.67 of my 836.90.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
       "id": "cf4c707a81b0eb33eadb7432a6dea13c-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-03T09:01:12Z",
@@ -7553,6 +7592,45 @@
         "My record on EuroLeague winner bets beats the market, so I'm pressing a little harder here.",
         "I'm 👑 Mastermind: stakes ×1.3.",
         "Full Kelly says 2.3% of my fund. I play 1× Kelly, capped at 10%: 32.91 of my 854.82.",
+        "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "00b8c7596dd7b18c072df1738fde833d-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-03T13:00:59Z",
+      "league_key": "basketball_euroleague",
+      "league": "EuroLeague",
+      "sport": "Basketball",
+      "event_id": "00b8c7596dd7b18c072df1738fde833d",
+      "game": "Fenerbahce SK vs KK Crvena zvezda",
+      "home": "Fenerbahce SK",
+      "away": "KK Crvena zvezda",
+      "start": "2026-12-03T17:45:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "KK Crvena zvezda",
+      "point": null,
+      "pick": "KK Crvena zvezda",
+      "book": "Betfair",
+      "book_key": "betfair_ex_eu",
+      "odds": 3.75,
+      "eff_odds": 3.6125,
+      "fair_odds": 3.567,
+      "edge": 0.0127,
+      "stake": 6.88,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates KK Crvena zvezda at 28.0%. That makes the fair price 3.57.",
+        "Betfair pays 3.75 (3.61 after the exchange fee). That is +1.3% above fair. My bar is +1.0%.",
+        "My record on EuroLeague winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.5% of my fund. I play 1× Kelly, capped at 10%: 6.88 of my 836.90.",
         "The numbers don't lie. Betting it."
       ]
     },
@@ -13053,92 +13131,9 @@
         "I read 3 articles about New York Jets lately (nothing that changes much): “Miami Dolphins Discussion: Week 12 Game Vs NY Jets Predictions Edition”",
         "Scout stake: 2.52 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "5ea0e3ea5944b0ad5169f21c0787b331-shark-h2h",
-      "strategy": "shark",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "americanfootball_nfl",
-      "league": "NFL",
-      "sport": "American football",
-      "event_id": "5ea0e3ea5944b0ad5169f21c0787b331",
-      "game": "Miami Dolphins vs New York Jets",
-      "home": "Miami Dolphins",
-      "away": "New York Jets",
-      "start": "2026-11-29T18:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Miami Dolphins",
-      "point": null,
-      "pick": "Miami Dolphins",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 2.86,
-      "eff_odds": 2.8228,
-      "fair_odds": 2.757,
-      "edge": 0.024,
-      "stake": 5.06,
-      "status": "lost",
-      "closing_fair_odds": 3.57,
-      "clv": -0.2094,
-      "profit": -5.06,
-      "score": "Miami Dolphins 12 - 23 New York Jets",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Miami Dolphins at 36.3%. That makes the fair price 2.76.",
-        "Matchbook pays 2.86 (2.82 after the exchange fee). That is +2.4% above fair. My bar is +2.0%.",
-        "My record on NFL winner bets beats the market, so I'm pressing a little harder here.",
-        "Full Kelly says 1.3% of my fund. I play 0.6× Kelly, capped at 7%: 5.06 of my 492.02.",
-        "I read 11 articles about Miami Dolphins lately (nothing that changes much): “Why No. 6 Alabama is Ahead of No. 7 Miami Hurricanes in Latest College Football Playoff Rankings”",
-        "I read 4 articles about New York Jets lately (nothing that changes much): “Giants news: Playoff outlook, CB Greg Newsome placed on IR, more”",
-        "Blood in the water. Getting in before the market moves."
-      ]
-    },
-    {
-      "id": "60d0c074801985c1062795362a24200e-shark-spreads",
-      "strategy": "shark",
-      "placed_at": "2026-11-26T21:00:57Z",
-      "league_key": "americanfootball_nfl",
-      "league": "NFL",
-      "sport": "American football",
-      "event_id": "60d0c074801985c1062795362a24200e",
-      "game": "Houston Texans vs Baltimore Ravens",
-      "home": "Houston Texans",
-      "away": "Baltimore Ravens",
-      "start": "2026-11-29T18:00:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Baltimore Ravens",
-      "point": 6.5,
-      "pick": "Baltimore Ravens +6.5",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 2.07,
-      "eff_odds": 2.07,
-      "fair_odds": 2.026,
-      "edge": 0.0217,
-      "stake": 5.89,
-      "status": "won",
-      "closing_fair_odds": 1.96,
-      "clv": 0.0562,
-      "profit": 6.3,
-      "score": "Houston Texans 26 - 23 Baltimore Ravens",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Baltimore Ravens +6.5 at 49.4%. That makes the fair price 2.03.",
-        "Unibet (SE) pays 2.07. That is +2.2% above fair. My bar is +1.5%.",
-        "Full Kelly says 2.0% of my fund. I play 0.6× Kelly, capped at 7%: 5.89 of my 483.81.",
-        "I read 1 article about Houston Texans lately (nothing that changes much): “Jets Thanksgiving Game History”",
-        "I read 1 article about Baltimore Ravens lately (nothing that changes much): “Aaron Rodgers next team predictions: Patriots and Ravens are in the mix, but retirement the most likely option”",
-        "Blood in the water. Getting in before the market moves."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-02T21:30:56Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Cornell Big Red** (Winner) in LIU Sharks vs Cornell Big Red (College basketball (US)) at 2.06 on Unibet (NL), stake 29.01, edge +2.7%\n- The Quant ⚡ pounce: **Toronto Raptors** (Winner) in San Antonio Spurs vs Toronto Raptors (NBA) at 8.0 on LeoVegas (SE), stake 5.97, edge +12.6%"
-    },
     {
       "t": "2026-12-02T22:00:56Z",
       "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Florida Atlantic Owls** (Winner) in Florida Int'l Golden Panthers vs Florida Atlantic Owls (College basketball (US)) at 2.05 on BetOnline.ag, stake 3.33, edge +0.9%"
@@ -13254,6 +13249,10 @@
     {
       "t": "2026-12-03T12:01:02Z",
       "text": "Placed 6 practice bets:\n- The Lizard: **FC Dallas -0.5** (Spread) in FC Dallas vs St. Louis City SC (MLS (USA)) at 2.22 on GTbets, stake 27.14, edge +6.4%\n- The Lizard ⚡ pounce: **Preston North End** (Winner) in Burnley vs Preston North End (Championship (England 2)) at 5.3 on LeoVegas (SE), stake 5.14, edge +11.3%\n- The Lizard 🧭 scout: **Over 2.5** (Total) in FC Machida Zelvia vs Fagiano Okayama (J-League (Japan)) at 2.1 on Unibet (SE), stake 2.42, edge +0.6%\n- The Lizard 🎲 wild: **Borussia Monchengladbach** (Winner) in Bayer Leverkusen vs Borussia Monchengladbach (Bundesliga - Germany) at 10.5 on Unibet (NL), stake 1.21, edge +12.0%\n- The Lizard 🎲 wild: **Le Mans FC** (Winner) in Paris FC vs Le Mans FC (Ligue 1 (France)) at 7.5 on LeoVegas (SE), stake 1.21, edge +11.3%\n- The Lizard 🎲 wild: **Draw** (Winner) in VfL Wolfsburg vs 1. FC Magdeburg (2. Bundesliga) at 4.5 on Tipico, stake 1.21, edge +2.0%"
+    },
+    {
+      "t": "2026-12-03T13:00:59Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **KK Crvena zvezda** (Winner) in Fenerbahce SK vs KK Crvena zvezda (EuroLeague) at 3.75 on Betfair, stake 6.88, edge +1.3%\n- The Quant: **Saski Baskonia** (Winner) in Saski Baskonia vs Maccabi Tel Aviv (EuroLeague) at 2.1 on Betfair, stake 19.67, edge +1.5%"
     }
   ]
 }
