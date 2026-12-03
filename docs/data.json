@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T00:45:32Z",
+  "updated": "2026-12-03T01:00:58Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -12,7 +12,7 @@
       "lizard",
       "shark"
     ],
-    "grower": "lizard",
+    "grower": "quant",
     "talk": [
       {
         "who": "quant",
@@ -29,8 +29,8 @@
     ],
     "chars": {
       "lizard": {
-        "iq": 152,
-        "iq_gain": 4,
+        "iq": 151,
+        "iq_gain": 3,
         "streak": 1,
         "best_streak": 8,
         "achievements": [
@@ -152,7 +152,7 @@
             "pending": false
           }
         ],
-        "score": 246,
+        "score": 245,
         "trophies": [
           {
             "kind": "grower",
@@ -222,7 +222,7 @@
       "quant": {
         "iq": 162,
         "iq_gain": 4,
-        "streak": 0,
+        "streak": 1,
         "best_streak": 9,
         "achievements": [
           {
@@ -333,7 +333,7 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 69
+            "now": 70
           },
           {
             "text": "Beat the market on",
@@ -539,14 +539,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 153,
+          "measured": 154,
           "need": 0,
-          "clv": 0.0315,
+          "clv": 0.0314,
           "cautious": 0.0254,
-          "beat": 0.6797,
+          "beat": 0.6818,
           "challenges": 0.75,
           "traits": 3,
-          "score": 38.78
+          "score": 38.77
         },
         {
           "who": "shark",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 19008,
-  "last_scan": "2026-12-03@0",
+  "credits_left": 18997,
+  "last_scan": "2026-12-03@1",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -1664,47 +1664,47 @@
         "measured": 9
       },
       "reading": {
-        "week": 99,
+        "week": 93,
         "latest": [
           {
-            "t": "2026-12-02T20:13:38Z",
-            "title": "Another new Raspadori injury to worry Atalanta",
-            "link": "https://football-italia.net/another-new-raspadori-injury-to-worry-atalanta/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T19:14:57Z",
-            "title": "Ostigard released from hospital after Genoa defender has surgery",
-            "link": "https://football-italia.net/ostigard-released-hospital-genoa-surgery/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T16:19:18Z",
-            "title": "Napoli and Fiorentina fans banned for season, Roma and Torino until March 10",
-            "link": "https://football-italia.net/napoli-fiorentina-fans-banned-roma-torino/",
-            "source": "football-italia.net",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T16:17:21Z",
-            "title": "Parker unsure how long Bowen might be sidelined",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
+            "t": "2026-12-02T23:13:46Z",
+            "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
             "source": "feeds.bbci.co.uk",
             "tone": -1
           },
           {
-            "t": "2026-12-02T16:13:18Z",
-            "title": "Roma and Lazio prepare for crucial Derby della Capitale",
-            "link": "https://football-italia.net/roma-lazio-prepare-crucial-derby-capitale/",
-            "source": "football-italia.net",
+            "t": "2026-12-02T23:09:51Z",
+            "title": "Bournemouth's 11-game winning streak ends against Brighton",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
             "tone": 1
           },
           {
-            "t": "2026-12-02T15:24:23Z",
-            "title": "Leoni gets first Liverpool run-out in 14 months after nightmare injury lay-off",
-            "link": "https://football-italia.net/leoni-gets-first-liverpool-run-out-14-months/",
+            "t": "2026-12-02T22:46:46Z",
+            "title": "Iraola hails 'big moment' for match-winner Barcola",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-02T22:31:35Z",
+            "title": "McBurnie scores again as Hull come from behind to draw with Forest",
+            "link": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-02T22:31:27Z",
+            "title": "Man City end winless run with victory over Leeds",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo?at_medium=RSS&at_campaign=rss",
+            "source": "feeds.bbci.co.uk",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-02T20:13:38Z",
+            "title": "Another new Raspadori injury to worry Atalanta",
+            "link": "https://football-italia.net/another-new-raspadori-injury-to-worry-atalanta/",
             "source": "football-italia.net",
             "tone": -1
           }
@@ -1992,8 +1992,8 @@
         "max_bets_per_day": 999
       },
       "mind": {
-        "iq": 152,
-        "iq_week": 22,
+        "iq": 151,
+        "iq_week": 21,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -2113,7 +2113,7 @@
           },
           {
             "d": "2026-12-03",
-            "iq": 152
+            "iq": 151
           }
         ],
         "facts": [
@@ -2257,7 +2257,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
-          "detail": "+4.8% vs the market, beat it on 68% of 34 bets"
+          "detail": "+4.7% vs the market, beat it on 69% of 35 bets"
         },
         {
           "kind": "favour",
@@ -2272,7 +2272,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: College basketball (US) · winner",
-          "detail": "+3.8% vs the market, beat it on 71% of 99 bets"
+          "detail": "+3.8% vs the market, beat it on 71% of 100 bets"
         }
       ],
       "bets": 276,
@@ -2283,9 +2283,9 @@
       "profit": 165.85,
       "roi": 0.1071,
       "avg_edge": 0.0281,
-      "avg_clv": 0.0295,
-      "beat_close": 0.6245,
-      "clv_count": 237,
+      "avg_clv": 0.0294,
+      "beat_close": 0.6261,
+      "clv_count": 238,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -3271,9 +3271,9 @@
           "bets": 181,
           "profit": 172.71,
           "roi": 0.1467,
-          "avg_clv": 0.0293,
-          "beat_close": 0.6447,
-          "clv_count": 152
+          "avg_clv": 0.0292,
+          "beat_close": 0.6471,
+          "clv_count": 153
         },
         {
           "name": "EuroLeague",
@@ -3291,9 +3291,9 @@
           "bets": 226,
           "profit": 153.86,
           "roi": 0.1574,
-          "avg_clv": 0.0332,
-          "beat_close": 0.6452,
-          "clv_count": 217
+          "avg_clv": 0.0331,
+          "beat_close": 0.6468,
+          "clv_count": 218
         },
         {
           "name": "Spread",
@@ -3320,9 +3320,9 @@
           "bets": 276,
           "profit": 165.85,
           "roi": 0.1071,
-          "avg_clv": 0.0295,
-          "beat_close": 0.6245,
-          "clv_count": 237
+          "avg_clv": 0.0294,
+          "beat_close": 0.6261,
+          "clv_count": 238
         }
       ],
       "gut": {
@@ -3354,8 +3354,22 @@
         "measured": 4
       },
       "reading": {
-        "week": 89,
+        "week": 90,
         "latest": [
+          {
+            "t": "2026-12-02T22:53:54Z",
+            "title": "Steph Curry’s looming Warriors return ignites ‘10 out of 10’ feeling in locker room",
+            "link": "https://sports.yahoo.com/nba/articles/steph-curry-looming-warriors-return-225354192.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-02T22:48:34Z",
+            "title": "Pistons vs Grizzlies Discussion: Game Time, TV, Odds, and More",
+            "link": "https://sports.yahoo.com/nba/articles/pistons-vs-grizzlies-discussion-game-224834360.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-12-02T21:20:16Z",
             "title": "Jontay Porter opens up about gambling addiction after NBA lifetime ban in new &#39;60 Minutes&#39; interview: &#39;I was risking everything&#39;",
@@ -3383,41 +3397,18 @@
             "link": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-return-pacers-slow-start/",
             "source": "www.cbssports.com",
             "tone": -1
-          },
-          {
-            "t": "2026-12-02T14:00:00Z",
-            "title": "Pistons vs Grizzlies preview: Detroit will get after it regardless of the injury report",
-            "link": "https://sports.yahoo.com/nba/articles/pistons-vs-grizzlies-preview-detroit-140000530.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T13:18:14Z",
-            "title": "Warriors rookie Yaxel Lendeborg learning about NBA life without Steph Curry",
-            "link": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-03T00:01:00Z",
+        "t": "2026-12-03T01:00:58Z",
         "mood": "The lines are tight tonight. No edge, no bet.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 26,
+        "looked": 16,
         "placed": 0,
-        "wild_choice": "Saw Georgia Tech Yellow Jackets at 8.80. Tempting, but I passed. Not feeling it today.",
+        "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "New Orleans Pelicans vs Los Angeles Lakers",
-            "league": "NBA",
-            "pick": "New Orleans Pelicans +8.5",
-            "odds": 1.94,
-            "book": "Matchbook",
-            "edge": 0.0073,
-            "reason": "Only +0.73% edge. I need +1.0% before I move."
-          },
           {
             "game": "Anadolu Efes vs Valencia Basket",
             "league": "EuroLeague",
@@ -3437,13 +3428,22 @@
             "reason": "Only +0.06% edge. I need +1.0% before I move."
           },
           {
-            "game": "Phoenix Suns vs Sacramento Kings",
-            "league": "NBA",
-            "pick": "Under 221.5",
-            "odds": 1.98,
-            "book": "Matchbook",
-            "edge": -0.0021,
-            "reason": "I've learned to stay away from NBA total at these odds."
+            "game": "Fenerbahce SK vs KK Crvena zvezda",
+            "league": "EuroLeague",
+            "pick": "Fenerbahce SK",
+            "odds": 1.38,
+            "book": "Winamax (DE)",
+            "edge": -0.0032,
+            "reason": "Odds 1.38 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Virtus Segafredo Bologna vs KK Partizan NIS",
+            "league": "EuroLeague",
+            "pick": "Virtus Segafredo Bologna",
+            "odds": 1.78,
+            "book": "LeoVegas (SE)",
+            "edge": -0.0076,
+            "reason": "I've learned to stay away from EuroLeague winner at these odds."
           }
         ]
       },
@@ -3453,9 +3453,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 153,
-        "clv": 0.0315,
-        "beat": 0.6797,
+        "measured": 154,
+        "clv": 0.0314,
+        "beat": 0.6818,
         "cold": false
       },
       "explorer": {
@@ -3759,14 +3759,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 6736,
+            "n": 6758,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2306,
+            "n": 2314,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -3780,7 +3780,7 @@
           },
           {
             "conf": "solid",
-            "n": 606,
+            "n": 636,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
@@ -3794,10 +3794,10 @@
           },
           {
             "conf": "solid",
-            "n": 172,
+            "n": 173,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 65% of the time.",
-            "detail": "172 bets measured"
+            "detail": "173 bets measured"
           },
           {
             "conf": "solid",
@@ -4641,49 +4641,49 @@
         "measured": 6
       },
       "reading": {
-        "week": 412,
+        "week": 417,
         "latest": [
           {
-            "t": "2026-12-02T21:40:38Z",
-            "title": "Kirk Ferentz, who has Iowa on brink of CFP, plans on returning in 2027: &#39;Unless I get hit by a bus or a train&#39;",
-            "link": "https://sports.yahoo.com/college-football/article/kirk-ferentz-who-has-iowa-on-brink-of-cfp-plans-on-returning-in-2027-unless-i-get-hit-by-a-bus-or-a-train-214038066.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-12-02T21:33:23Z",
-            "title": "Tyrone Tracy practices; Cam Skattebo, Malik Nabers, Abdul Carter don’t",
-            "link": "https://sports.yahoo.com/nfl/articles/tyrone-tracy-practices-cam-skattebo-213323097.html",
+            "t": "2026-12-03T00:07:44Z",
+            "title": "Chargers work out former Pro Bowl running back in failed recycle project",
+            "link": "https://sports.yahoo.com/nfl/articles/chargers-former-pro-bowl-running-000744180.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-12-02T21:17:17Z",
-            "title": "Packers open practice window for Jonathan Ford",
-            "link": "https://sports.yahoo.com/nfl/articles/packers-open-practice-window-jonathan-211717828.html",
+            "t": "2026-12-02T23:57:20Z",
+            "title": "Broncos designate RB RJ Harvey to return from the IR and officially waive RB JK Dobbins",
+            "link": "https://sports.yahoo.com/nfl/articles/broncos-designate-rb-rj-harvey-235720669.html",
             "source": "sports.yahoo.com",
             "tone": 1
           },
           {
-            "t": "2026-12-02T21:12:04Z",
-            "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
-            "link": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/",
-            "source": "www.cbssports.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T21:11:37Z",
-            "title": "Lions, Falcons Week 13 injury report: Several starters ‘trending the right way’",
-            "link": "https://sports.yahoo.com/nfl/articles/lions-falcons-week-13-injury-211137511.html",
+            "t": "2026-12-02T23:45:00Z",
+            "title": "Chiefs make 2 roster moves on Wednesday",
+            "link": "https://sports.yahoo.com/nfl/articles/chiefs-2-roster-moves-wednesday-234500075.html",
             "source": "sports.yahoo.com",
             "tone": -1
           },
           {
-            "t": "2026-12-02T21:05:01Z",
-            "title": "Early National Signing Day: Oklahoma Sooners Football 2027 Recruiting Class",
-            "link": "https://sports.yahoo.com/college-football/articles/early-national-signing-day-oklahoma-210501069.html",
+            "t": "2026-12-02T23:32:49Z",
+            "title": "Justin Herbert returns to practice as a limited participant",
+            "link": "https://sports.yahoo.com/nfl/articles/justin-herbert-returns-practice-limited-233249733.html",
             "source": "sports.yahoo.com",
             "tone": 1
+          },
+          {
+            "t": "2026-12-02T23:19:59Z",
+            "title": "Broncos vs. Dolphins practice participation report: Wednesday",
+            "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-dolphins-practice-participation-231959955.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-02T23:11:25Z",
+            "title": "Bengals vs. Browns Injury Report: Joe Burrow limited; Dalton Risner returns; Tee Higgins DNP",
+            "link": "https://sports.yahoo.com/nfl/articles/bengals-vs-browns-injury-report-231125730.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
           }
         ]
       },
@@ -6998,8 +6998,8 @@
       "edge": 0.0358,
       "stake": 10.5,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.854,
+      "clv": 0.0172,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
