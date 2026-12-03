@@ -1613,6 +1613,18 @@ def scan(api, bets, state, now, notes):
     place_scout_bets(bets, scout_pool, placed, now, today)
     place_gut_bets(bets, gut_pool, placed, now, today)
     wild_choices = place_wild_bets(bets, wild_pool, placed, now, today)
+    # Real money: each pick carries its stake as a share of the practice fund (so the app can scale it to the real
+    # fund) and the lowest odds worth taking at the real bookmaker.
+    for b in placed:
+        fund_now = max(1.0, fund_of(bets, b["strategy"]))
+        b["stake_frac"] = round(b["stake"] / fund_now, 5)
+        if b.get("wild"):
+            need = 0.0
+        elif b.get("gut"):
+            need = CONFIG["gut"]["min_edge"]
+        else:
+            need = P(b["strategy"], "min_edge")
+        b["min_odds_real"] = round(b["fair_odds"] * (1 + need), 2)
     for b in placed:  # what the character read about these teams goes into its reasoning
         extra = news_thought(news, b, now)
         if extra:
@@ -1644,6 +1656,14 @@ def scan(api, bets, state, now, notes):
                            "scouts": sum(1 for b in mine if b.get("scout")),
                            "passed": [{k: m[k] for k in ("game", "league", "pick", "odds", "book", "edge", "reason")} for m in top]}
     if placed:
+        real = CONFIG.get("real_money", {})
+        if real.get("bookmaker"):
+            tips = [b for b in placed if parse(b["start"]) > now]
+            if tips:
+                notes.append(f"💶 Bet now at {real['bookmaker']} ({len(tips)} pick{'s' if len(tips) != 1 else ''}, open the app for stakes):\n" + "\n".join(
+                    f"- **{b['pick']}** ({b['market_name']}) in {b['game']}, take it at {b['min_odds_real']:.2f} or higher"
+                    f"{' (💭 gut)' if b.get('gut') else ' (🎲 wild)' if b.get('wild') else ' (⚡ pounce)' if b.get('pounce') else ''}"
+                    for b in tips))
         lines = [f"- {CONFIG['strategies'][b['strategy']]['name']}{' 💭 gut' if b.get('gut') else ''}{' 🎲 wild' if b.get('wild') else ''}{' 🧭 scout' if b.get('scout') else ''}{' ⚡ pounce' if b.get('pounce') else ''}: **{b['pick']}** ({b['market_name']}) in {b['game']} "
                  f"({b['league']}) at {b['odds']} on {b['book']}, stake {b['stake']:.2f}, edge +{b['edge']*100:.1f}%"
                  for b in placed]
@@ -1869,6 +1889,7 @@ def write_dashboard(bets, state, now, notes, arena=None):
         "updated": iso(now),
         "start_fund": CONFIG["start_fund"],
         "order": list(CONFIG["strategies"]),
+        "real_money": CONFIG.get("real_money"),
         "arena": arena,
         "credits_left": state.get("credits_left"),
         "last_scan": state.get("last_scan"),

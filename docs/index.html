@@ -165,6 +165,9 @@
   .pouncechip { background: rgba(201,162,39,.2) !important; color: #b08a12 !important; margin-left: 4px; }
   .scoutchip { background: rgba(31,157,85,.16) !important; color: var(--good) !important; margin-left: 4px; }
   .race { border-top: 4px solid #c9a227; }
+  .real { border-top: 4px solid var(--good); }
+  .rbtn { font: inherit; font-size: 13px; font-weight: 700; border: 0; border-radius: 10px; padding: 6px 12px; cursor: pointer; background: var(--good); color: #fff; display: inline-block; }
+  .rbtn.ghost { background: transparent; color: var(--ink-2); border: 1px solid var(--line); font-weight: 500; }
   .race-top { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
   .challenge { border-top: 4px solid var(--pc); }
   .ch-main { display: flex; gap: 14px; align-items: flex-start; }
@@ -309,6 +312,8 @@ function render() {
   const winRate = s.won + s.lost ? Math.round(s.won / (s.won + s.lost) * 100) : null;
 
   document.getElementById('app').innerHTML = `
+  ${realCard()}
+
   ${raceCard()}
 
   ${arenaCard()}
@@ -632,6 +637,93 @@ function knowledgeCard(s) {
 }
 
 // ---------- competition ----------
+// ---------- real money ----------
+// The bookmaker can't be bet on by a program, so the app shows each pick with the lowest odds worth taking and a
+// stake scaled to the real fund. The real bet log lives in this browser (localStorage), with a backup download.
+const RLOG = 'real_log_v1';
+function realLog() { try { return JSON.parse(localStorage.getItem(RLOG)) || []; } catch (e) { return []; } }
+function saveRealLog(l) { try { localStorage.setItem(RLOG, JSON.stringify(l)); } catch (e) {} }
+function realState() {
+  const rm = data.real_money || {};
+  const log = realLog();
+  const byId = Object.fromEntries(data.bets.map(b => [b.id, b]));
+  let changed = false;
+  for (const e of log) {  // fill in results from the bot's data
+    const b = byId[e.id];
+    if (!e.skipped && e.status === 'open' && b && b.status !== 'open') {
+      e.status = b.status;
+      e.profit = b.status === 'won' ? +(e.stake * (e.odds - 1)).toFixed(2) : b.status === 'lost' ? -e.stake : 0;
+      changed = true;
+    }
+  }
+  if (changed) saveRealLog(log);
+  const placed = log.filter(e => !e.skipped);
+  const profit = placed.reduce((s, e) => s + (e.profit || 0), 0);
+  return { rm, log, placed, profit, fund: (rm.fund || 400) + profit };
+}
+function realCard() {
+  const st = realState(), rm = st.rm;
+  if (!rm.bookmaker) return '';
+  const cur = rm.currency || '€', now = Date.now();
+  const done = new Set(st.log.map(e => e.id));
+  const who = rm.strategy || current;
+  const tips = data.bets.filter(b => b.strategy === who && b.status === 'open' && b.stake_frac && +new Date(b.start) > now && !done.has(b.id))
+    .sort((a, b) => a.start.localeCompare(b.start));
+  const stakeFor = b => Math.max(0.1, Math.round(b.stake_frac * st.fund * 10) / 10);
+  const settled = st.placed.filter(e => e.status && e.status !== 'open');
+  const staked = settled.reduce((s, e) => s + e.stake, 0);
+  const kind = b => b.gut ? ' 💭' : b.wild ? ' 🎲' : b.pounce ? ' ⚡' : '';
+  const starts = new Date((rm.start || '2026-12-05') + 'T00:00:00');
+  return `<section class="card real"><h2>💶 Real money · ${esc(rm.bookmaker)}</h2>
+    <div class="race-top"><div><div class="iqnum num">${money(st.fund)} ${esc(cur)}</div>
+      <div class="sub">started with ${money(rm.fund)} ${esc(cur)} · <span class="${st.profit > 0 ? 'pos' : st.profit < 0 ? 'neg' : ''}">${signed(st.profit)} ${esc(cur)}</span>${staked ? ` · ${pct(st.profit / staked)} on stakes` : ''}</div></div>
+      <p class="sub" style="margin:0;max-width:420px">${now < +starts ? `Starts ${starts.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. ` : ''}Bet only if ${esc(rm.bookmaker)} pays at least the minimum odds. Stakes are The Quant's own boldness, scaled to your real fund.</p></div>
+    <h2 style="margin-top:14px">Bet now (${tips.length})</h2>
+    ${tips.length ? `<div class="matches">${tips.slice(0, 25).map(b => `<div class="match"><div>
+        <div class="teams">${esc(b.home)} <span class="sub">vs</span> ${esc(b.away)}</div>
+        <div class="pick">${esc(b.pick)}${kind(b)} <span class="sub">${esc(b.market_name)}</span></div>
+        <div class="meta">${esc(b.league)} · ${day(b.start)} · ${rel(b.start)}</div>
+        <div class="meta">Take it at <b>${Number(b.min_odds_real).toFixed(2)} or higher</b> · our price ${Number(b.odds).toFixed(2)} elsewhere</div>
+        <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="rbtn" data-rplace="${esc(b.id)}">✅ Placed</button><button type="button" class="rbtn ghost" data-rskip="${esc(b.id)}">Skip</button></div>
+      </div><div class="side"><div class="big num">${money(stakeFor(b))} ${esc(cur)}</div><div class="meta">stake</div></div></div>`).join('')}</div>`
+      : '<div class="empty">No picks waiting right now. New ones arrive with each scan (and by email).</div>'}
+    <details class="help" style="margin-top:12px"><summary>My real bets (${st.placed.length})</summary>
+      ${st.placed.length ? `<div class="matches" style="margin-top:10px">${st.placed.slice().reverse().slice(0, 40).map(e => `<div class="match"><div>
+          <div class="teams">${esc(e.game)}</div><div class="pick">${esc(e.pick)} <span class="odds num">${Number(e.odds).toFixed(2)}</span></div>
+          <div class="meta">${day(e.start)}</div></div><div class="side">${e.status === 'open' ? `<div class="big num">${money(e.stake)} ${esc(cur)}</div><div class="meta">waiting</div>`
+            : `<span class="chip c-${e.status}">${e.status === 'won' ? '✓ Won' : e.status === 'lost' ? '✕ Lost' : 'Void'}</span><div class="big num ${e.profit > 0 ? 'pos' : e.profit < 0 ? 'neg' : ''}">${signed(e.profit)}</div>`}</div></div>`).join('')}</div>`
+        : '<div class="sub" style="margin-top:8px">Nothing placed yet.</div>'}
+      <div style="margin-top:10px;display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="rbtn ghost" data-rbackup>⬇️ Download backup</button><label class="rbtn ghost" style="cursor:pointer">⬆️ Restore backup<input type="file" accept="application/json" data-rrestore hidden></label></div>
+      <p class="sub">Your real bet log is saved on this device only. Download a backup now and then.</p>
+    </details>
+  </section>`;
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.rplace || t.dataset.rskip) {
+    const id = t.dataset.rplace || t.dataset.rskip, b = data.bets.find(x => x.id === id); if (!b) return;
+    const log = realLog();
+    if (t.dataset.rskip) { log.push({ id, skipped: true, t: new Date().toISOString() }); saveRealLog(log); render(); return; }
+    const st = realState();
+    const odds = parseFloat((prompt(`Odds you got at ${st.rm.bookmaker} for ${b.pick}?`, Number(b.min_odds_real).toFixed(2)) || '').replace(',', '.'));
+    if (!(odds > 1)) return;
+    const stake = parseFloat((prompt('Stake you placed?', Math.max(0.1, Math.round(b.stake_frac * st.fund * 10) / 10)) || '').replace(',', '.'));
+    if (!(stake > 0)) return;
+    log.push({ id, pick: b.pick, game: b.game, start: b.start, odds, stake, status: 'open', profit: 0, t: new Date().toISOString() });
+    saveRealLog(log); render(); return;
+  }
+  if ('rbackup' in t.dataset) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(realLog(), null, 2)], { type: 'application/json' }));
+    a.download = `edge-bot-real-bets-${new Date().toISOString().slice(0, 10)}.json`; a.click();
+  }
+});
+document.addEventListener('change', e => {
+  if (!e.target.matches('[data-rrestore]')) return;
+  const f = e.target.files[0]; if (!f) return;
+  f.text().then(txt => { try { const l = JSON.parse(txt); if (Array.isArray(l) && confirm(`Replace the real bet log on this device with ${l.length} entries from the backup?`)) { saveRealLog(l); render(); } } catch (err) { alert('That file is not an Edge Bot backup.'); } });
+});
+
 function raceCard() {
   const r = data.arena && data.arena.race;
   if (!r || order().length < 2) return '';
