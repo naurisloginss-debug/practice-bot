@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:45:32Z",
+  "updated": "2026-12-03T02:01:05Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18993,
-  "last_scan": "2026-12-03@1",
+  "credits_left": 18974,
+  "last_scan": "2026-12-03@2",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -2204,7 +2204,7 @@
         ],
         "rules": 0,
         "studied": 523,
-        "resolved": 402
+        "resolved": 404
       }
     },
     "quant": {
@@ -2237,7 +2237,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 665.85,
+      "fund": 711.44,
       "lessons": [
         {
           "kind": "avoid",
@@ -2276,12 +2276,12 @@
         }
       ],
       "bets": 276,
-      "open": 35,
-      "won": 95,
+      "open": 34,
+      "won": 96,
       "lost": 146,
-      "staked": 1548.85,
-      "profit": 165.85,
-      "roi": 0.1071,
+      "staked": 1570.56,
+      "profit": 211.44,
+      "roi": 0.1346,
       "avg_edge": 0.0281,
       "avg_clv": 0.03,
       "beat_close": 0.6322,
@@ -3254,6 +3254,10 @@
         {
           "t": "2026-12-02T09:30:48Z",
           "fund": 665.85
+        },
+        {
+          "t": "2026-12-03T02:01:05Z",
+          "fund": 711.44
         }
       ],
       "by_league": [
@@ -3269,8 +3273,8 @@
         {
           "name": "College basketball (US)",
           "bets": 181,
-          "profit": 172.71,
-          "roi": 0.1467,
+          "profit": 218.3,
+          "roi": 0.1821,
           "avg_clv": 0.0295,
           "beat_close": 0.6538,
           "clv_count": 156
@@ -3289,8 +3293,8 @@
         {
           "name": "Winner",
           "bets": 226,
-          "profit": 153.86,
-          "roi": 0.1574,
+          "profit": 199.45,
+          "roi": 0.1996,
           "avg_clv": 0.0336,
           "beat_close": 0.6532,
           "clv_count": 222
@@ -3318,8 +3322,8 @@
         {
           "name": "Basketball",
           "bets": 276,
-          "profit": 165.85,
-          "roi": 0.1071,
+          "profit": 211.44,
+          "roi": 0.1346,
           "avg_clv": 0.03,
           "beat_close": 0.6322,
           "clv_count": 242
@@ -3401,10 +3405,10 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T01:00:58Z",
+        "t": "2026-12-03T02:01:05Z",
         "mood": "The lines are tight tonight. No edge, no bet.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
-        "looked": 16,
+        "looked": 9,
         "placed": 0,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
@@ -3599,7 +3603,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0282,
+          "off": 0.0284,
           "bets": 24
         },
         {
@@ -3609,9 +3613,9 @@
           "effect": "Looks a day further ahead.",
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
-          "on": 0.0539,
+          "on": 0.0541,
           "off": 0.0222,
-          "bets": 36
+          "bets": 37
         },
         {
           "id": "new_ground",
@@ -3621,7 +3625,7 @@
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
           "on": 0.05,
-          "off": 0.0242,
+          "off": 0.0244,
           "bets": 31
         }
       ],
@@ -3759,28 +3763,28 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 6758,
+            "n": 6760,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2314,
+            "n": 2316,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 949,
+            "n": 966,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 949 games"
+            "detail": "48% happened, 50% priced, 966 games"
           },
           {
             "conf": "solid",
-            "n": 636,
+            "n": 668,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
@@ -3816,7 +3820,7 @@
         ],
         "rules": 0,
         "studied": 1270,
-        "resolved": 1191
+        "resolved": 1208
       }
     },
     "shark": {
@@ -3866,14 +3870,14 @@
           "detail": "+2.3% vs the market, beat it on 65% of 49 bets"
         }
       ],
-      "bets": 191,
-      "open": 25,
+      "bets": 192,
+      "open": 26,
       "won": 54,
       "lost": 111,
       "staked": 566.71,
       "profit": -72.92,
       "roi": -0.1287,
-      "avg_edge": 0.0299,
+      "avg_edge": 0.0298,
       "avg_clv": 0.0217,
       "beat_close": 0.5874,
       "clv_count": 143,
@@ -4564,7 +4568,7 @@
         },
         {
           "name": "College football (US)",
-          "bets": 121,
+          "bets": 122,
           "profit": -82.39,
           "roi": -0.2249,
           "avg_clv": 0.0189,
@@ -4584,7 +4588,7 @@
         },
         {
           "name": "Spread",
-          "bets": 33,
+          "bets": 34,
           "profit": -1.67,
           "roi": -0.0143,
           "avg_clv": 0.0073,
@@ -4604,7 +4608,7 @@
       "by_sport": [
         {
           "name": "American football",
-          "bets": 191,
+          "bets": 192,
           "profit": -72.92,
           "roi": -0.1287,
           "avg_clv": 0.0217,
@@ -4688,11 +4692,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T00:01:00Z",
-        "mood": "The market's sharp this week. Circling, not biting.",
+        "t": "2026-12-03T02:01:05Z",
+        "mood": "Blood in the water. Getting in before the market moves.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 24,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
@@ -4715,22 +4719,22 @@
             "reason": "Only +0.92% edge. I need +1.0% before I move."
           },
           {
-            "game": "Los Angeles Rams vs Kansas City Chiefs",
+            "game": "Pittsburgh Steelers vs Houston Texans",
             "league": "NFL",
-            "pick": "Los Angeles Rams +2.5",
-            "odds": 1.91,
-            "book": "Marathon Bet",
-            "edge": 0.0016,
-            "reason": "Only +0.16% edge. I need +1.0% before I move."
+            "pick": "Under 39",
+            "odds": 1.92,
+            "book": "Coolbet",
+            "edge": 0.0045,
+            "reason": "Only +0.45% edge. I need +1.0% before I move."
           },
           {
-            "game": "Chicago Bears vs Jacksonville Jaguars",
+            "game": "New Orleans Saints vs Green Bay Packers",
             "league": "NFL",
-            "pick": "Chicago Bears",
-            "odds": 1.67,
-            "book": "Matchbook",
-            "edge": -0.0003,
-            "reason": "I've learned to stay away from NFL winner at these odds."
+            "pick": "New Orleans Saints +6.5",
+            "odds": 1.91,
+            "book": "888sport",
+            "edge": 0.004,
+            "reason": "Only +0.40% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -5088,14 +5092,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2160,
+            "n": 2188,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2136,
+            "n": 2154,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -5892,6 +5896,46 @@
         "I read 10 articles about Indiana Hoosiers lately (bad news for them): “Indiana football coach Curt Cignetti on Big Ten getting one CFP bid: &#39;It&#39;s kind of funny&#39;”",
         "I read 16 articles about UCLA Bruins lately (bad news for them): “Indiana football coach Curt Cignetti on Big Ten getting one CFP bid: &#39;It&#39;s kind of funny&#39;”",
         "My choice, tiny stake: 1.09 (0.25% of my fund). Kept out of my serious record."
+      ]
+    },
+    {
+      "id": "95fd102b4a525d900e4ef4991a705bba-shark-spreads",
+      "strategy": "shark",
+      "placed_at": "2026-12-03T02:01:05Z",
+      "league_key": "americanfootball_ncaaf",
+      "league": "College football (US)",
+      "sport": "American football",
+      "event_id": "95fd102b4a525d900e4ef4991a705bba",
+      "game": "Indiana Hoosiers vs UCLA Bruins",
+      "home": "Indiana Hoosiers",
+      "away": "UCLA Bruins",
+      "start": "2026-12-06T01:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "UCLA Bruins",
+      "point": 14.0,
+      "pick": "UCLA Bruins +14",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 1.97,
+      "eff_odds": 1.97,
+      "fair_odds": 1.949,
+      "edge": 0.0105,
+      "stake": 5.33,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates UCLA Bruins +14 at 51.3%. That makes the fair price 1.95.",
+        "Unibet (NL) pays 1.97. That is +1.1% above fair. My bar is +1.0%.",
+        "I'm ⚡ Sharp: stakes ×1.15.",
+        "Full Kelly says 1.1% of my fund. I play 1× Kelly, capped at 10%: 5.33 of my 427.08.",
+        "I read 3 articles about Indiana Hoosiers lately (nothing that changes much): “Syracuse Keeps 4-Star RB Recruit Home Despite Ohio State, Indiana Offers”",
+        "I read 4 articles about UCLA Bruins lately (bad news for them): “Who has UCLA football landed on the 2026 early national signing day?”",
+        "Blood in the water. Getting in before the market moves."
       ]
     },
     {
@@ -8476,12 +8520,12 @@
       "fair_odds": 2.979,
       "edge": 0.0405,
       "stake": 21.71,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": null,
       "clv": null,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 45.59,
+      "score": "New Hampshire Wildcats 55 - 48 Harvard Crimson",
+      "settled_at": "2026-12-03T02:01:05Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates New Hampshire Wildcats at 33.6%. That makes the fair price 2.98.",
         "Unibet (SE) pays 3.10. That is +4.0% above fair. My bar is +1.0%.",
@@ -12888,57 +12932,9 @@
         "I read 21 articles about Texas State Bobcats lately (bad news for them): “TCU Injury Report: Horned Frogs Face Texas Tech in Thanksgiving Battle”",
         "A hunch gets a small stake: 2.46 (0.5% of my fund). My gut is trusted 69% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "3ed1c65f3b2b8392d0ca7c806c559898-shark-h2h",
-      "strategy": "shark",
-      "placed_at": "2026-11-27T17:01:06Z",
-      "league_key": "americanfootball_ncaaf",
-      "league": "College football (US)",
-      "sport": "American football",
-      "event_id": "3ed1c65f3b2b8392d0ca7c806c559898",
-      "game": "Houston Cougars vs Baylor Bears",
-      "home": "Houston Cougars",
-      "away": "Baylor Bears",
-      "start": "2026-11-29T02:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Baylor Bears",
-      "point": null,
-      "pick": "Baylor Bears",
-      "book": "Everygame",
-      "book_key": "everygame",
-      "odds": 2.65,
-      "eff_odds": 2.65,
-      "fair_odds": 2.56,
-      "edge": 0.0353,
-      "stake": 8.32,
-      "status": "lost",
-      "closing_fair_odds": 2.491,
-      "clv": 0.0639,
-      "profit": -8.32,
-      "score": "Houston Cougars 30 - 27 Baylor Bears",
-      "settled_at": "2026-11-29T08:15:34Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Baylor Bears at 39.1%. That makes the fair price 2.56.",
-        "Everygame pays 2.65. That is +3.5% above fair. My bar is +2.0%.",
-        "My record on College football (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "Full Kelly says 2.1% of my fund. I play 0.6× Kelly, capped at 7%: 8.32 of my 499.27.",
-        "I read 2 articles about Houston Cougars lately (bad news for them): “Week 13 college football upset watch includes Baylor, Nebraska, UCLA top rivalry picks”",
-        "I read 23 articles about Baylor Bears lately (nothing that changes much): “Do you feel better, worse about Detroit Lions after loss to Bears?”",
-        "Blood in the water. Getting in before the market moves."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-02T04:15:34Z",
-      "text": "Results:\n- Lost -8.67: Leicester City (Winner) in Cambridge United vs Leicester City (Cambridge United 3 - 0 Leicester City)"
-    },
-    {
-      "t": "2026-12-02T05:01:05Z",
-      "text": "Placed 6 practice bets:\n- The Lizard: **Under 2.5** (Total) in Atletico Paranaense vs Sao Paulo (Brasileirão (Brazil)) at 2.05 on Unibet (SE), stake 11.54, edge +2.5%\n- The Shark: **Atlanta Falcons** (Winner) in Atlanta Falcons vs Detroit Lions (NFL) at 3.35 on Marathon Bet, stake 11.85, edge +5.7%\n- The Shark: **San Diego State Aztecs +17** (Spread) in Boise State Broncos vs San Diego State Aztecs (College football (US)) at 1.97 on Unibet (NL), stake 5.33, edge +1.1%\n- The Lizard 🧭 scout: **Under 3** (Total) in Hannover 96 vs Hertha Berlin (2. Bundesliga) at 2.06 on BetOnline.ag, stake 2.13, edge +1.1%\n- The Lizard 🧭 scout: **Augsburg** (Winner) in Augsburg vs 1. FC Köln (Bundesliga - Germany) at 2.15 on GTbets, stake 2.13, edge +1.3%\n- The Lizard 🧭 scout: **Under 4** (Total) in Flamengo vs Chapecoense (Brasileirão (Brazil)) at 2.07 on BetAnything, stake 2.13, edge +1.9%"
-    },
     {
       "t": "2026-12-02T06:00:56Z",
       "text": "Placed 4 practice bets:\n- The Quant: **Valparaiso Beacons** (Winner) in UIC Flames vs Valparaiso Beacons (College basketball (US)) at 2.65 on BetOnline.ag, stake 6.87, edge +1.3%\n- The Quant 💭 gut: **Massachusetts Minutemen** (Winner) in Eastern Michigan Eagles vs Massachusetts Minutemen (College basketball (US)) at 2.2 on 888sport, stake 2.54, edge +0.9%\n- The Quant 🎲 wild: **Stanford Cardinal** (Winner) in Texas A&M Aggies vs Stanford Cardinal (College basketball (US)) at 6.5 on GTbets, stake 1.27, edge +0.7%\n- The Quant 🎲 wild: **Brooklyn Nets** (Winner) in Oklahoma City Thunder vs Brooklyn Nets (NBA) at 5.75 on GTbets, stake 1.27, edge +-0.7%"
@@ -13050,6 +13046,14 @@
     {
       "t": "2026-12-03T00:30:45Z",
       "text": "🧬 🦎 The Lizard made Precision day part of its character: 🎯 Precise. Over 2026-11-30 its bets beat the market by +0.9%. Never bets a serious edge below 1%."
+    },
+    {
+      "t": "2026-12-03T02:01:05Z",
+      "text": "Placed 1 practice bet:\n- The Shark: **UCLA Bruins +14** (Spread) in Indiana Hoosiers vs UCLA Bruins (College football (US)) at 1.97 on Unibet (NL), stake 5.33, edge +1.1%"
+    },
+    {
+      "t": "2026-12-03T02:01:05Z",
+      "text": "Results:\n- Won +45.59: New Hampshire Wildcats (Winner) in New Hampshire Wildcats vs Harvard Crimson (New Hampshire Wildcats 55 - 48 Harvard Crimson)"
     }
   ]
 }
