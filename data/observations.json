@@ -32232,7 +32232,10 @@
       "point": 2.75,
       "over": 0.5156
     },
-    "result": null
+    "result": [
+      3.0,
+      1.0
+    ]
   },
   "4bd283b56c39833be76560b01ffa13a4": {
     "league": "basketball_nba",
@@ -32831,7 +32834,10 @@
       "point": 3.0,
       "over": 0.4727
     },
-    "result": null
+    "result": [
+      1.0,
+      0.0
+    ]
   },
   "1e8c2a27e68b2f6a13c4c4e835db0c96": {
     "league": "basketball_ncaab",
@@ -38538,6 +38544,22 @@
     "tot": {
       "point": 224.5,
       "over": 0.491
+    },
+    "result": null
+  },
+  "347e24149335b30b21e64e3e81d3a23e": {
+    "league": "soccer_usa_mls",
+    "start": "2026-12-06T23:30:00Z",
+    "home": "Vancouver Whitecaps FC",
+    "away": "San Jose Earthquakes",
+    "h2h": {
+      "away": 0.1423,
+      "home": 0.6857,
+      "draw": 0.172
+    },
+    "tot": {
+      "point": 3.5,
+      "over": 0.4883
     },
     "result": null
   }
