@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:45:35Z",
+  "updated": "2026-12-03T19:54:02Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -12,6 +12,13 @@
     "boldness": "same as practice",
     "strategy": "quant"
   },
+  "treats": [
+    {
+      "date": "2026-12-03",
+      "gift": "🏀 Player props",
+      "thanks": "Partner gave me player props, where bookmakers are weakest. New hunting ground. I won't waste it."
+    }
+  ],
   "arena": {
     "ranking": [
       "quant"
@@ -223,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18494,
+  "credits_left": 18482,
   "last_scan": "2026-12-03@19",
   "strategies": {
     "quant": {
@@ -294,8 +301,8 @@
           "detail": "+3.8% vs the market, beat it on 72% of 102 bets"
         }
       ],
-      "bets": 297,
-      "open": 21,
+      "bets": 298,
+      "open": 22,
       "won": 110,
       "lost": 166,
       "staked": 1894.46,
@@ -1418,7 +1425,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 81,
+          "bets": 82,
           "profit": 54.37,
           "roi": 0.1421,
           "avg_clv": 0.0361,
@@ -1471,12 +1478,21 @@
           "avg_clv": -0.0274,
           "beat_close": 0.1818,
           "clv_count": 11
+        },
+        {
+          "name": "Player assists",
+          "bets": 1,
+          "profit": 0,
+          "roi": null,
+          "avg_clv": null,
+          "beat_close": null,
+          "clv_count": 0
         }
       ],
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 297,
+          "bets": 298,
           "profit": 336.9,
           "roi": 0.1778,
           "avg_clv": 0.0306,
@@ -2332,6 +2348,46 @@
         "I read 1 article about Chicago Bulls lately (nothing that changes much): “Knicks Bulletin: ‘Do we wanna try to outscore everybody or do we wanna defend’”",
         "I read 2 articles about Cleveland Cavaliers lately (nothing that changes much): “NBA Bracketology: Projecting the full 20-team postseason field as the Thunder, Cavaliers look lost”",
         "The numbers don't lie. Betting it."
+      ]
+    },
+    {
+      "id": "3501807d08043d51846c1b0560635af4-quant-player_assists-Jalen Smith-1.5",
+      "strategy": "quant",
+      "placed_at": "2026-12-03T19:54:02Z",
+      "prop": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "3501807d08043d51846c1b0560635af4",
+      "game": "Chicago Bulls vs Cleveland Cavaliers",
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers",
+      "start": "2026-12-04T01:10:00Z",
+      "market": "player_assists",
+      "market_name": "Player assists",
+      "name": "Under",
+      "player": "Jalen Smith",
+      "point": 1.5,
+      "pick": "Jalen Smith Under 1.5 ast",
+      "book": "Bovada",
+      "book_key": "bovada",
+      "odds": 2.7,
+      "eff_odds": 2.7,
+      "fair_odds": 2.581,
+      "edge": 0.0459,
+      "stake": 29.39,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "stake_frac": 0.03512,
+      "min_odds_real": 2.63,
+      "thoughts": [
+        "4 bookmakers price Jalen Smith under 1.5 ast. With their margins removed, they agree on 38.7%: fair price 2.58.",
+        "Bovada pays 2.70. That's +4.6% above the consensus. Props are where bookmakers are weakest.",
+        "Stake 29.39. The numbers say yes. Partner, this one's worth it."
       ]
     },
     {
@@ -9777,50 +9833,9 @@
         "Full Kelly says 1.7% of my fund. I play 0.6× Kelly, capped at 7%: 4.62 of my 466.19.",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "193030f0c2c0c4a26223daa93d916bff-quant-spreads-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-23T01:00:53Z",
-      "scout": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "193030f0c2c0c4a26223daa93d916bff",
-      "game": "UC San Diego Tritons vs Seattle Redhawks",
-      "home": "UC San Diego Tritons",
-      "away": "Seattle Redhawks",
-      "start": "2026-11-23T02:30:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "UC San Diego Tritons",
-      "point": -1.5,
-      "pick": "UC San Diego Tritons -1.5",
-      "book": "GTbets",
-      "book_key": "gtbets",
-      "odds": 2.11,
-      "eff_odds": 2.11,
-      "fair_odds": 2.086,
-      "edge": 0.0113,
-      "stake": 2.29,
-      "status": "lost",
-      "closing_fair_odds": 2.086,
-      "clv": 0.0113,
-      "profit": -2.29,
-      "score": "UC San Diego Tritons 64 - 90 Seattle Redhawks",
-      "settled_at": "2026-11-23T08:15:35Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (College basketball (US) spread bets at middle odds).",
-        "UC San Diego Tritons -1.5 at 2.11 is +1.13% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.29 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T00:01:00Z",
-      "text": "🎯 🦈 The Shark's challenge today: 🐶 Underdog hunter. Back an underdog (odds 2.5+) that beats the market."
-    },
     {
       "t": "2026-12-03T00:01:00Z",
       "text": "Placed 2 practice bets:\n- The Lizard 🧭 scout: **Arminia Bielefeld -0.5** (Spread) in Arminia Bielefeld vs Dynamo Dresden (2. Bundesliga) at 1.91 on BetOnline.ag, stake 2.13, edge +0.7%\n- The Lizard 💭 gut: **Rotherham United** (Winner) in Rotherham United vs Bristol Rovers (FA Cup (England)) at 3.1 on Unibet (SE), stake 2.13, edge +-0.3%"
@@ -9936,6 +9951,10 @@
     {
       "t": "2026-12-03T19:30:00Z",
       "text": "🏁 Selection: Nauris chose 🧮 The Quant (836.90, beats the market by +3.0%). The Lizard and The Shark are retired; their history is archived."
+    },
+    {
+      "t": "2026-12-03T19:54:02Z",
+      "text": "🏀 Player props: placed 1 practice bet after checking 4 NBA games:\n- **Jalen Smith Under 1.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.7 on Bovada, edge +4.6%, at Optibet take it at 2.63 or higher"
     }
   ]
 }
