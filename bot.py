@@ -1193,7 +1193,7 @@ def run_challenges(bets, state, now, notes):
 
 
 TRAITS = {
-    "precision": ("🎯", "Precise", "Never bets a serious edge below 1%.", {"min_edge": lambda v: max(v, 0.01)}),
+    "precision": ("🎯", "Precise", "Picks its spots carefully (it sets its own edge bar).", {}),
     "discipline": ("🧘", "Disciplined", "Avoids odds above 3.5.", {"max_odds": lambda v: min(v, 3.5)}),
     "new_ground": ("🗺️", "Versatile", "Keeps trying every bet type (+1 scout bet a day).", {"extra_scouts": 1}),
     "sharp_eye": ("🦅", "Sharp-eyed", "Bets 15% more when the edge is +3% or bigger.", {"sharp_boost": 1.15}),
