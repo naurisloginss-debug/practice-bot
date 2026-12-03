@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:01:05Z",
+  "updated": "2026-12-03T17:15:35Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -222,7 +222,7 @@
       "quant": {
         "iq": 163,
         "iq_gain": 5,
-        "streak": 0,
+        "streak": 1,
         "best_streak": 9,
         "achievements": [
           {
@@ -333,7 +333,7 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 77
+            "now": 78
           },
           {
             "text": "Beat the market on",
@@ -539,14 +539,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 159,
+          "measured": 160,
           "need": 0,
           "clv": 0.0324,
           "cautious": 0.0265,
-          "beat": 0.6855,
+          "beat": 0.6875,
           "challenges": 0.762,
           "traits": 3,
-          "score": 39.97
+          "score": 40.07
         },
         {
           "who": "shark",
@@ -581,7 +581,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18566,
+  "credits_left": 18565,
   "last_scan": "2026-12-03@17",
   "strategies": {
     "lizard": {
@@ -2309,7 +2309,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
-          "detail": "+4.9% vs the market, beat it on 69% of 36 bets"
+          "detail": "+4.9% vs the market, beat it on 70% of 37 bets"
         },
         {
           "kind": "favour",
@@ -2335,9 +2335,9 @@
       "profit": 336.9,
       "roi": 0.1778,
       "avg_edge": 0.0274,
-      "avg_clv": 0.0299,
-      "beat_close": 0.6286,
-      "clv_count": 245,
+      "avg_clv": 0.03,
+      "beat_close": 0.6301,
+      "clv_count": 246,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -3472,9 +3472,9 @@
           "bets": 22,
           "profit": -56.68,
           "roi": -0.7442,
-          "avg_clv": 0.0064,
-          "beat_close": 0.5714,
-          "clv_count": 14
+          "avg_clv": 0.0084,
+          "beat_close": 0.6,
+          "clv_count": 15
         }
       ],
       "by_market": [
@@ -3484,8 +3484,8 @@
           "profit": 316.3,
           "roi": 0.2406,
           "avg_clv": 0.0335,
-          "beat_close": 0.6489,
-          "clv_count": 225
+          "beat_close": 0.6504,
+          "clv_count": 226
         },
         {
           "name": "Spread",
@@ -3512,9 +3512,9 @@
           "bets": 290,
           "profit": 336.9,
           "roi": 0.1778,
-          "avg_clv": 0.0299,
-          "beat_close": 0.6286,
-          "clv_count": 245
+          "avg_clv": 0.03,
+          "beat_close": 0.6301,
+          "clv_count": 246
         }
       ],
       "gut": {
@@ -3645,9 +3645,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 159,
+        "measured": 160,
         "clv": 0.0324,
-        "beat": 0.6855,
+        "beat": 0.6875,
         "cold": false
       },
       "explorer": {
@@ -3793,7 +3793,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0291,
+          "off": 0.0287,
           "bets": 24
         },
         {
@@ -3804,7 +3804,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0562,
-          "off": 0.0222,
+          "off": 0.0219,
           "bets": 38
         },
         {
@@ -3814,9 +3814,9 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.05,
+          "on": 0.0478,
           "off": 0.0252,
-          "bets": 31
+          "bets": 32
         }
       ],
       "self_rules": {
@@ -3988,10 +3988,10 @@
           },
           {
             "conf": "solid",
-            "n": 178,
+            "n": 179,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 66% of the time.",
-            "detail": "178 bets measured"
+            "detail": "179 bets measured"
           },
           {
             "conf": "solid",
@@ -7850,8 +7850,8 @@
       "edge": 0.0127,
       "stake": 6.88,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.489,
+      "clv": 0.0354,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
