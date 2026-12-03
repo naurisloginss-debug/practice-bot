@@ -1583,7 +1583,10 @@ def props_scan(api, bets, state, now, notes, strategy="quant"):
                 continue
             side, bkey, btitle, odds, edge, prob = best
             bid = f"{ev['id']}-{strategy}-{market}-{player}-{point}"
-            if any(b["id"] == bid for b in bets) or sum(1 for b in placed if b["event_id"] == ev["id"]) >= PR["per_game"]:
+            same_player = [b for b in bets if b.get("prop") and b["event_id"] == ev["id"] and b["player"] == player and b["strategy"] == strategy]
+            # One bet per player per stat (never both directions), at most 2 per player, and a cap per game.
+            if any(b["id"] == bid for b in bets) or any(b["market"] == market for b in same_player) \
+                    or len(same_player) >= PR.get("per_player", 2) or sum(1 for b in placed if b["event_id"] == ev["id"]) >= PR["per_game"]:
                 continue
             stake = kelly_stake(odds, prob, fund, strategy, levels_stake(bets, strategy))
             if stake < CONFIG["min_stake"]:
