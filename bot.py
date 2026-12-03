@@ -297,8 +297,11 @@ def learn(bets, strategy):
     """Returns (playbook, lessons). playbook: group -> 'avoid' | 'favour'."""
     L = CONFIG["learning"]
     groups = {}
+    # Lessons fade: only recent bets count, so a stopped kind of bet opens up again once its old evidence ages out.
+    since = iso(now_utc() - timedelta(days=L.get("window_days", 30)))
     for b in bets:
-        if b["strategy"] == strategy and b.get("clv") is not None and not b.get("gut") and not b.get("wild") and not b.get("pounce"):
+        if b["strategy"] == strategy and b.get("clv") is not None and not b.get("gut") and not b.get("wild") and not b.get("pounce") \
+                and b["placed_at"] >= since:
             for key in (segment(b["league_key"], b["market"], b["odds"]), segment(b["league_key"], b["market"]),
                         segment("*", b["market"], b["odds"])):
                 groups.setdefault(key, []).append(b)
@@ -1843,6 +1846,27 @@ def profile(strategy):
     }
 
 
+def freedom_of(strategy, bets, state):
+    """Every brake currently holding the character back, with the evidence behind it."""
+    brakes = []
+    for l in learn(bets, strategy)[1]:
+        if l["kind"] == "avoid":
+            brakes.append({"what": l["text"], "why": l["detail"], "until": "re-tested as its evidence ages out (30 days)"})
+    for t in traits_of(state, strategy):
+        if t["id"] in ("precision", "discipline"):
+            brakes.append({"what": f"{t['emoji']} {t['title']}: {t['effect']}", "why": f"its challenge days beat the market by {t['on']*100:+.1f}% vs {t['off']*100:+.1f}% normally",
+                           "until": "dropped automatically if that stops being true"})
+    lv = level_of(bets, strategy)
+    if lv["cold"]:
+        brakes.append({"what": "🥶 Cold streak: stakes cut to 60%", "why": "its recent bets lost to the market", "until": "lifts when it beats the market again"})
+    fund = fund_of(bets, strategy)
+    if fund < P(strategy, "start_fund") * (1 - CONFIG["wild"].get("chase_stop", 0.4)):
+        brakes.append({"what": "No wild bets (not chasing losses)", "why": f"fund {fund:.0f} is well below its start", "until": "lifts when the fund recovers"})
+    rules = state.get("self_rules", {}).get(strategy, {})
+    return {"brakes": brakes, "laws": ["A serious bet needs some edge (it chooses how much)", f"The fund can't drop below {P(strategy, 'stop_below')}"],
+            "own_rules": rules}
+
+
 def reading_of(strategy):
     sports = {sport_of(k) for k in leagues_of(strategy)}
     news = [n for n in load(NEWS_FILE, []) if n["sport"] in sports]
@@ -1898,6 +1922,7 @@ def write_dashboard(bets, state, now, notes, arena=None):
                                               "challenge": challenge_stats(state, s),
                                               "traits": traits_of(state, s),
                                               "self_rules": state.get("self_rules", {}).get(s),
+                                              "freedom": freedom_of(s, bets, state),
                                               "mind": mind_of(s, bets, state, now)} for s in CONFIG["strategies"]},
         "bets": sorted(bets, key=lambda b: b["start"], reverse=True)[:200],
         "log": (state.get("log", []) + [{"t": iso(now), "text": n} for n in notes])[-30:],

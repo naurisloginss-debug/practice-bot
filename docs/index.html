@@ -368,6 +368,8 @@ function render() {
     ${leaderboard(s[board], true)}
   </section>
 
+  ${freedomCard(s)}
+
   ${lessonsCard(s)}
 
   ${knowledgeCard(s)}
@@ -810,6 +812,17 @@ function rivalWatch() {
     if (o.streak >= 3) lines.push(`${name} is on a ${o.streak}-bet streak. Respect, but streaks end.`);
   }
   return lines.length ? `<div class="m-sec">Rival watch</div>${lines.slice(0, 4).map(l => `<div class="thought">👀 ${esc(l)}</div>`).join('')}` : '';
+}
+
+function freedomCard(s) {
+  const f = s.freedom;
+  if (!f) return '';
+  return `<section class="card"><h2>🔓 Freedom check</h2>
+    <p class="sub" style="margin:0 0 10px">Every brake holding ${esc(s.name)} back right now, and the evidence for it. Brakes come off by themselves when the evidence changes.</p>
+    ${f.brakes.length ? `<ul class="facts">${f.brakes.map(b => `<li><span class="chip c-likely">Brake</span><span><b>${esc(b.what)}</b><small>Why: ${esc(b.why)}. Until: ${esc(b.until)}.</small></span></li>`).join('')}</ul>`
+      : '<div class="empty">No brakes. It plays completely free within the two laws.</div>'}
+    <div class="sub" style="margin-top:10px">⚖️ The only fixed laws: ${esc(f.laws.join(' · '))}.</div>
+  </section>`;
 }
 
 function lessonsCard(s) {
