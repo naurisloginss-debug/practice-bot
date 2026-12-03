@@ -237,6 +237,13 @@
   .log div { padding: 8px 0; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-2); white-space: pre-wrap; }
   .empty { color: var(--muted); font-size: 14px; padding: 6px 0; }
   footer { font-size: 12px; color: var(--muted); text-align: center; margin-top: 18px; }
+  /* Desktop: use the width. Two columns of cards on wide screens. */
+  @media (min-width: 1150px) {
+    main { max-width: 1320px; }
+    #app { columns: 2; column-gap: 16px; }
+    #app > section, #app > div, #app > .tiles { break-inside: avoid; display: block; }
+    #app > .tiles { display: grid; }
+  }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style>
 </head>
