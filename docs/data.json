@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:45:31Z",
+  "updated": "2026-12-03T06:00:58Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -137,7 +137,7 @@
           {
             "text": "Games studied",
             "target": 181,
-            "now": 151
+            "now": 153
           },
           {
             "text": "Bets checked against the market",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18887,
-  "last_scan": "2026-12-03@5",
+  "credits_left": 18830,
+  "last_scan": "2026-12-03@6",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -680,8 +680,8 @@
           "detail": "+2.3% vs the market, beat it on 78% of 9 bets"
         }
       ],
-      "bets": 216,
-      "open": 17,
+      "bets": 218,
+      "open": 19,
       "won": 68,
       "lost": 131,
       "staked": 785.77,
@@ -1496,7 +1496,7 @@
       "by_league": [
         {
           "name": "MLS (USA)",
-          "bets": 18,
+          "bets": 19,
           "profit": 55.52,
           "roi": 0.4882,
           "avg_clv": 0.0527,
@@ -1577,7 +1577,7 @@
         },
         {
           "name": "Championship (England 2)",
-          "bets": 33,
+          "bets": 34,
           "profit": -17.47,
           "roi": -0.1835,
           "avg_clv": 0.01,
@@ -1651,7 +1651,7 @@
         },
         {
           "name": "Total",
-          "bets": 36,
+          "bets": 37,
           "profit": 7.6,
           "roi": 0.0428,
           "avg_clv": 0.0264,
@@ -1660,7 +1660,7 @@
         },
         {
           "name": "Winner",
-          "bets": 169,
+          "bets": 170,
           "profit": -11.99,
           "roi": -0.0225,
           "avg_clv": 0.0129,
@@ -1671,7 +1671,7 @@
       "by_sport": [
         {
           "name": "Football",
-          "bets": 216,
+          "bets": 218,
           "profit": -28.55,
           "roi": -0.0363,
           "avg_clv": 0.0157,
@@ -1755,23 +1755,14 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T03:00:59Z",
+        "t": "2026-12-03T06:00:58Z",
         "mood": "Gap spotted. Striking while the bookmakers sleep.",
         "mindset": "Nauris said: it's not real money, let loose. So I strike hard wherever the gap is real. Only one of us goes live, and the race rewards beating the market.",
-        "looked": 104,
+        "looked": 106,
         "placed": 2,
-        "wild_choice": "Feeling sharp after beating the market 3 times in a row. Took a shot: Draw at 7.40, Draw at 5.30.",
-        "scouts": 0,
+        "wild_choice": "Saw Borussia Monchengladbach at 10.50. Tempting, but I passed. Feeling sharp after beating the market 3 times in a row.",
+        "scouts": 1,
         "passed": [
-          {
-            "game": "Wimborne Town FC vs Bradford City",
-            "league": "FA Cup (England)",
-            "pick": "Wimborne Town FC",
-            "odds": 12.5,
-            "book": "Matchbook",
-            "edge": 0.1781,
-            "reason": "+17.8% looks too good to be true. Worth a careful pounce to find out."
-          },
           {
             "game": "Bayer Leverkusen vs Borussia Monchengladbach",
             "league": "Bundesliga - Germany",
@@ -1798,6 +1789,15 @@
             "book": "LeoVegas (SE)",
             "edge": 0.0823,
             "reason": "Odds 5.30 are outside my game (1.6–3.5)."
+          },
+          {
+            "game": "Cerezo Osaka vs Mito HollyHock",
+            "league": "J-League (Japan)",
+            "pick": "Mito HollyHock",
+            "odds": 4.5,
+            "book": "LeoVegas (SE)",
+            "edge": 0.0726,
+            "reason": "Odds 4.50 are outside my game (1.6–3.5)."
           }
         ]
       },
@@ -1850,7 +1850,7 @@
           "soccer_mexico_ligamx"
         ],
         "curiosity": 0.5,
-        "scouts": 53,
+        "scouts": 54,
         "scout_clv": 0.0027,
         "scout_measured": 43
       },
@@ -2163,7 +2163,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 3225,
+            "n": 3235,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in League Two (England 4).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
@@ -2177,77 +2177,77 @@
           },
           {
             "conf": "solid",
-            "n": 2693,
+            "n": 2737,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in Championship (England 2).",
             "detail": "beats fair by 2%+ on 10% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2460,
+            "n": 2502,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Serie B (Italy 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2409,
+            "n": 2412,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in League One (England 3).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1834,
+            "n": 1863,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in La Liga 2 (Spain 2).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1820,
+            "n": 1854,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in J-League (Japan).",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1411,
+            "n": 1444,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Ligue 1 (France).",
-            "detail": "beats fair by 2%+ on 15% of its prices vs 3% across all bookmakers"
+            "detail": "beats fair by 2%+ on 14% of its prices vs 3% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1371,
+            "n": 1398,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in 2. Bundesliga.",
             "detail": "beats fair by 2%+ on 1% of its prices vs 0% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1253,
+            "n": 1258,
             "z": 0,
             "text": "LeoVegas (SE) is the softest bookmaker in MLS (USA).",
             "detail": "beats fair by 2%+ on 13% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 930,
+            "n": 961,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in Bundesliga - Germany.",
             "detail": "beats fair by 2%+ on 14% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 828,
+            "n": 862,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in Ligue 2 (France 2).",
             "detail": "beats fair by 2%+ on 2% of its prices vs 0% across all bookmakers"
           }
         ],
         "rules": 0,
-        "studied": 524,
+        "studied": 526,
         "resolved": 415
       }
     },
@@ -2319,14 +2319,14 @@
           "detail": "+3.8% vs the market, beat it on 72% of 102 bets"
         }
       ],
-      "bets": 278,
-      "open": 34,
+      "bets": 279,
+      "open": 35,
       "won": 97,
       "lost": 147,
       "staked": 1589.62,
       "profit": 233.91,
       "roi": 0.1471,
-      "avg_edge": 0.028,
+      "avg_edge": 0.0279,
       "avg_clv": 0.0302,
       "beat_close": 0.6311,
       "clv_count": 244,
@@ -3324,7 +3324,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 182,
+          "bets": 183,
           "profit": 218.3,
           "roi": 0.1821,
           "avg_clv": 0.0291,
@@ -3344,7 +3344,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 228,
+          "bets": 229,
           "profit": 221.92,
           "roi": 0.2179,
           "avg_clv": 0.0338,
@@ -3373,7 +3373,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 278,
+          "bets": 279,
           "profit": 233.91,
           "roi": 0.1471,
           "avg_clv": 0.0302,
@@ -3393,7 +3393,7 @@
         "profit": -10.29
       },
       "wild": {
-        "bets": 24,
+        "bets": 25,
         "won": 3,
         "lost": 15,
         "profit": 0.1,
@@ -3457,12 +3457,12 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T05:01:02Z",
-        "mood": "The lines are tight tonight. No edge, no bet.",
+        "t": "2026-12-03T06:00:58Z",
+        "mood": "The numbers don't lie. Betting it.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
         "looked": 23,
-        "placed": 0,
-        "wild_choice": "Saw Missouri St Bears at 5.50. Tempting, but I passed. Not feeling it today.",
+        "placed": 1,
+        "wild_choice": "Took a shot: Cal Baptist Lancers at 7.61.",
         "scouts": 0,
         "passed": [
           {
@@ -3471,7 +3471,7 @@
             "pick": "Cal Baptist Lancers",
             "odds": 7.61,
             "book": "BetOnline.ag",
-            "edge": 0.0214,
+            "edge": 0.0177,
             "reason": "Odds 7.61 are outside my game (1.6–4.5)."
           },
           {
@@ -3479,18 +3479,9 @@
             "league": "College basketball (US)",
             "pick": "Missouri St Bears",
             "odds": 5.5,
-            "book": "888sport",
-            "edge": 0.0188,
+            "book": "William Hill",
+            "edge": 0.0172,
             "reason": "Odds 5.50 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "Real Madrid vs FC Barcelona Bàsquet",
-            "league": "EuroLeague",
-            "pick": "FC Barcelona Bàsquet",
-            "odds": 4.7,
-            "book": "Betfair",
-            "edge": 0.0069,
-            "reason": "Odds 4.70 are outside my game (1.6–4.5)."
           },
           {
             "game": "Anadolu Efes vs Valencia Basket",
@@ -3500,6 +3491,15 @@
             "book": "GTbets",
             "edge": 0.0017,
             "reason": "Only +0.17% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "FC Bayern München vs Paris Basketball",
+            "league": "EuroLeague",
+            "pick": "Paris Basketball",
+            "odds": 2.06,
+            "book": "Unibet (NL)",
+            "edge": 0.0006,
+            "reason": "Only +0.06% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -3815,14 +3815,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 6826,
+            "n": 6858,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2334,
+            "n": 2340,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -3836,7 +3836,7 @@
           },
           {
             "conf": "solid",
-            "n": 764,
+            "n": 796,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
@@ -4744,7 +4744,7 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T04:00:55Z",
+        "t": "2026-12-03T06:00:58Z",
         "mood": "The market's sharp this week. Circling, not biting.",
         "mindset": "No cage now. Nauris says go wild, so I hunt everything with an edge, long shots included. Only one of us gets the seat.",
         "looked": 24,
@@ -5144,14 +5144,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 2216,
+            "n": 2244,
             "z": 0,
             "text": "Betfair is the softest bookmaker in NFL.",
             "detail": "beats fair by 2%+ on 6% of its prices vs 2% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2172,
+            "n": 2190,
             "z": 0,
             "text": "Betfair is the softest bookmaker in College football (US).",
             "detail": "beats fair by 2%+ on 6% of its prices vs 1% across all bookmakers"
@@ -5431,6 +5431,45 @@
         "I read 17 articles about Arizona Cardinals lately (good news for them): “Scottsdale Christian football cements 2A legacy with 4th straight title”",
         "I read 7 articles about Philadelphia Eagles lately (nothing that changes much): “Special teams played an out-sized role in the Eagles loss”",
         "Blood in the water. Getting in before the market moves."
+      ]
+    },
+    {
+      "id": "95622484947c0af81949b13e0eef6326-lizard-h2h",
+      "strategy": "lizard",
+      "placed_at": "2026-12-03T06:00:58Z",
+      "league_key": "soccer_usa_mls",
+      "league": "MLS (USA)",
+      "sport": "Football",
+      "event_id": "95622484947c0af81949b13e0eef6326",
+      "game": "FC Dallas vs St. Louis City SC",
+      "home": "FC Dallas",
+      "away": "St. Louis City SC",
+      "start": "2026-12-06T20:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "FC Dallas",
+      "point": null,
+      "pick": "FC Dallas",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 2.23,
+      "eff_odds": 2.23,
+      "fair_odds": 2.16,
+      "edge": 0.0326,
+      "stake": 17.42,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates FC Dallas at 46.3%. That makes the fair price 2.16.",
+        "GTbets pays 2.23. That is +3.3% above fair. My bar is +2.0%.",
+        "My record on MLS (USA) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm ⚡ Sharp: stakes ×1.15.",
+        "Full Kelly says 2.7% of my fund. I play 0.81× Kelly, capped at 10%: 17.42 of my 471.45.",
+        "Gap spotted. Striking while the bookmakers sleep."
       ]
     },
     {
@@ -6606,6 +6645,44 @@
       ]
     },
     {
+      "id": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee-lizard-totals-scout",
+      "strategy": "lizard",
+      "placed_at": "2026-12-03T06:00:58Z",
+      "scout": true,
+      "league_key": "soccer_efl_champ",
+      "league": "Championship (England 2)",
+      "sport": "Football",
+      "event_id": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee",
+      "game": "Sheffield United vs West Ham United",
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "start": "2026-12-04T20:00:00Z",
+      "market": "totals",
+      "market_name": "Total",
+      "name": "Under",
+      "point": 2.5,
+      "pick": "Under 2.5",
+      "book": "William Hill",
+      "book_key": "williamhill",
+      "odds": 2.0,
+      "eff_odds": 2.0,
+      "fair_odds": 1.969,
+      "edge": 0.0157,
+      "stake": 2.36,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "🧭 Exploring. I've only made 0 bets like this (Championship (England 2) total bets at middle odds).",
+        "Under 2.5 at 2.00 is +1.57% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
+        "I read 1 article about Sheffield United lately (nothing that changes much): “Sheff Utd win appeal against Phillips red card”",
+        "Scout stake: 2.36 (0.5% of my fund). The result feeds my learning."
+      ]
+    },
+    {
       "id": "4535d59d6670cc8342d5e6b40ce76fb4-lizard-h2h-wild",
       "strategy": "lizard",
       "placed_at": "2026-12-01T01:01:01Z",
@@ -6790,6 +6867,43 @@
         "🧭 Exploring. I've only made 0 bets like this (2. Bundesliga spread bets at favourites).",
         "Arminia Bielefeld -0.5 at 1.91 is +0.68% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
         "Scout stake: 2.13 (0.5% of my fund). The result feeds my learning."
+      ]
+    },
+    {
+      "id": "8a82a396529aeff45dfd8adb28ef024d-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-03T06:00:58Z",
+      "wild": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "8a82a396529aeff45dfd8adb28ef024d",
+      "game": "UC San Diego Tritons vs Cal Baptist Lancers",
+      "home": "UC San Diego Tritons",
+      "away": "Cal Baptist Lancers",
+      "start": "2026-12-04T03:30:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Cal Baptist Lancers",
+      "point": null,
+      "pick": "Cal Baptist Lancers",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 7.61,
+      "eff_odds": 7.61,
+      "fair_odds": 7.477,
+      "edge": 0.0177,
+      "stake": 1.83,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: Cal Baptist Lancers at 7.61. The market gives it 13%.",
+        "Statistically silly. Doing it anyway, for science.",
+        "My choice, tiny stake: 1.83 (0.25% of my fund). Kept out of my serious record."
       ]
     },
     {
@@ -12871,125 +12985,9 @@
         "My rules say no. But something in the grass is moving. I'm taking a nibble.",
         "A hunch gets a small stake: 2.36 (0.5% of my fund). My gut is trusted 27% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "fa8f94062f7c69818493b5bcf1cabda3-lizard-totals-scout",
-      "strategy": "lizard",
-      "placed_at": "2026-11-27T01:00:54Z",
-      "scout": true,
-      "league_key": "soccer_italy_serie_b",
-      "league": "Serie B (Italy 2)",
-      "sport": "Football",
-      "event_id": "fa8f94062f7c69818493b5bcf1cabda3",
-      "game": "Südtirol vs Mantova",
-      "home": "Südtirol",
-      "away": "Mantova",
-      "start": "2026-11-29T14:00:00Z",
-      "market": "totals",
-      "market_name": "Total",
-      "name": "Over",
-      "point": 2.5,
-      "pick": "Over 2.5",
-      "book": "Unibet (SE)",
-      "book_key": "unibet_se",
-      "odds": 1.93,
-      "eff_odds": 1.93,
-      "fair_odds": 1.92,
-      "edge": 0.0052,
-      "stake": 2.32,
-      "status": "lost",
-      "closing_fair_odds": 1.975,
-      "clv": -0.0226,
-      "profit": -2.32,
-      "score": "Südtirol 0 - 2 Mantova",
-      "settled_at": "2026-11-29T17:00:57Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (Serie B (Italy 2) total bets at favourites).",
-        "Over 2.5 at 1.93 is +0.52% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.32 (0.5% of my fund). The result feeds my learning."
-      ]
-    },
-    {
-      "id": "50363e80c9c22c3c07a593bc1b165d87-lizard-h2h-wild",
-      "strategy": "lizard",
-      "placed_at": "2026-11-29T09:00:54Z",
-      "wild": true,
-      "league_key": "soccer_italy_serie_b",
-      "league": "Serie B (Italy 2)",
-      "sport": "Football",
-      "event_id": "50363e80c9c22c3c07a593bc1b165d87",
-      "game": "Modena vs Padova",
-      "home": "Modena",
-      "away": "Padova",
-      "start": "2026-11-29T14:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Padova",
-      "point": null,
-      "pick": "Padova",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 8.4,
-      "eff_odds": 8.252,
-      "fair_odds": 7.812,
-      "edge": 0.0563,
-      "stake": 1.1,
-      "status": "lost",
-      "closing_fair_odds": 6.809,
-      "clv": 0.212,
-      "profit": -1.1,
-      "score": "Modena 3 - 0 Padova",
-      "settled_at": "2026-11-29T17:00:57Z",
-      "thoughts": [
-        "Wild one: Padova at 8.40. The market gives it 13%.",
-        "Feeling sharp after beating the market 3 times in a row.",
-        "Patience is a weapon, but even lizards sunbathe on a crazy rock now and then.",
-        "My choice, tiny stake: 1.10 (0.25% of my fund). Kept out of my serious record."
-      ]
-    },
-    {
-      "id": "be503098b31cd073b2c26f4bd199e611-lizard-h2h-scout",
-      "strategy": "lizard",
-      "placed_at": "2026-11-26T01:00:54Z",
-      "scout": true,
-      "league_key": "soccer_japan_j_league",
-      "league": "J-League (Japan)",
-      "sport": "Football",
-      "event_id": "be503098b31cd073b2c26f4bd199e611",
-      "game": "Yokohama F Marinos vs FC Tokyo",
-      "home": "Yokohama F Marinos",
-      "away": "FC Tokyo",
-      "start": "2026-11-29T05:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "FC Tokyo",
-      "point": null,
-      "pick": "FC Tokyo",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 1.79,
-      "eff_odds": 1.79,
-      "fair_odds": 1.756,
-      "edge": 0.0196,
-      "stake": 2.25,
-      "status": "lost",
-      "closing_fair_odds": 1.664,
-      "clv": 0.0755,
-      "profit": -2.25,
-      "score": "Yokohama F Marinos 1 - 1 FC Tokyo",
-      "settled_at": "2026-11-29T08:00:54Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 1 bet like this (J-League (Japan) winner bets at favourites).",
-        "FC Tokyo at 1.79 is +1.96% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.25 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-02T10:15:42Z",
-      "text": "✅ 🧮 The Quant completed 📚 Study day: Studied 175 games."
-    },
     {
       "t": "2026-12-02T12:01:00Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Memphis Grizzlies** (Winner) in Detroit Pistons vs Memphis Grizzlies (NBA) at 3.4 on Everygame, stake 6.28, edge +1.3%\n- The Quant: **Minnesota Golden Gophers** (Winner) in Michigan St Spartans vs Minnesota Golden Gophers (College basketball (US)) at 4.35 on LeoVegas (SE), stake 6.31, edge +1.9%"
@@ -13105,6 +13103,10 @@
     {
       "t": "2026-12-03T04:00:55Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Weber State Wildcats** (Winner) in Utah Tech Trailblazers vs Weber State Wildcats (College basketball (US)) at 3.0 on BetOnline.ag, stake 8.67, edge +1.4%\n- The Quant 🎲 wild: **Washington Wizards** (Winner) in Miami Heat vs Washington Wizards (NBA) at 4.8 on Coolbet, stake 1.83, edge +-1.2%"
+    },
+    {
+      "t": "2026-12-03T06:00:58Z",
+      "text": "Placed 3 practice bets:\n- The Lizard: **FC Dallas** (Winner) in FC Dallas vs St. Louis City SC (MLS (USA)) at 2.23 on GTbets, stake 17.42, edge +3.3%\n- The Lizard 🧭 scout: **Under 2.5** (Total) in Sheffield United vs West Ham United (Championship (England 2)) at 2.0 on William Hill, stake 2.36, edge +1.6%\n- The Quant 🎲 wild: **Cal Baptist Lancers** (Winner) in UC San Diego Tritons vs Cal Baptist Lancers (College basketball (US)) at 7.61 on BetOnline.ag, stake 1.83, edge +1.8%"
     }
   ]
 }
