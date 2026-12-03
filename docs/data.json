@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:30:49Z",
+  "updated": "2026-12-03T19:45:35Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -20,13 +20,13 @@
     "talk": [
       {
         "who": "quant",
-        "text": "Chosen. Now the real work starts."
+        "text": "Chosen by Nauris. Now we prove it, together."
       }
     ],
     "chars": {
       "quant": {
-        "iq": 163,
-        "iq_gain": 5,
+        "iq": 164,
+        "iq_gain": 6,
         "streak": 4,
         "best_streak": 9,
         "achievements": [
@@ -148,7 +148,7 @@
             "pending": false
           }
         ],
-        "score": 281,
+        "score": 282,
         "trophies": [
           {
             "kind": "mastermind",
@@ -1513,8 +1513,22 @@
         "measured": 4
       },
       "reading": {
-        "week": 109,
+        "week": 131,
         "latest": [
+          {
+            "t": "2026-12-03T18:09:57Z",
+            "title": "2026-27 NBA Minutes Report: How Myles Turner&#39;s injury, Ja Morant&#39;s return, more impact rotations",
+            "link": "https://sports.yahoo.com/nba/articles/2026-27-nba-minutes-report-180957813.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-03T17:36:51Z",
+            "title": "Banned NBA player Jontay Porter opens up about gambling addiction in &#39;60 Minutes&#39;",
+            "link": "https://sports.yahoo.com/betting/articles/banned-nba-player-jontay-porter-173651029.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-12-03T16:00:00Z",
             "title": "Cavs at Bulls: Preview, how to watch, odds, and injury report",
@@ -1523,37 +1537,23 @@
             "tone": -1
           },
           {
+            "t": "2026-12-03T14:39:55Z",
+            "title": "10 Takeaways from the Celtics stinging victory over Hornets at home",
+            "link": "https://sports.yahoo.com/nba/articles/10-takeaways-celtics-stinging-victory-143955181.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
+          {
+            "t": "2026-12-03T10:29:13Z",
+            "title": "Steph Curry&#39;s return from injury only one step to fixing vulnerable Warriors",
+            "link": "https://sports.yahoo.com/nba/articles/steph-currys-return-injury-only-102913849.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
             "t": "2026-12-03T06:45:14Z",
             "title": "New update on the Josh Green injury",
             "link": "https://sports.yahoo.com/nba/articles/josh-green-injury-064514508.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-03T03:20:53Z",
-            "title": "Lakers starter leaves game against Pelicans with rib injury",
-            "link": "https://sports.yahoo.com/nba/articles/lakers-starter-leaves-game-against-032053728.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-03T01:00:00Z",
-            "title": "Mavericks vs Magic Preview and Injury Report Update: Time to bounce back",
-            "link": "https://sports.yahoo.com/nba/articles/mavericks-vs-magic-preview-injury-010000019.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T23:03:57Z",
-            "title": "Jalen Duren out longer with new injury",
-            "link": "https://sports.yahoo.com/nba/articles/jalen-duren-longer-injury-230357880.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-02T22:53:54Z",
-            "title": "Steph Curry’s looming Warriors return ignites ‘10 out of 10’ feeling in locker room",
-            "link": "https://sports.yahoo.com/nba/articles/steph-curry-looming-warriors-return-225354192.html",
             "source": "sports.yahoo.com",
             "tone": -1
           }
@@ -1756,7 +1756,7 @@
           "id": "precision",
           "emoji": "🎯",
           "title": "Precise",
-          "effect": "Never bets a serious edge below 1%.",
+          "effect": "Picks its spots carefully (it sets its own edge bar).",
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
@@ -1792,9 +1792,38 @@
         "kelly_fraction": 1.0,
         "max_bets_per_day": 999
       },
+      "freedom": {
+        "brakes": [
+          {
+            "what": "Stopped: all leagues · winner · favourites",
+            "why": "-2.1% vs the market over 8 bets",
+            "until": "re-tested as its evidence ages out (30 days)"
+          },
+          {
+            "what": "Stopped: all leagues · total · favourites",
+            "why": "-2.9% vs the market over 10 bets",
+            "until": "re-tested as its evidence ages out (30 days)"
+          },
+          {
+            "what": "Stopped: College basketball (US) · total",
+            "why": "-2.9% vs the market over 10 bets",
+            "until": "re-tested as its evidence ages out (30 days)"
+          }
+        ],
+        "laws": [
+          "A serious bet needs some edge (it chooses how much)",
+          "The fund can't drop below 100"
+        ],
+        "own_rules": {
+          "min_edge": 0.01,
+          "max_odds": 4.5,
+          "kelly_fraction": 1.0,
+          "max_bets_per_day": 999
+        }
+      },
       "mind": {
-        "iq": 163,
-        "iq_week": 13,
+        "iq": 164,
+        "iq_week": 14,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -1914,7 +1943,7 @@
           },
           {
             "d": "2026-12-03",
-            "iq": 163
+            "iq": 164
           }
         ],
         "facts": [
