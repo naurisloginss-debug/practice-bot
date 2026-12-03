@@ -298,6 +298,7 @@ function render() {
   const mins = (Date.now() - new Date(data.updated)) / 60000;
   document.getElementById('dot').className = 'dot' + (mins > 45 ? ' stale' : '');
   document.getElementById('updated').innerHTML = (mins > 45 ? 'Last run ' : '<span class="long">Live · </span>updated ') + rel(data.updated);
+  document.getElementById('switch').style.display = order().length < 2 ? 'none' : '';
   document.getElementById('switch').innerHTML = order().map(k =>
     `<button type="button" data-s="${k}" aria-pressed="${k === current}"><span aria-hidden="true" style="margin-right:6px">${data.strategies[k].emoji || ''}</span>${esc(nameOf(k))}</button>`).join('');
 
@@ -633,7 +634,7 @@ function knowledgeCard(s) {
 // ---------- competition ----------
 function raceCard() {
   const r = data.arena && data.arena.race;
-  if (!r) return '';
+  if (!r || order().length < 2) return '';
   const when = new Date(r.date + 'T12:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'long' });
   return `<section class="card race"><h2>🏁 Race to go live</h2>
     <div class="race-top"><div><div class="iqnum num">${r.days_left}</div><div class="sub">day${r.days_left === 1 ? '' : 's'} to selection · ${esc(when)}</div></div>
@@ -652,7 +653,7 @@ function raceCard() {
 
 function arenaCard() {
   const a = data.arena;
-  if (!a) return '';
+  if (!a || order().length < 2) return '';
   const medals = ['🥇', '🥈', '🥉'];
   const lead = a.ranking[0];
   return `<section class="card arena"><h2>🏟️ The Arena</h2>

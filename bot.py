@@ -595,11 +595,12 @@ def competition(bets, state, now, notes):
     talk = []
     for i, s in enumerate(ranking):
         v = CONFIG["strategies"][s].get("voice", {})
-        rival = CONFIG["strategies"][ranking[1 if i == 0 else 0]]["name"]
+        others = [x for x in ranking if x != s]
+        rival = CONFIG["strategies"][others[0]]["name"] if others else "the market"
         line = (v.get("lead") if i == 0 else v.get("chase", "")).format(rival=rival)
         talk.append({"who": s, "text": line})
     race = selection_race(bets, state, now, notes)
-    for t in talk:  # they all know only one of them goes live
+    for t in ([] if CONFIG["selection"].get("done") else talk):  # they all know only one of them goes live
         v = CONFIG["strategies"][t["who"]].get("voice", {})
         pos = race["ranking"].index(t["who"]) if t["who"] in race["ranking"] else 2
         line = v.get("race_lead" if pos == 0 else "race_chase")
@@ -811,6 +812,8 @@ def self_regulated(bets, strategy, kind, normal):
     """The character sets how many scout or wild bets it makes from its own record against the market:
     more when they've been beating it, fewer when they haven't, none when they clearly lose."""
     R = CONFIG.get("self_regulate", {"min_measured": 8, "good": 0.01})
+    if normal <= 0:
+        return 0  # switched off
     m = [b["clv"] for b in bets if b["strategy"] == strategy and b.get(kind) and b.get("clv") is not None]
     if len(m) < R["min_measured"]:
         return normal

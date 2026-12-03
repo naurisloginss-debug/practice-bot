@@ -2,7 +2,7 @@
   "start_fund": 500,
   "min_stake": 0.5,
   "kelly_fraction": 0.4,
-  "max_stake_pct": 10,
+  "max_stake_pct": 15,
   "min_edge": 0.02,
   "max_edge": 0.1,
   "min_odds": 1.5,
@@ -61,6 +61,161 @@
     "soccer_japan_j_league": "J-League (Japan)"
   },
   "strategies": {
+    "quant": {
+      "name": "The Quant",
+      "emoji": "🧮",
+      "sport": "Basketball",
+      "inspired_by": "Bob Voulgaris",
+      "story": "Turned an NBA obsession into one of betting's best-known careers by spotting how bookmakers misjudged the way games actually play out: pace, rotations, coaches' habits. Later ran analytics for the Dallas Mavericks and bought Spanish club CD Castellón.",
+      "style": "Hunts college basketball and NBA lines where the bookmakers are lazy: totals, spreads and underdogs. Bold when the numbers line up.",
+      "motto": "The scoreboard is just data.",
+      "books": "all",
+      "leagues": [
+        "basketball_nba",
+        "basketball_ncaab",
+        "basketball_euroleague"
+      ],
+      "markets": [
+        "totals",
+        "spreads",
+        "h2h"
+      ],
+      "kelly_fraction": 0.8,
+      "max_stake_pct": 15,
+      "min_edge": 0.015,
+      "min_odds": 1.6,
+      "max_odds": 3.5,
+      "max_bets_per_day": 999,
+      "max_stake_per_day": 100000,
+      "days_ahead": 2,
+      "voice": {
+        "strike": "The numbers don't lie. Betting it.",
+        "wait": "The lines are tight tonight. No edge, no bet.",
+        "limit": "Daily limit reached. The data will still be here tomorrow.",
+        "stopped": "Loss limit hit. Re-checking the model before anything else.",
+        "lead": "Chosen. Now the real work starts.",
+        "chase": "Chosen. Now the real work starts.",
+        "gut": "The model says no. The 2% of me that isn't a model says try it.",
+        "wild": "Statistically silly. Doing it anyway, for science.",
+        "race_lead": "The data says I'm the one going live. {days} days to prove it.",
+        "race_chase": "{days} days until selection. Regression to the mean is coming for the leader.",
+        "mindset": "Nauris chose me. Real money is next, so every bet has to earn its place: beat the market, no excuses. No limits now except the two laws."
+      },
+      "gut_trust": 0.4,
+      "wild_appetite": 0.55,
+      "wild_markets": [],
+      "curiosity": 0.6,
+      "explore_group": "Basketball",
+      "start_fund": 500,
+      "stop_below": 100,
+      "scan_hours_utc": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "commission": {
+    "betfair_ex_eu": 0.05,
+    "matchbook": 0.02
+  },
+  "exclude_books": [
+    "onexbet"
+  ],
+  "knowledge": {
+    "min_games": 40,
+    "likely_games": 80,
+    "rule_games": 200,
+    "rule_z": 2.5,
+    "min_prices": 150
+  },
+  "practice_note": "LOOSE practice mode: big stakes and few brakes, by Nauris's choice (practice money). Before real money, set limits back to careful values and size the fund to the real deposit.",
+  "gut": {
+    "stake_pct": 0.5,
+    "min_edge": 0.008,
+    "steam": 0.025,
+    "daily_cap": 5,
+    "daily_cap_high": 5,
+    "high_trust": 0.6,
+    "min_measured": 8,
+    "trust_per_clv": 15,
+    "trust_min": 0.1,
+    "trust_max": 0.75
+  },
+  "news_feeds": {
+    "Basketball": [
+      "https://www.cbssports.com/rss/headlines/nba/",
+      "https://sports.yahoo.com/nba/rss.xml"
+    ]
+  },
+  "wild": {
+    "stake_pct": 0.25,
+    "min_odds": 4.5,
+    "max_odds": 15,
+    "min_edge": -0.03,
+    "per_day": 4,
+    "chase_stop": 0.4
+  },
+  "news_every_hours": 3,
+  "explore": {
+    "min_edge": 0.005,
+    "until": 8,
+    "stake_pct": 0.5,
+    "per_day": 0,
+    "retry_days": 60,
+    "adopt_bets": 3
+  },
+  "traits": {
+    "min_days": 1,
+    "min_bets": 2,
+    "min_base_bets": 0,
+    "min_gain": 0.0,
+    "drop_bets": 6,
+    "max_traits": 6
+  },
+  "selection": {
+    "date": "2026-12-04",
+    "min_bets": 30,
+    "done": "quant"
+  },
+  "pounce": {
+    "max_edge": 0.4,
+    "stake_pct": 1.5,
+    "per_day": 4
+  },
+  "self_regulate": {
+    "min_measured": 8,
+    "good": 0.01
+  },
+  "free_will": {
+    "min_bets": 8,
+    "good_clv": 0.005,
+    "min_max_odds": 3.0,
+    "kelly_min": 0.3,
+    "kelly_max": 1.0
+  },
+  "retired_strategies": {
     "lizard": {
       "name": "The Lizard",
       "emoji": "🦎",
@@ -130,80 +285,6 @@
         21
       ]
     },
-    "quant": {
-      "name": "The Quant",
-      "emoji": "🧮",
-      "sport": "Basketball",
-      "inspired_by": "Bob Voulgaris",
-      "story": "Turned an NBA obsession into one of betting's best-known careers by spotting how bookmakers misjudged the way games actually play out: pace, rotations, coaches' habits. Later ran analytics for the Dallas Mavericks and bought Spanish club CD Castellón.",
-      "style": "Hunts college basketball and NBA lines where the bookmakers are lazy: totals, spreads and underdogs. Bold when the numbers line up.",
-      "motto": "The scoreboard is just data.",
-      "books": "all",
-      "leagues": [
-        "basketball_nba",
-        "basketball_ncaab",
-        "basketball_euroleague"
-      ],
-      "markets": [
-        "totals",
-        "spreads",
-        "h2h"
-      ],
-      "kelly_fraction": 0.8,
-      "max_stake_pct": 10,
-      "min_edge": 0.015,
-      "min_odds": 1.6,
-      "max_odds": 3.5,
-      "max_bets_per_day": 50,
-      "max_stake_per_day": 1000,
-      "days_ahead": 2,
-      "voice": {
-        "strike": "The numbers don't lie. Betting it.",
-        "wait": "The lines are tight tonight. No edge, no bet.",
-        "limit": "Daily limit reached. The data will still be here tomorrow.",
-        "stopped": "Loss limit hit. Re-checking the model before anything else.",
-        "lead": "The data put me first. {rival}, check your model.",
-        "chase": "{rival} is ahead on paper. My numbers say not for long.",
-        "gut": "The model says no. The 2% of me that isn't a model says try it.",
-        "wild": "Statistically silly. Doing it anyway, for science.",
-        "race_lead": "The data says I'm the one going live. {days} days to prove it.",
-        "race_chase": "{days} days until selection. Regression to the mean is coming for the leader.",
-        "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live."
-      },
-      "gut_trust": 0.4,
-      "wild_appetite": 0.55,
-      "wild_markets": [],
-      "curiosity": 0.6,
-      "explore_group": "Basketball",
-      "start_fund": 500,
-      "stop_below": 100,
-      "scan_hours_utc": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23
-      ]
-    },
     "shark": {
       "name": "The Shark",
       "emoji": "🦈",
@@ -265,94 +346,5 @@
         22
       ]
     }
-  },
-  "commission": {
-    "betfair_ex_eu": 0.05,
-    "matchbook": 0.02
-  },
-  "exclude_books": [
-    "onexbet"
-  ],
-  "knowledge": {
-    "min_games": 40,
-    "likely_games": 80,
-    "rule_games": 200,
-    "rule_z": 2.5,
-    "min_prices": 150
-  },
-  "practice_note": "LOOSE practice mode: big stakes and few brakes, by Nauris's choice (practice money). Before real money, set limits back to careful values and size the fund to the real deposit.",
-  "gut": {
-    "stake_pct": 0.5,
-    "min_edge": 0.008,
-    "steam": 0.025,
-    "daily_cap": 5,
-    "daily_cap_high": 5,
-    "high_trust": 0.6,
-    "min_measured": 8,
-    "trust_per_clv": 15,
-    "trust_min": 0.1,
-    "trust_max": 0.75
-  },
-  "news_feeds": {
-    "Football": [
-      "https://feeds.bbci.co.uk/sport/football/rss.xml",
-      "https://feeds.bbci.co.uk/sport/football/championship/rss.xml",
-      "https://feeds.bbci.co.uk/sport/football/european/rss.xml",
-      "https://football-italia.net/feed/"
-    ],
-    "Basketball": [
-      "https://www.cbssports.com/rss/headlines/nba/",
-      "https://sports.yahoo.com/nba/rss.xml"
-    ],
-    "American football": [
-      "https://www.cbssports.com/rss/headlines/nfl/",
-      "https://sports.yahoo.com/nfl/rss.xml",
-      "https://sports.yahoo.com/college-football/rss.xml"
-    ]
-  },
-  "wild": {
-    "stake_pct": 0.25,
-    "min_odds": 4.5,
-    "max_odds": 15,
-    "min_edge": -0.03,
-    "per_day": 4,
-    "chase_stop": 0.4
-  },
-  "news_every_hours": 3,
-  "explore": {
-    "min_edge": 0.005,
-    "until": 8,
-    "stake_pct": 0.5,
-    "per_day": 3,
-    "retry_days": 60,
-    "adopt_bets": 3
-  },
-  "traits": {
-    "min_days": 1,
-    "min_bets": 2,
-    "min_base_bets": 0,
-    "min_gain": 0.0,
-    "drop_bets": 6,
-    "max_traits": 6
-  },
-  "selection": {
-    "date": "2026-12-04",
-    "min_bets": 30
-  },
-  "pounce": {
-    "max_edge": 0.4,
-    "stake_pct": 1.5,
-    "per_day": 4
-  },
-  "self_regulate": {
-    "min_measured": 8,
-    "good": 0.01
-  },
-  "free_will": {
-    "min_bets": 8,
-    "good_clv": 0.005,
-    "min_max_odds": 3.0,
-    "kelly_min": 0.3,
-    "kelly_max": 1.0
   }
 }
