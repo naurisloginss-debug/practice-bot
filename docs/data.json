@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:45:34Z",
+  "updated": "2026-12-03T05:01:02Z",
   "start_fund": 500,
   "order": [
     "lizard",
@@ -581,8 +581,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18898,
-  "last_scan": "2026-12-03@4",
+  "credits_left": 18889,
+  "last_scan": "2026-12-03@5",
   "strategies": {
     "lizard": {
       "name": "The Lizard",
@@ -3457,14 +3457,41 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T04:00:55Z",
-        "mood": "The numbers don't lie. Betting it.",
+        "t": "2026-12-03T05:01:02Z",
+        "mood": "The lines are tight tonight. No edge, no bet.",
         "mindset": "Nauris took the brakes off. Bigger bets, more of them, same standard: the numbers have to say yes. Only one of us goes live.",
         "looked": 23,
-        "placed": 2,
-        "wild_choice": "Took a shot: Washington Wizards at 4.80.",
+        "placed": 0,
+        "wild_choice": "Saw Missouri St Bears at 5.50. Tempting, but I passed. Not feeling it today.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "UC San Diego Tritons vs Cal Baptist Lancers",
+            "league": "College basketball (US)",
+            "pick": "Cal Baptist Lancers",
+            "odds": 7.61,
+            "book": "BetOnline.ag",
+            "edge": 0.0214,
+            "reason": "Odds 7.61 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Arkansas St Red Wolves vs Missouri St Bears",
+            "league": "College basketball (US)",
+            "pick": "Missouri St Bears",
+            "odds": 5.5,
+            "book": "888sport",
+            "edge": 0.0188,
+            "reason": "Odds 5.50 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Real Madrid vs FC Barcelona Bàsquet",
+            "league": "EuroLeague",
+            "pick": "FC Barcelona Bàsquet",
+            "odds": 4.7,
+            "book": "Betfair",
+            "edge": 0.0069,
+            "reason": "Odds 4.70 are outside my game (1.6–4.5)."
+          },
           {
             "game": "Anadolu Efes vs Valencia Basket",
             "league": "EuroLeague",
@@ -3473,33 +3500,6 @@
             "book": "GTbets",
             "edge": 0.0017,
             "reason": "Only +0.17% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "FC Bayern München vs Paris Basketball",
-            "league": "EuroLeague",
-            "pick": "Paris Basketball",
-            "odds": 2.06,
-            "book": "Unibet (NL)",
-            "edge": 0.0006,
-            "reason": "Only +0.06% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Fenerbahce SK vs KK Crvena zvezda",
-            "league": "EuroLeague",
-            "pick": "Fenerbahce SK",
-            "odds": 1.38,
-            "book": "Winamax (DE)",
-            "edge": -0.0032,
-            "reason": "Odds 1.38 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "Virtus Segafredo Bologna vs KK Partizan NIS",
-            "league": "EuroLeague",
-            "pick": "Virtus Segafredo Bologna",
-            "odds": 1.78,
-            "book": "LeoVegas (SE)",
-            "edge": -0.0076,
-            "reason": "I've learned to stay away from EuroLeague winner at these odds."
           }
         ]
       },
@@ -3815,14 +3815,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 6794,
+            "n": 6826,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
-            "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2328,
+            "n": 2334,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -3836,7 +3836,7 @@
           },
           {
             "conf": "solid",
-            "n": 732,
+            "n": 764,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 2% of its prices vs 1% across all bookmakers"
