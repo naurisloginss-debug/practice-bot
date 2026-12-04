@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:30:46Z",
+  "updated": "2026-12-04T02:45:32Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18381,
+  "credits_left": 18379,
   "last_scan": "2026-12-04@2",
   "strategies": {
     "quant": {
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 763.54,
+      "fund": 849.18,
       "lessons": [
         {
           "kind": "avoid",
@@ -302,12 +302,12 @@
         }
       ],
       "bets": 308,
-      "open": 30,
-      "won": 110,
-      "lost": 168,
-      "staked": 1967.82,
-      "profit": 263.54,
-      "roi": 0.1339,
+      "open": 26,
+      "won": 112,
+      "lost": 170,
+      "staked": 2029.37,
+      "profit": 349.18,
+      "roi": 0.1721,
       "avg_edge": 0.0269,
       "avg_clv": 0.0277,
       "beat_close": 0.6287,
@@ -1428,6 +1428,22 @@
         {
           "t": "2026-12-04T02:00:55Z",
           "fund": 763.54
+        },
+        {
+          "t": "2026-12-04T02:45:32Z",
+          "fund": 837.59
+        },
+        {
+          "t": "2026-12-04T02:45:32Z",
+          "fund": 830.71
+        },
+        {
+          "t": "2026-12-04T02:45:32Z",
+          "fund": 851.27
+        },
+        {
+          "t": "2026-12-04T02:45:32Z",
+          "fund": 849.18
         }
       ],
       "by_league": [
@@ -1452,8 +1468,8 @@
         {
           "name": "EuroLeague",
           "bets": 23,
-          "profit": -115.52,
-          "roi": -0.8557,
+          "profit": -29.88,
+          "roi": -0.152,
           "avg_clv": 0.0202,
           "beat_close": 0.6667,
           "clv_count": 18
@@ -1463,8 +1479,8 @@
         {
           "name": "Winner",
           "bets": 250,
-          "profit": 242.94,
-          "roi": 0.175,
+          "profit": 328.58,
+          "roi": 0.2267,
           "avg_clv": 0.0309,
           "beat_close": 0.6423,
           "clv_count": 246
@@ -1519,8 +1535,8 @@
         {
           "name": "Basketball",
           "bets": 308,
-          "profit": 263.54,
-          "roi": 0.1339,
+          "profit": 349.18,
+          "roi": 0.1721,
           "avg_clv": 0.0277,
           "beat_close": 0.6287,
           "clv_count": 272
@@ -1540,8 +1556,8 @@
       "wild": {
         "bets": 28,
         "won": 4,
-        "lost": 19,
-        "profit": 0.75,
+        "lost": 20,
+        "profit": -1.34,
         "best": 6.6,
         "avg_clv": 0.0443,
         "appetite": 0.55
@@ -1800,7 +1816,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0257,
+          "off": 0.0256,
           "bets": 24
         },
         {
@@ -1811,7 +1827,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0562,
-          "off": 0.0192,
+          "off": 0.0193,
           "bets": 38
         },
         {
@@ -1821,9 +1837,9 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.0308,
+          "on": 0.03,
           "off": 0.0252,
-          "bets": 46
+          "bets": 51
         }
       ],
       "self_rules": {
@@ -2064,7 +2080,7 @@
         ],
         "rules": 0,
         "studied": 1302,
-        "resolved": 1267
+        "resolved": 1272
       }
     }
   },
@@ -3156,12 +3172,12 @@
       "fair_odds": 2.016,
       "edge": 0.0145,
       "stake": 19.67,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.037,
       "clv": 0.0039,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 20.56,
+      "score": "Saski Baskonia 89 - 64 Maccabi Tel Aviv",
+      "settled_at": "2026-12-04T02:45:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Saski Baskonia at 49.6%. That makes the fair price 2.02.",
         "Betfair pays 2.10 (2.04 after the exchange fee). That is +1.5% above fair. My bar is +1.0%.",
@@ -3196,12 +3212,12 @@
       "fair_odds": 4.634,
       "edge": -0.0257,
       "stake": 2.09,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.938,
       "clv": 0.1465,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.09,
+      "score": "Real Madrid 89 - 77 FC Barcelona Bàsquet",
+      "settled_at": "2026-12-04T02:45:32Z",
       "thoughts": [
         "Wild one: FC Barcelona Bàsquet at 4.70. The market gives it 22%.",
         "Statistically silly. Doing it anyway, for science.",
@@ -3232,12 +3248,12 @@
       "fair_odds": 3.092,
       "edge": 0.0513,
       "stake": 32.91,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.986,
       "clv": 0.0883,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 74.05,
+      "score": "Hapoel Tel Aviv 74 - 83 Pallacanestro Olimpia Milano",
+      "settled_at": "2026-12-04T02:45:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Pallacanestro Olimpia Milano at 32.3%. That makes the fair price 3.09.",
         "Winamax (DE) pays 3.25. That is +5.1% above fair. My bar is +1.0%.",
@@ -3271,12 +3287,12 @@
       "fair_odds": 3.567,
       "edge": 0.0127,
       "stake": 6.88,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.489,
       "clv": 0.0354,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -6.88,
+      "score": "Fenerbahce SK 95 - 85 KK Crvena zvezda",
+      "settled_at": "2026-12-04T02:45:32Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates KK Crvena zvezda at 28.0%. That makes the fair price 3.57.",
         "Betfair pays 3.75 (3.61 after the exchange fee). That is +1.3% above fair. My bar is +1.0%.",
@@ -9894,10 +9910,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-03T02:45:32Z",
-      "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.80 → 0.81."
-    },
-    {
       "t": "2026-12-03T03:00:59Z",
       "text": "Placed 2 practice bets:\n- The Lizard 🎲 wild: **Draw** (Winner) in Wimborne Town FC vs Bradford City (FA Cup (England)) at 7.4 on Matchbook, stake 1.07, edge +10.6%\n- The Lizard 🎲 wild: **Draw** (Winner) in Plymouth Parkway FC vs Barnet FC (FA Cup (England)) at 5.3 on Betfair, stake 1.07, edge +4.2%"
     },
@@ -10012,6 +10024,10 @@
     {
       "t": "2026-12-04T02:00:55Z",
       "text": "Results:\n- Lost -14.52: Vermont Catamounts (Winner) in Vermont Catamounts vs Princeton Tigers (Vermont Catamounts 73 - 78 Princeton Tigers)"
+    },
+    {
+      "t": "2026-12-04T02:45:32Z",
+      "text": "Results:\n- Won +74.05: Pallacanestro Olimpia Milano (Winner) in Hapoel Tel Aviv vs Pallacanestro Olimpia Milano (Hapoel Tel Aviv 74 - 83 Pallacanestro Olimpia Milano)\n- Lost -6.88: KK Crvena zvezda (Winner) in Fenerbahce SK vs KK Crvena zvezda (Fenerbahce SK 95 - 85 KK Crvena zvezda)\n- Won +20.56: Saski Baskonia (Winner) in Saski Baskonia vs Maccabi Tel Aviv (Saski Baskonia 89 - 64 Maccabi Tel Aviv)\n- Lost -2.09: FC Barcelona Bàsquet (Winner) in Real Madrid vs FC Barcelona Bàsquet (Real Madrid 89 - 77 FC Barcelona Bàsquet)"
     }
   ]
 }
