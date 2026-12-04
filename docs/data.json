@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:45:37Z",
+  "updated": "2026-12-04T14:00:58Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -140,7 +140,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 204
+            "now": 206
           },
           {
             "text": "Bets checked against the market",
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18264,
-  "last_scan": "2026-12-04@13",
+  "credits_left": 18255,
+  "last_scan": "2026-12-04@14",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -1690,23 +1690,14 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T13:01:00Z",
-        "mood": "The numbers say yes. Partner, this one's worth it.",
+        "t": "2026-12-04T14:00:58Z",
+        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 15,
-        "placed": 2,
+        "looked": 17,
+        "placed": 0,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "Marist Red Foxes vs Sacred Heart Pioneers",
-            "league": "College basketball (US)",
-            "pick": "Sacred Heart Pioneers",
-            "odds": 2.49,
-            "book": "BetOnline.ag",
-            "edge": 0.0198,
-            "reason": "Only +1.98% edge. I need +2.0% before I move."
-          },
           {
             "game": "Žalgiris vs Dubai Basketball",
             "league": "EuroLeague",
@@ -1717,22 +1708,31 @@
             "reason": "Only +1.31% edge. I need +2.0% before I move."
           },
           {
-            "game": "Illinois Fighting Illini vs UConn Huskies",
-            "league": "College basketball (US)",
-            "pick": "UConn Huskies",
-            "odds": 3.0,
-            "book": "BetOnline.ag",
-            "edge": 0.0093,
-            "reason": "Only +0.93% edge. I need +2.0% before I move."
+            "game": "Beşiktaş J.K. vs Panathinaikos",
+            "league": "EuroLeague",
+            "pick": "Panathinaikos",
+            "odds": 1.42,
+            "book": "Unibet (SE)",
+            "edge": -0.0048,
+            "reason": "Odds 1.42 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Seton Hall Pirates vs Kansas St Wildcats",
+            "game": "Canisius Golden Griffins vs Rider Broncs",
             "league": "College basketball (US)",
-            "pick": "Over 146.5",
-            "odds": 2.0,
-            "book": "Unibet (NL)",
-            "edge": 0.0,
+            "pick": "Over 140.5",
+            "odds": 1.92,
+            "book": "GTbets",
+            "edge": -0.0149,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Olympiacos vs ASVEL Lyon Villeurbanne",
+            "league": "EuroLeague",
+            "pick": "Over 175.5",
+            "odds": 1.92,
+            "book": "GTbets",
+            "edge": -0.0151,
+            "reason": "I've learned to stay away from EuroLeague total at these odds."
           }
         ]
       },
@@ -2081,7 +2081,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7958,
+            "n": 7992,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2095,7 +2095,7 @@
           },
           {
             "conf": "solid",
-            "n": 1228,
+            "n": 1236,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -2151,7 +2151,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1312,
+        "studied": 1314,
         "resolved": 1297
       }
     }
