@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:45:35Z",
+  "updated": "2026-12-04T02:00:55Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18396,
-  "last_scan": "2026-12-04@1",
+  "credits_left": 18385,
+  "last_scan": "2026-12-04@2",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 778.06,
+      "fund": 763.54,
       "lessons": [
         {
           "kind": "avoid",
@@ -302,12 +302,12 @@
         }
       ],
       "bets": 308,
-      "open": 31,
+      "open": 30,
       "won": 110,
-      "lost": 167,
-      "staked": 1953.3,
-      "profit": 278.06,
-      "roi": 0.1424,
+      "lost": 168,
+      "staked": 1967.82,
+      "profit": 263.54,
+      "roi": 0.1339,
       "avg_edge": 0.0269,
       "avg_clv": 0.0282,
       "beat_close": 0.6264,
@@ -1424,6 +1424,10 @@
         {
           "t": "2026-12-03T20:30:48Z",
           "fund": 778.06
+        },
+        {
+          "t": "2026-12-04T02:00:55Z",
+          "fund": 763.54
         }
       ],
       "by_league": [
@@ -1439,8 +1443,8 @@
         {
           "name": "College basketball (US)",
           "bets": 197,
-          "profit": 339.21,
-          "roi": 0.2363,
+          "profit": 324.69,
+          "roi": 0.2239,
           "avg_clv": 0.0259,
           "beat_close": 0.6369,
           "clv_count": 168
@@ -1468,8 +1472,8 @@
         {
           "name": "Winner",
           "bets": 250,
-          "profit": 257.46,
-          "roi": 0.1874,
+          "profit": 242.94,
+          "roi": 0.175,
           "avg_clv": 0.0314,
           "beat_close": 0.6446,
           "clv_count": 242
@@ -1515,8 +1519,8 @@
         {
           "name": "Basketball",
           "bets": 308,
-          "profit": 278.06,
-          "roi": 0.1424,
+          "profit": 263.54,
+          "roi": 0.1339,
           "avg_clv": 0.0282,
           "beat_close": 0.6264,
           "clv_count": 265
@@ -1598,10 +1602,10 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T01:01:31Z",
+        "t": "2026-12-04T02:00:55Z",
         "mood": "No edge tonight, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 13,
+        "looked": 7,
         "placed": 0,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
@@ -1616,15 +1620,6 @@
             "reason": "Only +0.14% edge. I need +2.0% before I move."
           },
           {
-            "game": "Long Beach St 49ers vs Utah Valley Wolverines",
-            "league": "College basketball (US)",
-            "pick": "Long Beach St 49ers",
-            "odds": 3.49,
-            "book": "BetOnline.ag",
-            "edge": 0.0003,
-            "reason": "Only +0.03% edge. I need +2.0% before I move."
-          },
-          {
             "game": "Olympiacos vs ASVEL Lyon Villeurbanne",
             "league": "EuroLeague",
             "pick": "Over 173.5",
@@ -1636,11 +1631,20 @@
           {
             "game": "Dallas Mavericks vs San Antonio Spurs",
             "league": "NBA",
-            "pick": "Over 222.5",
-            "odds": 1.92,
-            "book": "GTbets",
-            "edge": -0.0178,
-            "reason": "I've learned to stay away from NBA total at these odds."
+            "pick": "San Antonio Spurs",
+            "odds": 1.32,
+            "book": "Betfair",
+            "edge": -0.017,
+            "reason": "Odds 1.32 are outside my game (1.6–4.5)."
+          },
+          {
+            "game": "Beşiktaş J.K. vs Panathinaikos",
+            "league": "EuroLeague",
+            "pick": "Panathinaikos",
+            "odds": 1.42,
+            "book": "Marathon Bet",
+            "edge": -0.0176,
+            "reason": "Odds 1.42 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -1989,31 +1993,31 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7726,
+            "n": 7730,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2600,
+            "n": 2606,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1112,
+            "n": 1122,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1009,
+            "n": 1011,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 1009 games"
+            "detail": "49% happened, 50% priced, 1011 games"
           },
           {
             "conf": "solid",
@@ -2045,22 +2049,22 @@
           },
           {
             "conf": "watching",
-            "n": 772,
-            "z": 1.6087469397485028,
+            "n": 773,
+            "z": 1.6408469694133754,
             "text": "Home wins in College basketball (US) happen less often than priced.",
-            "detail": "58% happened vs 61% priced, 772 games"
+            "detail": "58% happened vs 61% priced, 773 games"
           },
           {
             "conf": "watching",
-            "n": 772,
-            "z": 1.6087469397485028,
+            "n": 773,
+            "z": 1.640846969413372,
             "text": "Away wins in College basketball (US) happen more often than priced.",
-            "detail": "42% happened vs 39% priced, 772 games"
+            "detail": "42% happened vs 39% priced, 773 games"
           }
         ],
         "rules": 0,
         "studied": 1302,
-        "resolved": 1265
+        "resolved": 1267
       }
     }
   },
@@ -3111,12 +3115,12 @@
       "fair_odds": 2.267,
       "edge": 0.0144,
       "stake": 14.52,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.586,
       "clv": -0.1106,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -14.52,
+      "score": "Vermont Catamounts 73 - 78 Princeton Tigers",
+      "settled_at": "2026-12-04T02:00:55Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Vermont Catamounts at 44.1%. That makes the fair price 2.27.",
         "Unibet (NL) pays 2.30. That is +1.4% above fair. My bar is +1.0%.",
@@ -9890,10 +9894,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-03T02:01:05Z",
-      "text": "Results:\n- Won +45.59: New Hampshire Wildcats (Winner) in New Hampshire Wildcats vs Harvard Crimson (New Hampshire Wildcats 55 - 48 Harvard Crimson)"
-    },
-    {
       "t": "2026-12-03T02:45:32Z",
       "text": "🧠 🦎 The Lizard rewrote its own rules: boldness 0.80 → 0.81."
     },
@@ -10008,6 +10008,10 @@
     {
       "t": "2026-12-04T00:00:58Z",
       "text": "🎯 🧮 The Quant's challenge today: 🎯 Precision day. Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market."
+    },
+    {
+      "t": "2026-12-04T02:00:55Z",
+      "text": "Results:\n- Lost -14.52: Vermont Catamounts (Winner) in Vermont Catamounts vs Princeton Tigers (Vermont Catamounts 73 - 78 Princeton Tigers)"
     }
   ]
 }
