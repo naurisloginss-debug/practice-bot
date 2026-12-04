@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:45:42Z",
+  "updated": "2026-12-04T01:01:31Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -34,7 +34,7 @@
       "quant": {
         "iq": 165,
         "iq_gain": 7,
-        "streak": 1,
+        "streak": 2,
         "best_streak": 9,
         "achievements": [
           {
@@ -145,12 +145,12 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 95
+            "now": 96
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 66,
+            "now": 67,
             "unit": "%",
             "pending": false
           }
@@ -214,14 +214,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 171,
+          "measured": 172,
           "need": 0,
           "clv": 0.0299,
-          "cautious": 0.0242,
-          "beat": 0.6725,
+          "cautious": 0.0243,
+          "beat": 0.6744,
           "challenges": 0.762,
           "traits": 3,
-          "score": 37.47
+          "score": 37.57
         }
       ],
       "ranking": [
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18408,
-  "last_scan": "2026-12-04@0",
+  "credits_left": 18397,
+  "last_scan": "2026-12-04@1",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -288,7 +288,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+2.9% vs the market, beat it on 68% of 124 bets"
+          "detail": "+3.0% vs the market, beat it on 68% of 125 bets"
         },
         {
           "kind": "favour",
@@ -298,7 +298,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: College basketball (US) · winner",
-          "detail": "+3.4% vs the market, beat it on 69% of 107 bets"
+          "detail": "+3.4% vs the market, beat it on 69% of 108 bets"
         }
       ],
       "bets": 308,
@@ -309,9 +309,9 @@
       "profit": 278.06,
       "roi": 0.1424,
       "avg_edge": 0.0269,
-      "avg_clv": 0.0287,
-      "beat_close": 0.6274,
-      "clv_count": 263,
+      "avg_clv": 0.0288,
+      "beat_close": 0.6288,
+      "clv_count": 264,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -1441,9 +1441,9 @@
           "bets": 197,
           "profit": 339.21,
           "roi": 0.2363,
-          "avg_clv": 0.0266,
-          "beat_close": 0.6386,
-          "clv_count": 166
+          "avg_clv": 0.0267,
+          "beat_close": 0.6407,
+          "clv_count": 167
         },
         {
           "name": "EuroLeague",
@@ -1462,8 +1462,8 @@
           "profit": 257.46,
           "roi": 0.1874,
           "avg_clv": 0.032,
-          "beat_close": 0.6458,
-          "clv_count": 240
+          "beat_close": 0.6473,
+          "clv_count": 241
         },
         {
           "name": "Player assists",
@@ -1517,9 +1517,9 @@
           "bets": 308,
           "profit": 278.06,
           "roi": 0.1424,
-          "avg_clv": 0.0287,
-          "beat_close": 0.6274,
-          "clv_count": 263
+          "avg_clv": 0.0288,
+          "beat_close": 0.6288,
+          "clv_count": 264
         }
       ],
       "gut": {
@@ -1598,10 +1598,10 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T00:00:58Z",
+        "t": "2026-12-04T01:01:31Z",
         "mood": "No edge tonight, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 16,
+        "looked": 13,
         "placed": 0,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
@@ -1610,17 +1610,17 @@
             "game": "Atlanta Hawks vs Philadelphia 76ers",
             "league": "NBA",
             "pick": "Atlanta Hawks",
-            "odds": 2.06,
-            "book": "MyBookie.ag",
-            "edge": 0.0063,
-            "reason": "Only +0.63% edge. I need +2.0% before I move."
+            "odds": 2.05,
+            "book": "Winamax (DE)",
+            "edge": 0.0014,
+            "reason": "Only +0.14% edge. I need +2.0% before I move."
           },
           {
-            "game": "Portland Trail Blazers vs Utah Jazz",
-            "league": "NBA",
-            "pick": "Utah Jazz +10.5",
-            "odds": 1.98,
-            "book": "Matchbook",
+            "game": "Long Beach St 49ers vs Utah Valley Wolverines",
+            "league": "College basketball (US)",
+            "pick": "Long Beach St 49ers",
+            "odds": 3.49,
+            "book": "BetOnline.ag",
             "edge": 0.0003,
             "reason": "Only +0.03% edge. I need +2.0% before I move."
           },
@@ -1634,12 +1634,12 @@
             "reason": "I've learned to stay away from EuroLeague total at these odds."
           },
           {
-            "game": "Portland Trail Blazers vs Utah Jazz",
+            "game": "Dallas Mavericks vs San Antonio Spurs",
             "league": "NBA",
-            "pick": "Over 225.5",
-            "odds": 1.91,
-            "book": "Unibet (NL)",
-            "edge": -0.0033,
+            "pick": "Over 222.5",
+            "odds": 1.92,
+            "book": "GTbets",
+            "edge": -0.0178,
             "reason": "I've learned to stay away from NBA total at these odds."
           }
         ]
@@ -1650,9 +1650,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 171,
+        "measured": 172,
         "clv": 0.0299,
-        "beat": 0.6725,
+        "beat": 0.6744,
         "cold": false
       },
       "explorer": {
@@ -1989,21 +1989,21 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7708,
+            "n": 7726,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2594,
+            "n": 2600,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1102,
+            "n": 1112,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -2024,10 +2024,10 @@
           },
           {
             "conf": "solid",
-            "n": 190,
+            "n": 191,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 65% of the time.",
-            "detail": "190 bets measured"
+            "detail": "191 bets measured"
           },
           {
             "conf": "solid",
@@ -2519,8 +2519,8 @@
       "edge": 0.026,
       "stake": 24.38,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.32,
+      "clv": 0.0347,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
