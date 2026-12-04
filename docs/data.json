@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:45:32Z",
+  "updated": "2026-12-04T00:00:58Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -34,7 +34,7 @@
       "quant": {
         "iq": 164,
         "iq_gain": 6,
-        "streak": 1,
+        "streak": 3,
         "best_streak": 9,
         "achievements": [
           {
@@ -140,17 +140,17 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 193
+            "now": 194
           },
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 84
+            "now": 86
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 68,
+            "now": 69,
             "unit": "%",
             "pending": false
           }
@@ -208,7 +208,7 @@
     "week_start": "2026-11-30",
     "race": {
       "date": "2026-12-04",
-      "days_left": 1,
+      "days_left": 0,
       "min_bets": 30,
       "rows": [
         {
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18424,
-  "last_scan": "2026-12-03@23",
+  "credits_left": 18413,
+  "last_scan": "2026-12-04@0",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -245,7 +245,7 @@
       "risk": {
         "kelly": 1.0,
         "max_stake_pct": 15,
-        "min_edge": 0.01,
+        "min_edge": 0.02,
         "odds": [
           1.6,
           4.5
@@ -310,8 +310,8 @@
       "roi": 0.1424,
       "avg_edge": 0.0269,
       "avg_clv": 0.0297,
-      "beat_close": 0.631,
-      "clv_count": 252,
+      "beat_close": 0.6339,
+      "clv_count": 254,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -1432,18 +1432,18 @@
           "bets": 88,
           "profit": 54.37,
           "roi": 0.1421,
-          "avg_clv": 0.0361,
-          "beat_close": 0.5946,
-          "clv_count": 74
+          "avg_clv": 0.0366,
+          "beat_close": 0.6,
+          "clv_count": 75
         },
         {
           "name": "College basketball (US)",
           "bets": 197,
           "profit": 339.21,
           "roi": 0.2363,
-          "avg_clv": 0.0277,
-          "beat_close": 0.6438,
-          "clv_count": 160
+          "avg_clv": 0.0276,
+          "beat_close": 0.646,
+          "clv_count": 161
         },
         {
           "name": "EuroLeague",
@@ -1461,9 +1461,9 @@
           "bets": 250,
           "profit": 257.46,
           "roi": 0.1874,
-          "avg_clv": 0.0331,
-          "beat_close": 0.6509,
-          "clv_count": 232
+          "avg_clv": 0.0332,
+          "beat_close": 0.6538,
+          "clv_count": 234
         },
         {
           "name": "Spread",
@@ -1518,16 +1518,16 @@
           "profit": 278.06,
           "roi": 0.1424,
           "avg_clv": 0.0297,
-          "beat_close": 0.631,
-          "clv_count": 252
+          "beat_close": 0.6339,
+          "clv_count": 254
         }
       ],
       "gut": {
         "bets": 47,
-        "measured": 42,
-        "avg_clv": 0.0198,
-        "beat": 0.5714,
-        "trust": 0.697,
+        "measured": 43,
+        "avg_clv": 0.0194,
+        "beat": 0.5814,
+        "trust": 0.691,
         "base": 0.4,
         "won": 17,
         "lost": 25,
@@ -1539,7 +1539,7 @@
         "lost": 19,
         "profit": 0.75,
         "best": 6.6,
-        "avg_clv": 0.0464,
+        "avg_clv": 0.0475,
         "appetite": 0.55
       },
       "pounce": {
@@ -1598,31 +1598,31 @@
         ]
       },
       "diary": {
-        "t": "2026-12-03T23:00:59Z",
+        "t": "2026-12-04T00:00:58Z",
         "mood": "No edge tonight, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 25,
+        "looked": 16,
         "placed": 0,
-        "wild_choice": null,
+        "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
           {
-            "game": "UC San Diego Tritons vs Cal Baptist Lancers",
-            "league": "College basketball (US)",
-            "pick": "Under 147.5",
-            "odds": 1.92,
-            "book": "Unibet (NL)",
-            "edge": 0.0002,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
-          {
             "game": "Atlanta Hawks vs Philadelphia 76ers",
             "league": "NBA",
-            "pick": "Philadelphia 76ers",
-            "odds": 1.92,
-            "book": "Unibet (NL)",
-            "edge": -0.0008,
-            "reason": "I've learned to stay away from NBA winner at these odds."
+            "pick": "Atlanta Hawks",
+            "odds": 2.06,
+            "book": "MyBookie.ag",
+            "edge": 0.0063,
+            "reason": "Only +0.63% edge. I need +2.0% before I move."
+          },
+          {
+            "game": "Portland Trail Blazers vs Utah Jazz",
+            "league": "NBA",
+            "pick": "Utah Jazz +10.5",
+            "odds": 1.98,
+            "book": "Matchbook",
+            "edge": 0.0003,
+            "reason": "Only +0.03% edge. I need +2.0% before I move."
           },
           {
             "game": "Olympiacos vs ASVEL Lyon Villeurbanne",
@@ -1634,13 +1634,13 @@
             "reason": "I've learned to stay away from EuroLeague total at these odds."
           },
           {
-            "game": "Nicholls St Colonels vs UT Rio Grande Valley Vaqueros",
-            "league": "College basketball (US)",
-            "pick": "UT Rio Grande Valley Vaqueros",
-            "odds": 1.71,
-            "book": "GTbets",
-            "edge": -0.0086,
-            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
+            "game": "Portland Trail Blazers vs Utah Jazz",
+            "league": "NBA",
+            "pick": "Over 225.5",
+            "odds": 1.91,
+            "book": "Unibet (NL)",
+            "edge": -0.0033,
+            "reason": "I've learned to stay away from NBA total at these odds."
           }
         ]
       },
@@ -1669,18 +1669,28 @@
       },
       "challenge": {
         "today": {
-          "day": "2026-12-03",
-          "id": "new_ground",
-          "emoji": "🗺️",
-          "title": "New ground",
-          "text": "Make a bet in the bet type I use least: spread.",
-          "status": "done",
+          "day": "2026-12-04",
+          "id": "precision",
+          "emoji": "🎯",
+          "title": "Precision day",
+          "text": "Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market.",
+          "status": "active",
           "market": "spreads",
-          "target": 170,
-          "league": null,
-          "detail": "Bet Cal Baptist Lancers +12.5 (spread)."
+          "target": 201,
+          "league": null
         },
         "recent": [
+          {
+            "day": "2026-12-04",
+            "id": "precision",
+            "emoji": "🎯",
+            "title": "Precision day",
+            "text": "Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market.",
+            "status": "active",
+            "market": "spreads",
+            "target": 201,
+            "league": null
+          },
           {
             "day": "2026-12-03",
             "id": "new_ground",
@@ -1764,18 +1774,6 @@
             "target": 89,
             "league": null,
             "detail": "1 bet beat the market."
-          },
-          {
-            "day": "2026-11-26",
-            "id": "new_ground",
-            "emoji": "🗺️",
-            "title": "New ground",
-            "text": "Make a bet in the bet type I use least: spread.",
-            "status": "done",
-            "market": "spreads",
-            "target": 88,
-            "league": null,
-            "detail": "Bet Colorado St Rams +4 (spread)."
           }
         ],
         "done": 16,
@@ -1982,26 +1980,30 @@
           {
             "d": "2026-12-03",
             "iq": 164
+          },
+          {
+            "d": "2026-12-04",
+            "iq": 164
           }
         ],
         "facts": [
           {
             "conf": "solid",
-            "n": 7684,
+            "n": 7708,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2586,
+            "n": 2594,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 1092,
+            "n": 1102,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -2057,7 +2059,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1301,
+        "studied": 1302,
         "resolved": 1265
       }
     }
@@ -2957,8 +2959,8 @@
       "edge": -0.0122,
       "stake": 1.83,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 4.472,
+      "clv": 0.0733,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -2995,8 +2997,8 @@
       "edge": 0.0025,
       "stake": 4.18,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.115,
+      "clv": 0.0025,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -9889,10 +9891,6 @@
   "log": [
     {
       "t": "2026-12-03T02:01:05Z",
-      "text": "Placed 1 practice bet:\n- The Shark: **UCLA Bruins +14** (Spread) in Indiana Hoosiers vs UCLA Bruins (College football (US)) at 1.97 on Unibet (NL), stake 5.33, edge +1.1%"
-    },
-    {
-      "t": "2026-12-03T02:01:05Z",
       "text": "Results:\n- Won +45.59: New Hampshire Wildcats (Winner) in New Hampshire Wildcats vs Harvard Crimson (New Hampshire Wildcats 55 - 48 Harvard Crimson)"
     },
     {
@@ -10006,6 +10004,10 @@
     {
       "t": "2026-12-03T22:00:59Z",
       "text": "🏀 Player props: placed 6 practice bets after checking 5 NBA games:\n- **Jalen Smith Over 2.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.55 on BetRivers, edge +4.2%, at Optibet take it at 2.50 or higher\n- **Matas Buzelis Under 1.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.35 on BetMGM, edge +2.4%, at Optibet take it at 2.34 or higher\n- **Jalen Smith Under 14.5 pts** in Chicago Bulls vs Cleveland Cavaliers at 2.15 on Bovada, edge +3.2%, at Optibet take it at 2.12 or higher\n- **Deni Avdija Over 5.5 ast** in Portland Trail Blazers vs Utah Jazz at 2.1 on BetRivers, edge +2.6%, at Optibet take it at 2.09 or higher\n- **Toumani Camara Over 4.5 reb** in Portland Trail Blazers vs Utah Jazz at 1.93 on BetRivers, edge +3.2%, at Optibet take it at 1.91 or higher\n- **Sidy Cissoko Over 3.5 reb** in Portland Trail Blazers vs Utah Jazz at 1.97 on BetRivers, edge +2.4%, at Optibet take it at 1.96 or higher"
+    },
+    {
+      "t": "2026-12-04T00:00:58Z",
+      "text": "🎯 🧮 The Quant's challenge today: 🎯 Precision day. Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market."
     }
   ]
 }
