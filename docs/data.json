@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:45:35Z",
+  "updated": "2026-12-04T12:01:09Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18284,
-  "last_scan": "2026-12-04@11",
+  "credits_left": 18275,
+  "last_scan": "2026-12-04@12",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,8 +301,8 @@
           "detail": "+3.3% vs the market, beat it on 69% of 111 bets"
         }
       ],
-      "bets": 309,
-      "open": 9,
+      "bets": 310,
+      "open": 10,
       "won": 121,
       "lost": 179,
       "staked": 2235.85,
@@ -1530,7 +1530,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 197,
+          "bets": 198,
           "profit": 414.14,
           "roi": 0.2531,
           "avg_clv": 0.0255,
@@ -1550,7 +1550,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 251,
+          "bets": 252,
           "profit": 377.78,
           "roi": 0.2309,
           "avg_clv": 0.0308,
@@ -1606,7 +1606,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 309,
+          "bets": 310,
           "profit": 418.16,
           "roi": 0.187,
           "avg_clv": 0.0276,
@@ -1690,14 +1690,32 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T11:00:59Z",
-        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
+        "t": "2026-12-04T12:01:09Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 15,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Loyola Marymount Lions vs Hawai'i Rainbow Warriors",
+            "league": "College basketball (US)",
+            "pick": "Hawai'i Rainbow Warriors",
+            "odds": 2.48,
+            "book": "LeoVegas (SE)",
+            "edge": 0.0157,
+            "reason": "Only +1.57% edge. I need +2.0% before I move."
+          },
+          {
+            "game": "Žalgiris vs Dubai Basketball",
+            "league": "EuroLeague",
+            "pick": "Dubai Basketball",
+            "odds": 2.48,
+            "book": "Marathon Bet",
+            "edge": 0.0131,
+            "reason": "Only +1.31% edge. I need +2.0% before I move."
+          },
           {
             "game": "North Texas Mean Green vs Bradley Braves",
             "league": "College basketball (US)",
@@ -1708,31 +1726,13 @@
             "reason": "Odds 4.70 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Loyola Marymount Lions vs Hawai'i Rainbow Warriors",
+            "game": "Iona Gaels vs Quinnipiac Bobcats",
             "league": "College basketball (US)",
-            "pick": "Hawai'i Rainbow Warriors",
-            "odds": 2.51,
+            "pick": "Quinnipiac Bobcats",
+            "odds": 2.49,
             "book": "BetOnline.ag",
-            "edge": 0.0103,
-            "reason": "Only +1.03% edge. I need +2.0% before I move."
-          },
-          {
-            "game": "Beşiktaş J.K. vs Panathinaikos",
-            "league": "EuroLeague",
-            "pick": "Under 168",
-            "odds": 1.91,
-            "book": "BetOnline.ag",
-            "edge": -0.0054,
-            "reason": "I've learned to stay away from EuroLeague total at these odds."
-          },
-          {
-            "game": "Siena Saints vs Merrimack Warriors",
-            "league": "College basketball (US)",
-            "pick": "Siena Saints",
-            "odds": 1.54,
-            "book": "BetOnline.ag",
-            "edge": -0.0126,
-            "reason": "Odds 1.54 are outside my game (1.6–4.5)."
+            "edge": 0.0047,
+            "reason": "Only +0.47% edge. I need +2.0% before I move."
           }
         ]
       },
@@ -2081,7 +2081,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7906,
+            "n": 7932,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2095,7 +2095,7 @@
           },
           {
             "conf": "solid",
-            "n": 1212,
+            "n": 1220,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -2157,6 +2157,48 @@
     }
   },
   "bets": [
+    {
+      "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T12:01:09Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+      "game": "Loyola Marymount Lions vs Hawai'i Rainbow Warriors",
+      "home": "Loyola Marymount Lions",
+      "away": "Hawai'i Rainbow Warriors",
+      "start": "2026-12-05T03:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Hawai'i Rainbow Warriors",
+      "point": null,
+      "pick": "Hawai'i Rainbow Warriors",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.51,
+      "eff_odds": 2.51,
+      "fair_odds": 2.442,
+      "edge": 0.028,
+      "stake": 28.74,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Hawai'i Rainbow Warriors at 41.0%. That makes the fair price 2.44.",
+        "BetOnline.ag pays 2.51. That is +2.8% above fair. My bar is +2.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.9% of my fund. I play 1× Kelly, capped at 15%: 28.74 of my 918.16.",
+        "I read 3 articles about Hawai'i Rainbow Warriors lately (bad news for them): “Kings owner fires 9th head coach in 13 years. Will he look to Warriors again for successor?”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.0313,
+      "min_odds_real": 2.49
+    },
     {
       "id": "efc7c7c4a8de1f77ebb8ecd5d7282038-quant-h2h",
       "strategy": "quant",
@@ -9943,57 +9985,9 @@
         "Statistically silly. Doing it anyway, for science.",
         "My choice, tiny stake: 1.15 (0.25% of my fund). Kept out of my serious record."
       ]
-    },
-    {
-      "id": "17f31499f145cd9d3232819395d29448-quant-h2h-wild",
-      "strategy": "quant",
-      "placed_at": "2026-11-23T21:00:58Z",
-      "wild": true,
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "17f31499f145cd9d3232819395d29448",
-      "game": "Sacramento Kings vs San Antonio Spurs",
-      "home": "Sacramento Kings",
-      "away": "San Antonio Spurs",
-      "start": "2026-11-24T03:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Sacramento Kings",
-      "point": null,
-      "pick": "Sacramento Kings",
-      "book": "Matchbook",
-      "book_key": "matchbook",
-      "odds": 6.0,
-      "eff_odds": 5.9,
-      "fair_odds": 5.513,
-      "edge": 0.0702,
-      "stake": 1.15,
-      "status": "lost",
-      "closing_fair_odds": 3.566,
-      "clv": 0.6544,
-      "profit": -1.15,
-      "score": "Sacramento Kings 107 - 123 San Antonio Spurs",
-      "settled_at": "2026-11-24T09:15:42Z",
-      "thoughts": [
-        "Wild one: Sacramento Kings at 6.00. The market gives it 18%.",
-        "Feeling sharp after beating the market 9 times in a row.",
-        "Statistically silly. Doing it anyway, for science.",
-        "I read 1 article about Sacramento Kings lately (nothing that changes much): “Game Preview: San Antonio Spurs vs. Sacramento Kings”",
-        "I read 2 articles about San Antonio Spurs lately (nothing that changes much): “Game Preview: San Antonio Spurs vs. Sacramento Kings”",
-        "My choice, tiny stake: 1.15 (0.25% of my fund). Kept out of my serious record."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T06:00:58Z",
-      "text": "Placed 3 practice bets:\n- The Lizard: **FC Dallas** (Winner) in FC Dallas vs St. Louis City SC (MLS (USA)) at 2.23 on GTbets, stake 17.42, edge +3.3%\n- The Lizard 🧭 scout: **Under 2.5** (Total) in Sheffield United vs West Ham United (Championship (England 2)) at 2.0 on William Hill, stake 2.36, edge +1.6%\n- The Quant 🎲 wild: **Cal Baptist Lancers** (Winner) in UC San Diego Tritons vs Cal Baptist Lancers (College basketball (US)) at 7.61 on BetOnline.ag, stake 1.83, edge +1.8%"
-    },
-    {
-      "t": "2026-12-03T08:15:36Z",
-      "text": "Results:\n- Lost -9.89: Buffalo Bulls (Winner) in Western Michigan Broncos vs Buffalo Bulls (Western Michigan Broncos 75 - 64 Buffalo Bulls)\n- Lost -20.64: Charleston Cougars (Winner) in Charlotte 49ers vs Charleston Cougars (Charlotte 49ers 75 - 65 Charleston Cougars)\n- Won +8.61: Ohio State Buckeyes +7.5 (Spread) in Nebraska Cornhuskers vs Ohio State Buckeyes (Nebraska Cornhuskers 75 - 85 Ohio State Buckeyes)\n- Won +30.66: Ohio State Buckeyes (Winner) in Nebraska Cornhuskers vs Ohio State Buckeyes (Nebraska Cornhuskers 75 - 85 Ohio State Buckeyes)\n- Won +17.85: California Golden Bears (Winner) in Utah Utes vs California Golden Bears (Utah Utes 74 - 78 California Golden Bears)\n- Lost -4.69: Louisiana Tech Bulldogs (Winner) in Texas State Bobcats vs Louisiana Tech Bulldogs (Texas State Bobcats 82 - 54 Louisiana Tech Bulldogs)\n- Lost -2.54: SIU-Edwardsville Cougars (Winner) in Indiana St Sycamores vs SIU-Edwardsville Cougars (Indiana St Sycamores 69 - 55 SIU-Edwardsville Cougars)\n- Lost -1.27: Dartmouth Big Green (Winner) in Davidson Wildcats vs Dartmouth Big Green (Davidson Wildcats 74 - 59 Dartmouth Big Green)\n- Lost -6.87: Valparaiso Beacons (Winner) in UIC Flames vs Valparaiso Beacons (UIC Flames 79 - 70 Valparaiso Beacons)\n- Lost -2.54: Massachusetts Minutemen (Winner) in Eastern Michigan Eagles vs Massachusetts Minutemen (Eastern Michigan Eagles 68 - 64 Massachusetts Minutemen)\n- Lost -1.27: Stanford Cardinal (Winner) in Texas A&M Aggies vs Stanford Cardinal (Texas A&M Aggies 75 - 72 Stanford Cardinal)\n- Won +7.22: Northern Kentucky Norse (Winner) in Oakland Golden Grizzlies vs Northern Kentucky Norse (Oakland Golden Grizzlies 75 - 84 Northern Kentucky Norse)\n- Lost -1.57: Fresno St Bulldogs (Winner) in Santa Clara Broncos vs Fresno St Bulldogs (Santa Clara Broncos 101 - 76 Fresno St Bulldogs)\n- Won +12.35: Toledo Rockets (Winner) in Ohio Bobcats vs Toledo Rockets (Ohio Bobcats 82 - 85 Toledo Rockets)\n- Lost -6.31: Minnesota Golden Gophers (Winner) in Michigan St Spartans vs Minnesota Golden Gophers (Michigan St Spartans 81 - 67 Minnesota Golden Gophers)\n- Lost -16.42: Alabama Crimson Tide (Winner) in Miami Hurricanes vs Alabama Crimson Tide (Miami Hurricanes 101 - 68 Alabama Crimson Tide)\n- Lost -10.99: Robert Morris Colonials (Winner) in IUPUI Jaguars vs Robert Morris Colonials (IUPUI Jaguars 70 - 67 Robert Morris Colonials)\n- Lost -9.03: George Mason Patriots (Winner) in High Point Panthers vs George Mason Patriots (High Point Panthers 72 - 49 George Mason Patriots)\n- Won +51.23: South Carolina Upstate Spartans (Winner) in South Carolina Upstate Spartans vs Georgia Southern Eagles (South Carolina Upstate Spartans 88 - 81 Georgia Southern Eagles)\n- Lost -10.84: Marshall Thundering Herd (Winner) in Marshall Thundering Herd vs UNC Wilmington Seahawks (Marshall Thundering Herd 75 - 86 UNC Wilmington Seahawks)\n- Won +5.16: Saint Peter's Peacocks (Winner) in Manhattan Jaspers vs Saint Peter's Peacocks (Manhattan Jaspers 72 - 79 Saint Peter's Peacocks)\n- Won +30.75: Cornell Big Red (Winner) in LIU Sharks vs Cornell Big Red (LIU Sharks 81 - 92 Cornell Big Red)\n- Won +3.50: Florida Atlantic Owls (Winner) in Florida Int'l Golden Panthers vs Florida Atlantic Owls (Florida Int'l Golden Panthers 83 - 97 Florida Atlantic Owls)\n- Won +58.45: UNC Asheville Bulldogs (Winner) in Lipscomb Bisons vs UNC Asheville Bulldogs (Lipscomb Bisons 60 - 75 UNC Asheville Bulldogs)"
-    },
     {
       "t": "2026-12-03T09:01:12Z",
       "text": "Placed 3 practice bets:\n- The Quant: **Pallacanestro Olimpia Milano** (Winner) in Hapoel Tel Aviv vs Pallacanestro Olimpia Milano (EuroLeague) at 3.25 on Winamax (DE), stake 32.91, edge +5.1%\n- The Lizard 💭 gut: **Plymouth Argyle** (Winner) in Crewe Alexandra vs Plymouth Argyle (FA Cup (England)) at 1.94 on Codere (IT), stake 2.36, edge +0.5%\n- The Quant 🎲 wild: **Utah Jazz** (Winner) in Portland Trail Blazers vs Utah Jazz (NBA) at 4.5 on Matchbook, stake 2.14, edge +-1.2%"
@@ -10105,6 +10099,14 @@
     {
       "t": "2026-12-04T09:45:33Z",
       "text": "Results:\n- Lost -2.14: Utah Jazz (Winner) in Portland Trail Blazers vs Utah Jazz (Portland Trail Blazers 118 - 109 Utah Jazz)\n- Lost -16.50: Chicago Bulls (Winner) in Chicago Bulls vs Cleveland Cavaliers (Chicago Bulls 104 - 116 Cleveland Cavaliers)"
+    },
+    {
+      "t": "2026-12-04T12:01:09Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Hawai'i Rainbow Warriors** (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors, take it at 2.49 or higher"
+    },
+    {
+      "t": "2026-12-04T12:01:09Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Hawai'i Rainbow Warriors** (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors (College basketball (US)) at 2.51 on BetOnline.ag, stake 28.74, edge +2.8%"
     }
   ]
 }
