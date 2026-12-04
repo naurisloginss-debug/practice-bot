@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:15:34Z",
+  "updated": "2026-12-04T01:30:51Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -34,7 +34,7 @@
       "quant": {
         "iq": 165,
         "iq_gain": 7,
-        "streak": 2,
+        "streak": 0,
         "best_streak": 9,
         "achievements": [
           {
@@ -145,12 +145,12 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 96
+            "now": 97
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 67,
+            "now": 66,
             "unit": "%",
             "pending": false
           }
@@ -214,14 +214,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 172,
+          "measured": 173,
           "need": 0,
-          "clv": 0.0299,
-          "cautious": 0.0243,
-          "beat": 0.6744,
+          "clv": 0.0291,
+          "cautious": 0.0234,
+          "beat": 0.6705,
           "challenges": 0.762,
           "traits": 3,
-          "score": 37.57
+          "score": 36.66
         }
       ],
       "ranking": [
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18397,
+  "credits_left": 18396,
   "last_scan": "2026-12-04@1",
   "strategies": {
     "quant": {
@@ -288,7 +288,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · middle odds",
-          "detail": "+3.0% vs the market, beat it on 68% of 125 bets"
+          "detail": "+2.8% vs the market, beat it on 67% of 126 bets"
         },
         {
           "kind": "favour",
@@ -298,7 +298,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: College basketball (US) · winner",
-          "detail": "+3.4% vs the market, beat it on 69% of 108 bets"
+          "detail": "+3.3% vs the market, beat it on 69% of 109 bets"
         }
       ],
       "bets": 308,
@@ -309,9 +309,9 @@
       "profit": 278.06,
       "roi": 0.1424,
       "avg_edge": 0.0269,
-      "avg_clv": 0.0288,
-      "beat_close": 0.6288,
-      "clv_count": 264,
+      "avg_clv": 0.0282,
+      "beat_close": 0.6264,
+      "clv_count": 265,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -1441,9 +1441,9 @@
           "bets": 197,
           "profit": 339.21,
           "roi": 0.2363,
-          "avg_clv": 0.0267,
-          "beat_close": 0.6407,
-          "clv_count": 167
+          "avg_clv": 0.0259,
+          "beat_close": 0.6369,
+          "clv_count": 168
         },
         {
           "name": "EuroLeague",
@@ -1457,15 +1457,6 @@
       ],
       "by_market": [
         {
-          "name": "Winner",
-          "bets": 250,
-          "profit": 257.46,
-          "roi": 0.1874,
-          "avg_clv": 0.032,
-          "beat_close": 0.6473,
-          "clv_count": 241
-        },
-        {
           "name": "Player assists",
           "bets": 4,
           "profit": 0,
@@ -1473,6 +1464,15 @@
           "avg_clv": 0.0316,
           "beat_close": 0.5,
           "clv_count": 2
+        },
+        {
+          "name": "Winner",
+          "bets": 250,
+          "profit": 257.46,
+          "roi": 0.1874,
+          "avg_clv": 0.0314,
+          "beat_close": 0.6446,
+          "clv_count": 242
         },
         {
           "name": "Player points",
@@ -1517,9 +1517,9 @@
           "bets": 308,
           "profit": 278.06,
           "roi": 0.1424,
-          "avg_clv": 0.0288,
-          "beat_close": 0.6288,
-          "clv_count": 264
+          "avg_clv": 0.0282,
+          "beat_close": 0.6264,
+          "clv_count": 265
         }
       ],
       "gut": {
@@ -1650,9 +1650,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 172,
-        "clv": 0.0299,
-        "beat": 0.6744,
+        "measured": 173,
+        "clv": 0.0291,
+        "beat": 0.6705,
         "cold": false
       },
       "explorer": {
@@ -2024,10 +2024,10 @@
           },
           {
             "conf": "solid",
-            "n": 191,
+            "n": 192,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 65% of the time.",
-            "detail": "191 bets measured"
+            "detail": "192 bets measured"
           },
           {
             "conf": "solid",
@@ -2479,8 +2479,8 @@
       "edge": 0.014,
       "stake": 8.67,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.372,
+      "clv": -0.1104,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
