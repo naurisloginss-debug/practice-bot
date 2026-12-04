@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:30:44Z",
+  "updated": "2026-12-04T23:45:30Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -155,7 +155,7 @@
             "pending": false
           }
         ],
-        "score": 284,
+        "score": 287,
         "trophies": [
           {
             "kind": "mastermind",
@@ -219,9 +219,9 @@
           "clv": 0.029,
           "cautious": 0.0238,
           "beat": 0.6862,
-          "challenges": 0.762,
+          "challenges": 0.773,
           "traits": 3,
-          "score": 37.33
+          "score": 37.38
         }
       ],
       "ranking": [
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18146,
+  "credits_left": 18145,
   "last_scan": "2026-12-04@23",
   "strategies": {
     "quant": {
@@ -245,7 +245,7 @@
       "risk": {
         "kelly": 1.0,
         "max_stake_pct": 15,
-        "min_edge": 0.02,
+        "min_edge": 0.01,
         "odds": [
           1.6,
           4.5
@@ -1766,10 +1766,11 @@
           "emoji": "🎯",
           "title": "Precision day",
           "text": "Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market.",
-          "status": "active",
+          "status": "done",
           "market": "spreads",
           "target": 201,
-          "league": null
+          "league": null,
+          "detail": "7 bets beat the market."
         },
         "recent": [
           {
@@ -1778,10 +1779,11 @@
             "emoji": "🎯",
             "title": "Precision day",
             "text": "Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market.",
-            "status": "active",
+            "status": "done",
             "market": "spreads",
             "target": 201,
-            "league": null
+            "league": null,
+            "detail": "7 bets beat the market."
           },
           {
             "day": "2026-12-03",
@@ -1868,7 +1870,7 @@
             "detail": "1 bet beat the market."
           }
         ],
-        "done": 16,
+        "done": 17,
         "retired": [
           "🧘 Discipline day",
           "🧭 Explorer day",
@@ -1876,8 +1878,8 @@
           "🦅 Sharp eye",
           "🐶 Underdog hunter"
         ],
-        "judged": 21,
-        "streak": 11
+        "judged": 22,
+        "streak": 12
       },
       "traits": [
         {
@@ -1888,7 +1890,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0324,
-          "off": 0.0253,
+          "off": 0.0259,
           "bets": 24
         },
         {
@@ -1899,7 +1901,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0562,
-          "off": 0.0191,
+          "off": 0.02,
           "bets": 38
         },
         {
@@ -1910,7 +1912,7 @@
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
           "on": 0.0297,
-          "off": 0.0249,
+          "off": 0.0256,
           "bets": 52
         }
       ],
@@ -10021,10 +10023,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-03T20:30:48Z",
-      "text": "Results:\n- Lost -58.84: Anadolu Efes (Winner) in Anadolu Efes vs Valencia Basket (Anadolu Efes 78 - 79 Valencia Basket)"
-    },
-    {
       "t": "2026-12-03T21:01:05Z",
       "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Vermont Catamounts** (Winner) in Vermont Catamounts vs Princeton Tigers, take it at 2.29 or higher\n- **Idaho State Bengals** (Winner) in Southern Utah Thunderbirds vs Idaho State Bengals, take it at 2.36 or higher"
     },
@@ -10139,6 +10137,10 @@
     {
       "t": "2026-12-04T22:00:54Z",
       "text": "🏀 Player props: placed 2 practice bets after checking 4 NBA games:\n- **Onyeka Okongwu Under 2.5 ast** in Atlanta Hawks vs Philadelphia 76ers at 2.0 on BetRivers, edge +4.4%, at Optibet take it at 1.95 or higher\n- **Neemias Queta Under 1.5 ast** in Detroit Pistons vs Boston Celtics at 2.35 on BetRivers, edge +3.6%, at Optibet take it at 2.31 or higher"
+    },
+    {
+      "t": "2026-12-04T23:45:30Z",
+      "text": "✅ 🧮 The Quant completed 🎯 Precision day: 7 bets beat the market."
     }
   ]
 }
