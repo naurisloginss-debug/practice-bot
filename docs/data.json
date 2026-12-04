@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:45:31Z",
+  "updated": "2026-12-04T22:00:54Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18188,
-  "last_scan": "2026-12-04@21",
+  "credits_left": 18168,
+  "last_scan": "2026-12-04@22",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 69% of 111 bets"
         }
       ],
-      "bets": 319,
-      "open": 19,
+      "bets": 322,
+      "open": 22,
       "won": 121,
       "lost": 179,
       "staked": 2235.85,
       "profit": 418.16,
       "roi": 0.187,
-      "avg_edge": 0.0271,
+      "avg_edge": 0.0272,
       "avg_clv": 0.0265,
       "beat_close": 0.6291,
       "clv_count": 275,
@@ -1521,7 +1521,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 92,
+          "bets": 94,
           "profit": 33.9,
           "roi": 0.0841,
           "avg_clv": 0.0337,
@@ -1530,7 +1530,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 204,
+          "bets": 205,
           "profit": 414.14,
           "roi": 0.2531,
           "avg_clv": 0.0255,
@@ -1550,7 +1550,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 258,
+          "bets": 259,
           "profit": 377.78,
           "roi": 0.2309,
           "avg_clv": 0.0296,
@@ -1559,7 +1559,7 @@
         },
         {
           "name": "Player assists",
-          "bets": 5,
+          "bets": 7,
           "profit": 0,
           "roi": null,
           "avg_clv": 0.0275,
@@ -1606,7 +1606,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 319,
+          "bets": 322,
           "profit": 418.16,
           "roi": 0.187,
           "avg_clv": 0.0265,
@@ -1690,49 +1690,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T21:00:57Z",
-        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
+        "t": "2026-12-04T22:00:54Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 23,
-        "placed": 0,
+        "looked": 20,
+        "placed": 1,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Canisius Golden Griffins vs Rider Broncs",
-            "league": "College basketball (US)",
-            "pick": "Rider Broncs",
-            "odds": 2.32,
-            "book": "Unibet (NL)",
-            "edge": 0.0002,
-            "reason": "Only +0.02% edge. I need +2.0% before I move."
+            "game": "Atlanta Hawks vs Philadelphia 76ers",
+            "league": "NBA",
+            "pick": "Atlanta Hawks",
+            "odds": 1.98,
+            "book": "MyBookie.ag",
+            "edge": -0.01,
+            "reason": "I've learned to stay away from NBA winner at these odds."
           },
           {
-            "game": "Niagara Purple Eagles vs Mt. St. Mary's Mountaineers",
-            "league": "College basketball (US)",
-            "pick": "Under 145.5",
-            "odds": 1.95,
-            "book": "BetOnline.ag",
-            "edge": -0.0046,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+            "game": "Atlanta Hawks vs Philadelphia 76ers",
+            "league": "NBA",
+            "pick": "Under 227",
+            "odds": 1.91,
+            "book": "BetAnything",
+            "edge": -0.0107,
+            "reason": "I've learned to stay away from NBA total at these odds."
           },
           {
-            "game": "Rice Owls vs Sam Houston St Bearkats",
+            "game": "Siena Saints vs Merrimack Warriors",
             "league": "College basketball (US)",
-            "pick": "Over 156.5",
-            "odds": 1.96,
-            "book": "GTbets",
-            "edge": -0.0097,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+            "pick": "Siena Saints",
+            "odds": 1.56,
+            "book": "Everygame",
+            "edge": -0.0193,
+            "reason": "Odds 1.56 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Grambling St Tigers vs Tennessee St Tigers",
-            "league": "College basketball (US)",
-            "pick": "Tennessee St Tigers",
-            "odds": 1.29,
-            "book": "BetOnline.ag",
-            "edge": -0.0191,
-            "reason": "Odds 1.29 are outside my game (1.6–4.5)."
+            "game": "Portland Trail Blazers vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Portland Trail Blazers",
+            "odds": 1.54,
+            "book": "Betfair",
+            "edge": -0.0199,
+            "reason": "Odds 1.54 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -2081,7 +2081,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 8316,
+            "n": 8356,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2157,6 +2157,46 @@
     }
   },
   "bets": [
+    {
+      "id": "660e53501179ad96e6e960f9b259529e-quant-player_assists-Neemias Queta-1.5",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T22:00:54Z",
+      "prop": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "660e53501179ad96e6e960f9b259529e",
+      "game": "Detroit Pistons vs Boston Celtics",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "start": "2026-12-06T00:40:00Z",
+      "market": "player_assists",
+      "market_name": "Player assists",
+      "name": "Under",
+      "player": "Neemias Queta",
+      "point": 1.5,
+      "pick": "Neemias Queta Under 1.5 ast",
+      "book": "BetRivers",
+      "book_key": "betrivers",
+      "odds": 2.35,
+      "eff_odds": 2.35,
+      "fair_odds": 2.268,
+      "edge": 0.0362,
+      "stake": 32.02,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "stake_frac": 0.03487,
+      "min_odds_real": 2.31,
+      "thoughts": [
+        "4 bookmakers price Neemias Queta under 1.5 ast. With their margins removed, they agree on 44.1%: fair price 2.27.",
+        "BetRivers pays 2.35. That's +3.6% above the consensus. Props are where bookmakers are weakest.",
+        "Stake 32.02. The numbers say yes. Partner, this one's worth it."
+      ]
+    },
     {
       "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
       "strategy": "quant",
@@ -2363,6 +2403,46 @@
       ]
     },
     {
+      "id": "9a5909940102f54ed4492ad19236373b-quant-player_assists-Onyeka Okongwu-2.5",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T22:00:54Z",
+      "prop": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "9a5909940102f54ed4492ad19236373b",
+      "game": "Atlanta Hawks vs Philadelphia 76ers",
+      "home": "Atlanta Hawks",
+      "away": "Philadelphia 76ers",
+      "start": "2026-12-05T00:10:00Z",
+      "market": "player_assists",
+      "market_name": "Player assists",
+      "name": "Under",
+      "player": "Onyeka Okongwu",
+      "point": 2.5,
+      "pick": "Onyeka Okongwu Under 2.5 ast",
+      "book": "BetRivers",
+      "book_key": "betrivers",
+      "odds": 2.0,
+      "eff_odds": 2.0,
+      "fair_odds": 1.916,
+      "edge": 0.0439,
+      "stake": 52.44,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "stake_frac": 0.05711,
+      "min_odds_real": 1.95,
+      "thoughts": [
+        "7 bookmakers price Onyeka Okongwu under 2.5 ast. With their margins removed, they agree on 52.2%: fair price 1.92.",
+        "BetRivers pays 2.00. That's +4.4% above the consensus. Props are where bookmakers are weakest.",
+        "Stake 52.44. The numbers say yes. Partner, this one's worth it."
+      ]
+    },
+    {
       "id": "64f935c7dacdb74d6f2a1129e7b5310e-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-04T13:01:00Z",
@@ -2525,6 +2605,48 @@
       ],
       "stake_frac": 0.01257,
       "min_odds_real": 4.18
+    },
+    {
+      "id": "7ffdaf144caf6d5958269a1c24a56d02-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T22:00:54Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "7ffdaf144caf6d5958269a1c24a56d02",
+      "game": "Canisius Golden Griffins vs Rider Broncs",
+      "home": "Canisius Golden Griffins",
+      "away": "Rider Broncs",
+      "start": "2026-12-05T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Rider Broncs",
+      "point": null,
+      "pick": "Rider Broncs",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.32,
+      "eff_odds": 2.32,
+      "fair_odds": 2.254,
+      "edge": 0.0291,
+      "stake": 34.24,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Rider Broncs at 44.4%. That makes the fair price 2.25.",
+        "Unibet (NL) pays 2.32. That is +2.9% above fair. My bar is +2.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.2% of my fund. I play 1× Kelly, capped at 15%: 34.24 of my 918.16.",
+        "I read 2 articles about Canisius Golden Griffins lately (bad news for them): “Kings’ coach firing highlights Warriors trade possibilities”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.03729,
+      "min_odds_real": 2.3
     },
     {
       "id": "d764ede801e5af1168884ebcd2dab381-quant-h2h",
@@ -9895,138 +10017,9 @@
         "Statistically silly. Doing it anyway, for science.",
         "My choice, tiny stake: 1.13 (0.25% of my fund). Kept out of my serious record."
       ]
-    },
-    {
-      "id": "6bfadbd22ed8a054cf82ec1b12b78243-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-24T09:00:57Z",
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "6bfadbd22ed8a054cf82ec1b12b78243",
-      "game": "Denver Nuggets vs Dallas Mavericks",
-      "home": "Denver Nuggets",
-      "away": "Dallas Mavericks",
-      "start": "2026-11-25T03:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Dallas Mavericks",
-      "point": null,
-      "pick": "Dallas Mavericks",
-      "book": "BetAnything",
-      "book_key": "betanysports",
-      "odds": 3.8,
-      "eff_odds": 3.8,
-      "fair_odds": 3.662,
-      "edge": 0.0378,
-      "stake": 5.4,
-      "status": "won",
-      "closing_fair_odds": 3.345,
-      "clv": 0.1359,
-      "profit": 15.12,
-      "score": "Denver Nuggets 101 - 120 Dallas Mavericks",
-      "settled_at": "2026-11-25T09:15:33Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Dallas Mavericks at 27.3%. That makes the fair price 3.66.",
-        "BetAnything pays 3.80. That is +3.8% above fair. My bar is +3.0%.",
-        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.3% of my fund. I play 0.6× Kelly, capped at 7%: 5.40 of my 446.19.",
-        "I read 1 article about Dallas Mavericks lately (nothing that changes much): “Luka Dončić gave a ‘strong endorsement’ of Quentin Grimes before free agency”",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "1ce662de828158b33eeb5d693d2dd9e5-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-24T09:00:57Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "1ce662de828158b33eeb5d693d2dd9e5",
-      "game": "Old Dominion Monarchs vs Hampton Pirates",
-      "home": "Old Dominion Monarchs",
-      "away": "Hampton Pirates",
-      "start": "2026-11-25T00:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Hampton Pirates",
-      "point": null,
-      "pick": "Hampton Pirates",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 4.25,
-      "eff_odds": 4.25,
-      "fair_odds": 4.062,
-      "edge": 0.0462,
-      "stake": 4.37,
-      "status": "lost",
-      "closing_fair_odds": 4.102,
-      "clv": 0.036,
-      "profit": -4.37,
-      "score": "Old Dominion Monarchs 71 - 59 Hampton Pirates",
-      "settled_at": "2026-11-25T07:30:52Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Hampton Pirates at 24.6%. That makes the fair price 4.06.",
-        "Unibet (NL) pays 4.25. That is +4.6% above fair. My bar is +3.0%.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.4% of my fund. I play 0.6× Kelly, capped at 7%: 4.37 of my 446.19.",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "89feea7b535634fa859b78078f91ae71-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-24T09:00:57Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "89feea7b535634fa859b78078f91ae71",
-      "game": "VMI Keydets vs Southern Indiana Screaming Eagles",
-      "home": "VMI Keydets",
-      "away": "Southern Indiana Screaming Eagles",
-      "start": "2026-11-24T23:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Southern Indiana Screaming Eagles",
-      "point": null,
-      "pick": "Southern Indiana Screaming Eagles",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 3.0,
-      "eff_odds": 3.0,
-      "fair_odds": 2.891,
-      "edge": 0.0376,
-      "stake": 7.53,
-      "status": "lost",
-      "closing_fair_odds": 2.839,
-      "clv": 0.0567,
-      "profit": -7.53,
-      "score": "VMI Keydets 87 - 83 Southern Indiana Screaming Eagles",
-      "settled_at": "2026-11-25T07:30:52Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Southern Indiana Screaming Eagles at 34.6%. That makes the fair price 2.89.",
-        "LeoVegas (SE) pays 3.00. That is +3.8% above fair. My bar is +3.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.9% of my fund. I play 0.6× Kelly, capped at 7%: 7.53 of my 446.19.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T19:01:00Z",
-      "text": "Placed 1 practice bet:\n- The Quant 🎲 wild: **ASVEL Lyon Villeurbanne** (Winner) in Olympiacos vs ASVEL Lyon Villeurbanne (EuroLeague) at 8.5 on Winamax (DE), stake 2.09, edge +-2.1%"
-    },
-    {
-      "t": "2026-12-03T19:30:00Z",
-      "text": "🏁 Selection: Nauris chose 🧮 The Quant (836.90, beats the market by +3.0%). The Lizard and The Shark are retired; their history is archived."
-    },
-    {
-      "t": "2026-12-03T19:54:02Z",
-      "text": "🏀 Player props: placed 1 practice bet after checking 4 NBA games:\n- **Jalen Smith Under 1.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.7 on Bovada, edge +4.6%, at Optibet take it at 2.63 or higher"
-    },
     {
       "t": "2026-12-03T20:30:48Z",
       "text": "Results:\n- Lost -58.84: Anadolu Efes (Winner) in Anadolu Efes vs Valencia Basket (Anadolu Efes 78 - 79 Valencia Basket)"
@@ -10134,6 +10127,18 @@
     {
       "t": "2026-12-04T19:01:00Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Manhattan Jaspers** (Winner) in Fairfield Stags vs Manhattan Jaspers (College basketball (US)) at 4.2 on BetAnything, stake 11.54, edge +2.4%"
+    },
+    {
+      "t": "2026-12-04T22:00:54Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Rider Broncs** (Winner) in Canisius Golden Griffins vs Rider Broncs, take it at 2.30 or higher"
+    },
+    {
+      "t": "2026-12-04T22:00:54Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Rider Broncs** (Winner) in Canisius Golden Griffins vs Rider Broncs (College basketball (US)) at 2.32 on Unibet (NL), stake 34.24, edge +2.9%"
+    },
+    {
+      "t": "2026-12-04T22:00:54Z",
+      "text": "🏀 Player props: placed 2 practice bets after checking 4 NBA games:\n- **Onyeka Okongwu Under 2.5 ast** in Atlanta Hawks vs Philadelphia 76ers at 2.0 on BetRivers, edge +4.4%, at Optibet take it at 1.95 or higher\n- **Neemias Queta Under 1.5 ast** in Detroit Pistons vs Boston Celtics at 2.35 on BetRivers, edge +3.6%, at Optibet take it at 2.31 or higher"
     }
   ]
 }
