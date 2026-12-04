@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:45:41Z",
+  "updated": "2026-12-04T17:01:00Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18231,
-  "last_scan": "2026-12-04@16",
+  "credits_left": 18222,
+  "last_scan": "2026-12-04@17",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,8 +301,8 @@
           "detail": "+3.3% vs the market, beat it on 69% of 111 bets"
         }
       ],
-      "bets": 317,
-      "open": 17,
+      "bets": 318,
+      "open": 18,
       "won": 121,
       "lost": 179,
       "staked": 2235.85,
@@ -1530,7 +1530,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 202,
+          "bets": 203,
           "profit": 414.14,
           "roi": 0.2531,
           "avg_clv": 0.0255,
@@ -1550,7 +1550,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 256,
+          "bets": 257,
           "profit": 377.78,
           "roi": 0.2309,
           "avg_clv": 0.0308,
@@ -1606,7 +1606,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 317,
+          "bets": 318,
           "profit": 418.16,
           "roi": 0.187,
           "avg_clv": 0.0276,
@@ -1690,49 +1690,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T16:01:00Z",
+        "t": "2026-12-04T17:01:00Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 22,
+        "looked": 21,
         "placed": 1,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
           {
-            "game": "New Haven Chargers vs Columbia Lions",
+            "game": "Bryant Bulldogs vs Brown Bears",
             "league": "College basketball (US)",
-            "pick": "New Haven Chargers",
-            "odds": 4.8,
-            "book": "Unibet (SE)",
-            "edge": 0.0648,
-            "reason": "Odds 4.80 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "Niagara Purple Eagles vs Mt. St. Mary's Mountaineers",
-            "league": "College basketball (US)",
-            "pick": "Mt. St. Mary's Mountaineers",
+            "pick": "Brown Bears",
             "odds": 2.18,
             "book": "LeoVegas (SE)",
-            "edge": 0.0196,
-            "reason": "Only +1.96% edge. I need +2.0% before I move."
+            "edge": 0.014,
+            "reason": "Only +1.40% edge. I need +2.0% before I move."
           },
           {
-            "game": "Canisius Golden Griffins vs Rider Broncs",
+            "game": "Atlanta Hawks vs Philadelphia 76ers",
+            "league": "NBA",
+            "pick": "Atlanta Hawks",
+            "odds": 2.1,
+            "book": "Winamax (DE)",
+            "edge": 0.0123,
+            "reason": "Only +1.23% edge. I need +2.0% before I move."
+          },
+          {
+            "game": "Loyola Marymount Lions vs Hawai'i Rainbow Warriors",
             "league": "College basketball (US)",
-            "pick": "Canisius Golden Griffins",
-            "odds": 1.66,
-            "book": "BetOnline.ag",
-            "edge": 0.0108,
-            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
+            "pick": "Hawai'i Rainbow Warriors +3.5",
+            "odds": 1.95,
+            "book": "Everygame",
+            "edge": 0.0079,
+            "reason": "Only +0.79% edge. I need +2.0% before I move."
           },
           {
-            "game": "Žalgiris vs Dubai Basketball",
-            "league": "EuroLeague",
-            "pick": "Dubai Basketball",
-            "odds": 2.42,
-            "book": "Marathon Bet",
-            "edge": 0.0083,
-            "reason": "Only +0.83% edge. I need +2.0% before I move."
+            "game": "North Texas Mean Green vs Bradley Braves",
+            "league": "College basketball (US)",
+            "pick": "Bradley Braves",
+            "odds": 4.4,
+            "book": "MyBookie.ag",
+            "edge": 0.0055,
+            "reason": "Only +0.55% edge. I need +2.0% before I move."
           }
         ]
       },
@@ -2081,7 +2081,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 8090,
+            "n": 8138,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2095,7 +2095,7 @@
           },
           {
             "conf": "solid",
-            "n": 1252,
+            "n": 1254,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -2525,6 +2525,48 @@
       ],
       "stake_frac": 0.04076,
       "min_odds_real": 2.18
+    },
+    {
+      "id": "479a978794881ed9a166807143997ea7-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T17:01:00Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "479a978794881ed9a166807143997ea7",
+      "game": "Bryant Bulldogs vs Brown Bears",
+      "home": "Bryant Bulldogs",
+      "away": "Brown Bears",
+      "start": "2026-12-04T23:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Brown Bears",
+      "point": null,
+      "pick": "Brown Bears",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.2,
+      "eff_odds": 2.2,
+      "fair_odds": 2.15,
+      "edge": 0.0233,
+      "stake": 30.07,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Brown Bears at 46.5%. That makes the fair price 2.15.",
+        "Unibet (NL) pays 2.20. That is +2.3% above fair. My bar is +2.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.9% of my fund. I play 1× Kelly, capped at 15%: 30.07 of my 918.16.",
+        "I read 4 articles about Brown Bears lately (bad news for them): “Why Jordi Fernández is keeping Nets lottery picks Mikel Brown Jr., Egor Dëmin apart”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.03275,
+      "min_odds_real": 2.19
     },
     {
       "id": "c806ad81afcad6c844a1b6f9e3da693d-quant-h2h-wild",
@@ -9969,54 +10011,9 @@
         "I read 1 article about North Dakota Fighting Hawks lately (nothing that changes much): “Hawks’ second unit stars in comeback victory over Pistons”",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "963ef5f90b0991bdd17147e22683e18e-quant-spreads-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-24T05:01:01Z",
-      "scout": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "963ef5f90b0991bdd17147e22683e18e",
-      "game": "Yale Bulldogs vs Appalachian St Mountaineers",
-      "home": "Yale Bulldogs",
-      "away": "Appalachian St Mountaineers",
-      "start": "2026-11-24T20:00:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Appalachian St Mountaineers",
-      "point": -1.5,
-      "pick": "Appalachian St Mountaineers -1.5",
-      "book": "GTbets",
-      "book_key": "gtbets",
-      "odds": 2.11,
-      "eff_odds": 2.11,
-      "fair_odds": 2.075,
-      "edge": 0.0167,
-      "stake": 2.27,
-      "status": "lost",
-      "closing_fair_odds": null,
-      "clv": null,
-      "profit": -2.27,
-      "score": "Yale Bulldogs 57 - 50 Appalachian St Mountaineers",
-      "settled_at": "2026-11-25T01:30:44Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 1 bet like this (College basketball (US) spread bets at middle odds).",
-        "Appalachian St Mountaineers -1.5 at 2.11 is +1.67% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.27 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T14:01:02Z",
-      "text": "Placed 1 practice bet:\n- The Quant 🎲 wild: **FC Barcelona Bàsquet** (Winner) in Real Madrid vs FC Barcelona Bàsquet (EuroLeague) at 4.7 on Betfair, stake 2.09, edge +-2.6%"
-    },
-    {
-      "t": "2026-12-03T15:01:11Z",
-      "text": "Placed 3 practice bets:\n- The Lizard: **Draw** (Winner) in Tenerife vs CD Eldense (La Liga 2 (Spain 2)) at 3.25 on Unibet (SE), stake 7.56, edge +2.9%\n- The Quant: **Montana Grizzlies** (Winner) in Northern Arizona Lumberjacks vs Montana Grizzlies (College basketball (US)) at 2.1 on Everygame, stake 18.70, edge +1.5%\n- The Quant 💭 gut: **Eastern Washington Eagles** (Winner) in Portland St Vikings vs Eastern Washington Eagles (College basketball (US)) at 2.83 on BetOnline.ag, stake 4.18, edge +-0.3%"
-    },
     {
       "t": "2026-12-03T16:00:59Z",
       "text": "Placed 3 practice bets:\n- The Quant: **Anadolu Efes** (Winner) in Anadolu Efes vs Valencia Basket (EuroLeague) at 2.28 on Betfair, stake 58.84, edge +5.1%\n- The Quant 💭 gut: **UC Davis Aggies** (Winner) in North Dakota St Bison vs UC Davis Aggies (College basketball (US)) at 2.85 on Unibet (SE), stake 4.18, edge +0.9%\n- The Shark 💭 gut: **Los Angeles Rams** (Winner) in Los Angeles Rams vs Kansas City Chiefs (NFL) at 2.07 on Coolbet, stake 2.14, edge +-0.5%"
@@ -10128,6 +10125,14 @@
     {
       "t": "2026-12-04T16:01:00Z",
       "text": "🏀 Player props: placed 3 practice bets after checking 2 NBA games:\n- **Tyrese Maxey Over 3.5 reb** in Atlanta Hawks vs Philadelphia 76ers at 1.97 on BetOnline.ag, edge +2.5%, at Optibet take it at 1.96 or higher\n- **Nickeil Alexander-Walker Under 21.5 pts** in Atlanta Hawks vs Philadelphia 76ers at 1.93 on BetRivers, edge +2.4%, at Optibet take it at 1.92 or higher\n- **Devin Vassell Under 2.5 ast** in Dallas Mavericks vs San Antonio Spurs at 2.15 on BetRivers, edge +3.2%, at Optibet take it at 2.12 or higher"
+    },
+    {
+      "t": "2026-12-04T17:01:00Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Brown Bears** (Winner) in Bryant Bulldogs vs Brown Bears, take it at 2.19 or higher"
+    },
+    {
+      "t": "2026-12-04T17:01:00Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Brown Bears** (Winner) in Bryant Bulldogs vs Brown Bears (College basketball (US)) at 2.2 on Unibet (NL), stake 30.07, edge +2.3%"
     }
   ]
 }
