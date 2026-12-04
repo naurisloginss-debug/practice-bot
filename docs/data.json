@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:30:47Z",
+  "updated": "2026-12-04T03:45:29Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18368,
+  "credits_left": 18366,
   "last_scan": "2026-12-04@3",
   "strategies": {
     "quant": {
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 849.18,
+      "fund": 847.35,
       "lessons": [
         {
           "kind": "avoid",
@@ -302,12 +302,12 @@
         }
       ],
       "bets": 308,
-      "open": 26,
+      "open": 25,
       "won": 112,
-      "lost": 170,
-      "staked": 2029.37,
-      "profit": 349.18,
-      "roi": 0.1721,
+      "lost": 171,
+      "staked": 2031.2,
+      "profit": 347.35,
+      "roi": 0.171,
       "avg_edge": 0.0269,
       "avg_clv": 0.0276,
       "beat_close": 0.6314,
@@ -1444,14 +1444,18 @@
         {
           "t": "2026-12-04T02:45:32Z",
           "fund": 849.18
+        },
+        {
+          "t": "2026-12-04T03:45:29Z",
+          "fund": 847.35
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 88,
-          "profit": 54.37,
-          "roi": 0.1421,
+          "profit": 52.54,
+          "roi": 0.1367,
           "avg_clv": 0.0337,
           "beat_close": 0.6024,
           "clv_count": 83
@@ -1479,8 +1483,8 @@
         {
           "name": "Winner",
           "bets": 250,
-          "profit": 328.58,
-          "roi": 0.2267,
+          "profit": 326.75,
+          "roi": 0.2251,
           "avg_clv": 0.0308,
           "beat_close": 0.6437,
           "clv_count": 247
@@ -1535,8 +1539,8 @@
         {
           "name": "Basketball",
           "bets": 308,
-          "profit": 349.18,
-          "roi": 0.1721,
+          "profit": 347.35,
+          "roi": 0.171,
           "avg_clv": 0.0276,
           "beat_close": 0.6314,
           "clv_count": 274
@@ -1556,8 +1560,8 @@
       "wild": {
         "bets": 28,
         "won": 4,
-        "lost": 20,
-        "profit": -1.34,
+        "lost": 21,
+        "profit": -3.17,
         "best": 6.6,
         "avg_clv": 0.0431,
         "appetite": 0.55
@@ -2037,10 +2041,10 @@
           },
           {
             "conf": "solid",
-            "n": 198,
+            "n": 200,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "47% happened, 50% priced, 198 games"
+            "detail": "48% happened, 50% priced, 200 games"
           },
           {
             "conf": "solid",
@@ -2051,17 +2055,17 @@
           },
           {
             "conf": "solid",
-            "n": 168,
+            "n": 170,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "51% happened, 54% priced, 168 games"
+            "detail": "51% happened, 54% priced, 170 games"
           },
           {
             "conf": "solid",
-            "n": 168,
+            "n": 170,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "49% happened, 46% priced, 168 games"
+            "detail": "49% happened, 46% priced, 170 games"
           },
           {
             "conf": "watching",
@@ -2080,7 +2084,7 @@
         ],
         "rules": 0,
         "studied": 1302,
-        "resolved": 1272
+        "resolved": 1274
       }
     }
   },
@@ -2978,12 +2982,12 @@
       "fair_odds": 4.86,
       "edge": -0.0122,
       "stake": 1.83,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 4.472,
       "clv": 0.0733,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -1.83,
+      "score": "Miami Heat 125 - 121 Washington Wizards",
+      "settled_at": "2026-12-04T03:45:29Z",
       "thoughts": [
         "Wild one: Washington Wizards at 4.80. The market gives it 21%.",
         "Statistically silly. Doing it anyway, for science.",
@@ -9911,10 +9915,6 @@
   "log": [
     {
       "t": "2026-12-03T03:00:59Z",
-      "text": "Placed 2 practice bets:\n- The Lizard 🎲 wild: **Draw** (Winner) in Wimborne Town FC vs Bradford City (FA Cup (England)) at 7.4 on Matchbook, stake 1.07, edge +10.6%\n- The Lizard 🎲 wild: **Draw** (Winner) in Plymouth Parkway FC vs Barnet FC (FA Cup (England)) at 5.3 on Betfair, stake 1.07, edge +4.2%"
-    },
-    {
-      "t": "2026-12-03T03:00:59Z",
       "text": "Results:\n- Won +43.81: New England Revolution (Winner) in New England Revolution vs Philadelphia Union (New England Revolution 2 - 1 Philadelphia Union)"
     },
     {
@@ -10028,6 +10028,10 @@
     {
       "t": "2026-12-04T02:45:32Z",
       "text": "Results:\n- Won +74.05: Pallacanestro Olimpia Milano (Winner) in Hapoel Tel Aviv vs Pallacanestro Olimpia Milano (Hapoel Tel Aviv 74 - 83 Pallacanestro Olimpia Milano)\n- Lost -6.88: KK Crvena zvezda (Winner) in Fenerbahce SK vs KK Crvena zvezda (Fenerbahce SK 95 - 85 KK Crvena zvezda)\n- Won +20.56: Saski Baskonia (Winner) in Saski Baskonia vs Maccabi Tel Aviv (Saski Baskonia 89 - 64 Maccabi Tel Aviv)\n- Lost -2.09: FC Barcelona Bàsquet (Winner) in Real Madrid vs FC Barcelona Bàsquet (Real Madrid 89 - 77 FC Barcelona Bàsquet)"
+    },
+    {
+      "t": "2026-12-04T03:45:29Z",
+      "text": "Results:\n- Lost -1.83: Washington Wizards (Winner) in Miami Heat vs Washington Wizards (Miami Heat 125 - 121 Washington Wizards)"
     }
   ]
 }
