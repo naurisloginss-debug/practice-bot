@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:45:32Z",
+  "updated": "2026-12-04T06:00:56Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18344,
-  "last_scan": "2026-12-04@5",
+  "credits_left": 18335,
+  "last_scan": "2026-12-04@6",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 69% of 111 bets"
         }
       ],
-      "bets": 308,
-      "open": 25,
+      "bets": 309,
+      "open": 26,
       "won": 112,
       "lost": 171,
       "staked": 2031.2,
       "profit": 347.35,
       "roi": 0.171,
-      "avg_edge": 0.0269,
+      "avg_edge": 0.027,
       "avg_clv": 0.0276,
       "beat_close": 0.6314,
       "clv_count": 274,
@@ -1453,7 +1453,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 88,
+          "bets": 89,
           "profit": 52.54,
           "roi": 0.1367,
           "avg_clv": 0.0337,
@@ -1482,7 +1482,7 @@
       "by_market": [
         {
           "name": "Winner",
-          "bets": 250,
+          "bets": 251,
           "profit": 326.75,
           "roi": 0.2251,
           "avg_clv": 0.0308,
@@ -1538,7 +1538,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 308,
+          "bets": 309,
           "profit": 347.35,
           "roi": 0.171,
           "avg_clv": 0.0276,
@@ -1622,30 +1622,21 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T05:00:57Z",
-        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
+        "t": "2026-12-04T06:00:56Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 15,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": "No wild bets today: today's challenge is about discipline.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "Atlanta Hawks vs Philadelphia 76ers",
-            "league": "NBA",
-            "pick": "Atlanta Hawks",
-            "odds": 2.05,
-            "book": "Winamax (DE)",
-            "edge": 0.0119,
-            "reason": "Only +1.19% edge. I need +2.0% before I move."
-          },
           {
             "game": "North Texas Mean Green vs Bradley Braves",
             "league": "College basketball (US)",
             "pick": "Bradley Braves",
             "odds": 4.7,
             "book": "LeoVegas (SE)",
-            "edge": 0.0095,
+            "edge": 0.0124,
             "reason": "Odds 4.70 are outside my game (1.6–4.5)."
           },
           {
@@ -1658,13 +1649,22 @@
             "reason": "I've learned to stay away from EuroLeague total at these odds."
           },
           {
-            "game": "Seton Hall Pirates vs Kansas St Wildcats",
-            "league": "College basketball (US)",
-            "pick": "Kansas St Wildcats",
-            "odds": 4.25,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0028,
-            "reason": "Only +0.28% edge. I need +2.0% before I move."
+            "game": "Atlanta Hawks vs Philadelphia 76ers",
+            "league": "NBA",
+            "pick": "Atlanta Hawks",
+            "odds": 2.05,
+            "book": "Winamax (DE)",
+            "edge": 0.0014,
+            "reason": "Only +0.14% edge. I need +2.0% before I move."
+          },
+          {
+            "game": "Olympiacos vs ASVEL Lyon Villeurbanne",
+            "league": "EuroLeague",
+            "pick": "Over 173.5",
+            "odds": 1.91,
+            "book": "BetOnline.ag",
+            "edge": -0.003,
+            "reason": "I've learned to stay away from EuroLeague total at these odds."
           }
         ]
       },
@@ -2013,7 +2013,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 7764,
+            "n": 7788,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2027,7 +2027,7 @@
           },
           {
             "conf": "solid",
-            "n": 1152,
+            "n": 1162,
             "z": 0,
             "text": "1xBet is the softest bookmaker in EuroLeague.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -2089,6 +2089,49 @@
     }
   },
   "bets": [
+    {
+      "id": "efc7c7c4a8de1f77ebb8ecd5d7282038-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-04T06:00:56Z",
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "game": "Dallas Mavericks vs San Antonio Spurs",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "start": "2026-12-05T02:40:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Dallas Mavericks",
+      "point": null,
+      "pick": "Dallas Mavericks",
+      "book": "888sport",
+      "book_key": "sport888",
+      "odds": 4.0,
+      "eff_odds": 4.0,
+      "fair_odds": 3.803,
+      "edge": 0.0518,
+      "stake": 24.72,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Dallas Mavericks at 26.3%. That makes the fair price 3.80.",
+        "888sport pays 4.00. That is +5.2% above fair. My bar is +2.0%.",
+        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.7% of my fund. I play 1× Kelly, capped at 15%: 24.72 of my 847.35.",
+        "I read 4 articles about Dallas Mavericks lately (bad news for them): “Stats Rundown: 3 numbers to know as the Mavericks fall to the Orlando Magic, 104-96”",
+        "I read 8 articles about San Antonio Spurs lately (nothing that changes much): “What We Learned from the Spurs win over the Raptors”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.02917,
+      "min_odds_real": 3.88
+    },
     {
       "id": "c806ad81afcad6c844a1b6f9e3da693d-quant-h2h-wild",
       "strategy": "quant",
@@ -9872,55 +9915,9 @@
         "I read 2 articles about San Antonio Spurs lately (nothing that changes much): “Game Preview: San Antonio Spurs vs. Sacramento Kings”",
         "My choice, tiny stake: 1.15 (0.25% of my fund). Kept out of my serious record."
       ]
-    },
-    {
-      "id": "8236efa27962bd6d4b110bb43e861b07-quant-h2h-gut",
-      "strategy": "quant",
-      "placed_at": "2026-11-23T17:01:09Z",
-      "gut": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "8236efa27962bd6d4b110bb43e861b07",
-      "game": "UNLV Rebels vs Eastern Washington Eagles",
-      "home": "UNLV Rebels",
-      "away": "Eastern Washington Eagles",
-      "start": "2026-11-24T03:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Eastern Washington Eagles",
-      "point": null,
-      "pick": "Eastern Washington Eagles",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 3.74,
-      "eff_odds": 3.74,
-      "fair_odds": 3.682,
-      "edge": 0.0158,
-      "stake": 2.33,
-      "status": "lost",
-      "closing_fair_odds": 4.016,
-      "clv": -0.0686,
-      "profit": -2.33,
-      "score": "UNLV Rebels 82 - 61 Eastern Washington Eagles",
-      "settled_at": "2026-11-24T07:15:32Z",
-      "thoughts": [
-        "Only +1.58% edge, just under my +2.0% bar. Can't prove it, but I like it.",
-        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
-        "I read 1 article about Eastern Washington Eagles lately (nothing that changes much): “James sees a lot to like — and improve — for East-leading Sixers”",
-        "A hunch gets a small stake: 2.33 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T03:00:59Z",
-      "text": "Results:\n- Won +43.81: New England Revolution (Winner) in New England Revolution vs Philadelphia Union (New England Revolution 2 - 1 Philadelphia Union)"
-    },
-    {
-      "t": "2026-12-03T03:15:35Z",
-      "text": "Results:\n- Lost -6.28: Memphis Grizzlies (Winner) in Detroit Pistons vs Memphis Grizzlies (Detroit Pistons 97 - 89 Memphis Grizzlies)\n- Won +28.75: Philadelphia 76ers (Winner) in Philadelphia 76ers vs Denver Nuggets (Philadelphia 76ers 119 - 103 Denver Nuggets)"
-    },
     {
       "t": "2026-12-03T03:30:47Z",
       "text": "Results:\n- Lost -24.18: Remo +0.5 (Spread) in Remo vs Corinthians (Remo 0 - 3 Corinthians)\n- Lost -3.08: Vitoria (Winner) in Vasco da Gama vs Vitoria (Vasco da Gama 3 - 0 Vitoria)\n- Won +2.31: Under 2.5 (Total) in Grêmio vs Mirassol (Grêmio 1 - 0 Mirassol)\n- Lost -8.64: Coritiba (Winner) in Palmeiras vs Coritiba (Palmeiras 1 - 1 Coritiba)\n- Won +10.66: Cruzeiro (Winner) in Cruzeiro vs Internacional (Cruzeiro 3 - 2 Internacional)\n- Lost -2.27: Atletico Paranaense (Winner) in Atletico Paranaense vs Sao Paulo (Atletico Paranaense 1 - 1 Sao Paulo)\n- Won +1.48: Bragantino-SP (Winner) in Bragantino-SP vs Fluminense (Bragantino-SP 2 - 1 Fluminense)\n- Won +10.55: Santos (Winner) in Santos vs Botafogo (Santos 4 - 0 Botafogo)\n- Won +12.12: Under 2.5 (Total) in Atletico Paranaense vs Sao Paulo (Atletico Paranaense 1 - 1 Sao Paulo)\n- Won +2.28: Under 4 (Total) in Flamengo vs Chapecoense (Flamengo 0 - 0 Chapecoense)"
@@ -10032,6 +10029,14 @@
     {
       "t": "2026-12-04T03:45:29Z",
       "text": "Results:\n- Lost -1.83: Washington Wizards (Winner) in Miami Heat vs Washington Wizards (Miami Heat 125 - 121 Washington Wizards)"
+    },
+    {
+      "t": "2026-12-04T06:00:56Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Dallas Mavericks** (Winner) in Dallas Mavericks vs San Antonio Spurs, take it at 3.88 or higher"
+    },
+    {
+      "t": "2026-12-04T06:00:56Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Dallas Mavericks** (Winner) in Dallas Mavericks vs San Antonio Spurs (NBA) at 4.0 on 888sport, stake 24.72, edge +5.2%"
     }
   ]
 }
