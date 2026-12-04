@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:30:45Z",
+  "updated": "2026-12-04T09:45:33Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18306,
+  "credits_left": 18304,
   "last_scan": "2026-12-04@9",
   "strategies": {
     "quant": {
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 936.8,
+      "fund": 918.16,
       "lessons": [
         {
           "kind": "avoid",
@@ -302,12 +302,12 @@
         }
       ],
       "bets": 309,
-      "open": 11,
+      "open": 9,
       "won": 121,
-      "lost": 177,
-      "staked": 2217.21,
-      "profit": 436.8,
-      "roi": 0.197,
+      "lost": 179,
+      "staked": 2235.85,
+      "profit": 418.16,
+      "roi": 0.187,
       "avg_edge": 0.027,
       "avg_clv": 0.0276,
       "beat_close": 0.6314,
@@ -1508,14 +1508,22 @@
         {
           "t": "2026-12-04T08:01:05Z",
           "fund": 936.8
+        },
+        {
+          "t": "2026-12-04T09:45:33Z",
+          "fund": 934.66
+        },
+        {
+          "t": "2026-12-04T09:45:33Z",
+          "fund": 918.16
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 89,
-          "profit": 52.54,
-          "roi": 0.1367,
+          "profit": 33.9,
+          "roi": 0.0841,
           "avg_clv": 0.0337,
           "beat_close": 0.6024,
           "clv_count": 83
@@ -1543,8 +1551,8 @@
         {
           "name": "Winner",
           "bets": 251,
-          "profit": 396.42,
-          "roi": 0.245,
+          "profit": 377.78,
+          "roi": 0.2309,
           "avg_clv": 0.0308,
           "beat_close": 0.6437,
           "clv_count": 247
@@ -1599,8 +1607,8 @@
         {
           "name": "Basketball",
           "bets": 309,
-          "profit": 436.8,
-          "roi": 0.197,
+          "profit": 418.16,
+          "roi": 0.187,
           "avg_clv": 0.0276,
           "beat_close": 0.6314,
           "clv_count": 274
@@ -1620,8 +1628,8 @@
       "wild": {
         "bets": 28,
         "won": 5,
-        "lost": 21,
-        "profit": 8.93,
+        "lost": 22,
+        "profit": 6.79,
         "best": 7.61,
         "avg_clv": 0.0431,
         "appetite": 0.55
@@ -2101,10 +2109,10 @@
           },
           {
             "conf": "solid",
-            "n": 200,
+            "n": 201,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 200 games"
+            "detail": "48% happened, 50% priced, 201 games"
           },
           {
             "conf": "solid",
@@ -2115,17 +2123,17 @@
           },
           {
             "conf": "solid",
-            "n": 170,
+            "n": 171,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "51% happened, 54% priced, 170 games"
+            "detail": "51% happened, 54% priced, 171 games"
           },
           {
             "conf": "solid",
-            "n": 170,
+            "n": 171,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "49% happened, 46% priced, 170 games"
+            "detail": "49% happened, 46% priced, 171 games"
           },
           {
             "conf": "watching",
@@ -2144,7 +2152,7 @@
         ],
         "rules": 0,
         "studied": 1312,
-        "resolved": 1296
+        "resolved": 1297
       }
     }
   },
@@ -2329,12 +2337,12 @@
       "fair_odds": 4.484,
       "edge": -0.012,
       "stake": 2.14,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 4.581,
       "clv": -0.0329,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.14,
+      "score": "Portland Trail Blazers 118 - 109 Utah Jazz",
+      "settled_at": "2026-12-04T09:45:33Z",
       "thoughts": [
         "Wild one: Utah Jazz at 4.50. The market gives it 22%.",
         "Statistically silly. Doing it anyway, for science.",
@@ -2687,12 +2695,12 @@
       "fair_odds": 2.41,
       "edge": 0.0169,
       "stake": 16.5,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.595,
       "clv": -0.0557,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -16.5,
+      "score": "Chicago Bulls 104 - 116 Cleveland Cavaliers",
+      "settled_at": "2026-12-04T09:45:33Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Chicago Bulls at 41.5%. That makes the fair price 2.41.",
         "Matchbook pays 2.48 (2.45 after the exchange fee). That is +1.7% above fair. My bar is +1.0%.",
@@ -9979,10 +9987,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-03T04:00:55Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Weber State Wildcats** (Winner) in Utah Tech Trailblazers vs Weber State Wildcats (College basketball (US)) at 3.0 on BetOnline.ag, stake 8.67, edge +1.4%\n- The Quant 🎲 wild: **Washington Wizards** (Winner) in Miami Heat vs Washington Wizards (NBA) at 4.8 on Coolbet, stake 1.83, edge +-1.2%"
-    },
-    {
       "t": "2026-12-03T06:00:58Z",
       "text": "Placed 3 practice bets:\n- The Lizard: **FC Dallas** (Winner) in FC Dallas vs St. Louis City SC (MLS (USA)) at 2.23 on GTbets, stake 17.42, edge +3.3%\n- The Lizard 🧭 scout: **Under 2.5** (Total) in Sheffield United vs West Ham United (Championship (England 2)) at 2.0 on William Hill, stake 2.36, edge +1.6%\n- The Quant 🎲 wild: **Cal Baptist Lancers** (Winner) in UC San Diego Tritons vs Cal Baptist Lancers (College basketball (US)) at 7.61 on BetOnline.ag, stake 1.83, edge +1.8%"
     },
@@ -10097,6 +10101,10 @@
     {
       "t": "2026-12-04T08:01:05Z",
       "text": "Results:\n- Lost -8.67: Weber State Wildcats (Winner) in Utah Tech Trailblazers vs Weber State Wildcats (Utah Tech Trailblazers 82 - 77 Weber State Wildcats)\n- Won +12.10: Cal Baptist Lancers (Winner) in UC San Diego Tritons vs Cal Baptist Lancers (UC San Diego Tritons 77 - 83 Cal Baptist Lancers)\n- Won +19.78: Cal Baptist Lancers +12.5 (Spread) in UC San Diego Tritons vs Cal Baptist Lancers (UC San Diego Tritons 77 - 83 Cal Baptist Lancers)\n- Won +20.57: Montana Grizzlies (Winner) in Northern Arizona Lumberjacks vs Montana Grizzlies (Northern Arizona Lumberjacks 62 - 80 Montana Grizzlies)\n- Lost -4.18: Eastern Washington Eagles (Winner) in Portland St Vikings vs Eastern Washington Eagles (Portland St Vikings 86 - 71 Eastern Washington Eagles)\n- Won +7.73: UC Davis Aggies (Winner) in North Dakota St Bison vs UC Davis Aggies (North Dakota St Bison 95 - 98 UC Davis Aggies)\n- Won +24.37: Elon Phoenix (Winner) in Elon Phoenix vs James Madison Dukes (Elon Phoenix 78 - 70 James Madison Dukes)\n- Won +25.72: Southern Illinois Salukis (Winner) in Southern Illinois Salukis vs Washington St Cougars (Southern Illinois Salukis 84 - 69 Washington St Cougars)\n- Lost -12.14: Sacramento St Hornets (Winner) in CSU Fullerton Titans vs Sacramento St Hornets (CSU Fullerton Titans 94 - 84 Sacramento St Hornets)\n- Lost -4.18: Milwaukee Panthers (Winner) in Milwaukee Panthers vs Wright St Raiders (Milwaukee Panthers 67 - 86 Wright St Raiders)\n- Won +4.39: South Dakota Coyotes (Winner) in North Florida Ospreys vs South Dakota Coyotes (North Florida Ospreys 67 - 78 South Dakota Coyotes)\n- Won +4.68: Northern Illinois Huskies (Winner) in Green Bay Phoenix vs Northern Illinois Huskies (Green Bay Phoenix 71 - 74 Northern Illinois Huskies)\n- Won +34.13: Idaho State Bengals (Winner) in Southern Utah Thunderbirds vs Idaho State Bengals (Southern Utah Thunderbirds 70 - 86 Idaho State Bengals)\n- Lost -23.91: Idaho Vandals (Winner) in N Colorado Bears vs Idaho Vandals (N Colorado Bears 76 - 74 Idaho Vandals)\n- Lost -10.94: Cal Poly Mustangs (Winner) in CSU Northridge Matadors vs Cal Poly Mustangs (CSU Northridge Matadors 96 - 92 Cal Poly Mustangs)"
+    },
+    {
+      "t": "2026-12-04T09:45:33Z",
+      "text": "Results:\n- Lost -2.14: Utah Jazz (Winner) in Portland Trail Blazers vs Utah Jazz (Portland Trail Blazers 118 - 109 Utah Jazz)\n- Lost -16.50: Chicago Bulls (Winner) in Chicago Bulls vs Cleveland Cavaliers (Chicago Bulls 104 - 116 Cleveland Cavaliers)"
     }
   ]
 }
