@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:00:54Z",
+  "updated": "2026-12-05T09:15:31Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,7 +230,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18069,
+  "credits_left": 18065,
   "last_scan": "2026-12-05@9",
   "strategies": {
     "quant": {
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 898.29,
+      "fund": 873.57,
       "lessons": [
         {
           "kind": "avoid",
@@ -302,12 +302,12 @@
         }
       ],
       "bets": 339,
-      "open": 30,
+      "open": 29,
       "won": 124,
-      "lost": 185,
-      "staked": 2473.45,
-      "profit": 398.29,
-      "roi": 0.161,
+      "lost": 186,
+      "staked": 2498.17,
+      "profit": 373.57,
+      "roi": 0.1495,
       "avg_edge": 0.0265,
       "avg_clv": 0.0268,
       "beat_close": 0.6376,
@@ -1552,14 +1552,18 @@
         {
           "t": "2026-12-05T08:15:31Z",
           "fund": 898.29
+        },
+        {
+          "t": "2026-12-05T09:15:31Z",
+          "fund": 873.57
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 95,
-          "profit": 33.9,
-          "roi": 0.0841,
+          "profit": 9.18,
+          "roi": 0.0215,
           "avg_clv": 0.0335,
           "beat_close": 0.6207,
           "clv_count": 87
@@ -1596,8 +1600,8 @@
         {
           "name": "Winner",
           "bets": 273,
-          "profit": 357.91,
-          "roi": 0.191,
+          "profit": 333.19,
+          "roi": 0.1755,
           "avg_clv": 0.0297,
           "beat_close": 0.6459,
           "clv_count": 257
@@ -1643,8 +1647,8 @@
         {
           "name": "Basketball",
           "bets": 339,
-          "profit": 398.29,
-          "roi": 0.161,
+          "profit": 373.57,
+          "roi": 0.1495,
           "avg_clv": 0.0268,
           "beat_close": 0.6376,
           "clv_count": 287
@@ -2158,24 +2162,24 @@
           },
           {
             "conf": "solid",
-            "n": 202,
+            "n": 203,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 202 games"
+            "detail": "48% happened, 50% priced, 203 games"
           },
           {
             "conf": "solid",
-            "n": 172,
+            "n": 173,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "52% happened, 54% priced, 172 games"
+            "detail": "51% happened, 54% priced, 173 games"
           },
           {
             "conf": "solid",
-            "n": 172,
+            "n": 173,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "48% happened, 46% priced, 172 games"
+            "detail": "49% happened, 46% priced, 173 games"
           },
           {
             "conf": "watching",
@@ -2194,7 +2198,7 @@
         ],
         "rules": 0,
         "studied": 1401,
-        "resolved": 1319
+        "resolved": 1320
       }
     }
   },
@@ -3002,12 +3006,12 @@
       "fair_odds": 3.803,
       "edge": 0.0518,
       "stake": 24.72,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 3.947,
       "clv": 0.0135,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -24.72,
+      "score": "Dallas Mavericks 122 - 129 San Antonio Spurs",
+      "settled_at": "2026-12-05T09:15:31Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Dallas Mavericks at 26.3%. That makes the fair price 3.80.",
         "888sport pays 4.00. That is +5.2% above fair. My bar is +2.0%.",
@@ -10105,10 +10109,6 @@
   "log": [
     {
       "t": "2026-12-04T16:01:00Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **Mt. St. Mary's Mountaineers** (Winner) in Niagara Purple Eagles vs Mt. St. Mary's Mountaineers (College basketball (US)) at 2.2 on Everygame, stake 37.42, edge +2.9%"
-    },
-    {
-      "t": "2026-12-04T16:01:00Z",
       "text": "🏀 Player props: placed 3 practice bets after checking 2 NBA games:\n- **Tyrese Maxey Over 3.5 reb** in Atlanta Hawks vs Philadelphia 76ers at 1.97 on BetOnline.ag, edge +2.5%, at Optibet take it at 1.96 or higher\n- **Nickeil Alexander-Walker Under 21.5 pts** in Atlanta Hawks vs Philadelphia 76ers at 1.93 on BetRivers, edge +2.4%, at Optibet take it at 1.92 or higher\n- **Devin Vassell Under 2.5 ast** in Dallas Mavericks vs San Antonio Spurs at 2.15 on BetRivers, edge +3.2%, at Optibet take it at 2.12 or higher"
     },
     {
@@ -10222,6 +10222,10 @@
     {
       "t": "2026-12-05T09:00:54Z",
       "text": "Placed 2 practice bets:\n- The Quant 💭 gut: **Washington Huskies** (Winner) in Utah Utes vs Washington Huskies (College basketball (US)) at 2.1 on Betfair, stake 4.49, edge +-0.1%\n- The Quant 🎲 wild: **North Dakota Fighting Hawks** (Winner) in UTEP Miners vs North Dakota Fighting Hawks (College basketball (US)) at 7.13 on BetOnline.ag, stake 2.25, edge +-2.0%"
+    },
+    {
+      "t": "2026-12-05T09:15:31Z",
+      "text": "Results:\n- Lost -24.72: Dallas Mavericks (Winner) in Dallas Mavericks vs San Antonio Spurs (Dallas Mavericks 122 - 129 San Antonio Spurs)"
     }
   ]
 }
