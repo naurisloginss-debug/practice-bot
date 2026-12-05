@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:45:31Z",
+  "updated": "2026-12-05T06:00:53Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18097,
-  "last_scan": "2026-12-05@5",
+  "credits_left": 18091,
+  "last_scan": "2026-12-05@6",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 333,
-      "open": 31,
+      "bets": 335,
+      "open": 33,
       "won": 122,
       "lost": 180,
       "staked": 2268.01,
       "profit": 452.15,
       "roi": 0.1994,
-      "avg_edge": 0.0269,
+      "avg_edge": 0.0268,
       "avg_clv": 0.0268,
       "beat_close": 0.6376,
       "clv_count": 287,
@@ -1538,7 +1538,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 215,
+          "bets": 217,
           "profit": 450.22,
           "roi": 0.2702,
           "avg_clv": 0.0259,
@@ -1567,7 +1567,7 @@
         },
         {
           "name": "Winner",
-          "bets": 267,
+          "bets": 269,
           "profit": 411.77,
           "roi": 0.2468,
           "avg_clv": 0.0297,
@@ -1614,7 +1614,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 333,
+          "bets": 335,
           "profit": 452.15,
           "roi": 0.1994,
           "avg_clv": 0.0268,
@@ -1698,13 +1698,13 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T05:00:55Z",
+        "t": "2026-12-05T06:00:53Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
         "placed": 2,
-        "wild_choice": "Saw Northwestern Wildcats at 9.36. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
-        "scouts": 1,
+        "wild_choice": "Saw Memphis Tigers at 5.70. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
+        "scouts": 0,
         "passed": [
           {
             "game": "Old Dominion Monarchs vs Richmond Spiders",
@@ -1714,15 +1714,6 @@
             "book": "Unibet (NL)",
             "edge": 0.0289,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
-          {
-            "game": "Central Michigan Chippewas vs Ohio Bobcats",
-            "league": "College basketball (US)",
-            "pick": "Ohio Bobcats -1",
-            "odds": 1.95,
-            "book": "BetAnything",
-            "edge": 0.0079,
-            "reason": "Only +0.79% edge. I need +1.0% before I move."
           },
           {
             "game": "BYU Cougars vs Northwestern Wildcats",
@@ -1741,6 +1732,15 @@
             "book": "Unibet (NL)",
             "edge": 0.0074,
             "reason": "Only +0.74% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "Toledo Rockets vs Kent State Golden Flashes",
+            "league": "College basketball (US)",
+            "pick": "Kent State Golden Flashes",
+            "odds": 2.35,
+            "book": "Unibet (NL)",
+            "edge": 0.0071,
+            "reason": "Only +0.71% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -2095,9 +2095,9 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 9076,
+            "n": 11180,
             "z": 0,
-            "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
+            "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
@@ -2332,6 +2332,49 @@
       ],
       "stake_frac": 0.00845,
       "min_odds_real": 4.18
+    },
+    {
+      "id": "047ce440565d407b8777b2963f747eeb-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T06:00:53Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "047ce440565d407b8777b2963f747eeb",
+      "game": "Toledo Rockets vs Kent State Golden Flashes",
+      "home": "Toledo Rockets",
+      "away": "Kent State Golden Flashes",
+      "start": "2026-12-05T23:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Kent State Golden Flashes",
+      "point": null,
+      "pick": "Kent State Golden Flashes",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.36,
+      "eff_odds": 2.36,
+      "fair_odds": 2.333,
+      "edge": 0.0114,
+      "stake": 13.52,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Kent State Golden Flashes at 42.9%. That makes the fair price 2.33.",
+        "BetOnline.ag pays 2.36. That is +1.1% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 15%: 13.52 of my 952.15.",
+        "I read 2 articles about Toledo Rockets lately (nothing that changes much): “Jalen Green trade has many implications for Rockets”",
+        "I read 4 articles about Kent State Golden Flashes lately (bad news for them): “Stephen Curry’s return draws ‘Superman’ comp from son of NBA legend”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.0142,
+      "min_odds_real": 2.36
     },
     {
       "id": "964ca9d08bcf2a98f268f185c61405ee-quant-spreads",
@@ -2659,6 +2702,47 @@
       ],
       "stake_frac": 0.01409,
       "min_odds_real": 2.45
+    },
+    {
+      "id": "7761c18707dc6cc4962a54436157af8c-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T06:00:53Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "7761c18707dc6cc4962a54436157af8c",
+      "game": "Michigan Wolverines vs Louisville Cardinals",
+      "home": "Michigan Wolverines",
+      "away": "Louisville Cardinals",
+      "start": "2026-12-05T17:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Michigan Wolverines",
+      "point": null,
+      "pick": "Michigan Wolverines",
+      "book": "Betfair",
+      "book_key": "betfair_ex_eu",
+      "odds": 3.15,
+      "eff_odds": 3.0425,
+      "fair_odds": 2.986,
+      "edge": 0.0189,
+      "stake": 14.85,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Michigan Wolverines at 33.5%. That makes the fair price 2.99.",
+        "Betfair pays 3.15 (3.04 after the exchange fee). That is +1.9% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.9% of my fund. I play 1× Kelly, capped at 15%: 14.85 of my 952.15.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.0156,
+      "min_odds_real": 3.02
     },
     {
       "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
@@ -9982,95 +10066,9 @@
         "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 3.54 of my 395.85.",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "a0ecce85720e6b272a86b2160699e242-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T05:00:53Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "a0ecce85720e6b272a86b2160699e242",
-      "game": "Mississippi St Bulldogs vs Wake Forest Demon Deacons",
-      "home": "Mississippi St Bulldogs",
-      "away": "Wake Forest Demon Deacons",
-      "start": "2026-11-26T00:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Wake Forest Demon Deacons",
-      "point": null,
-      "pick": "Wake Forest Demon Deacons",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 2.7,
-      "eff_odds": 2.7,
-      "fair_odds": 2.609,
-      "edge": 0.0349,
-      "stake": 7.51,
-      "status": "won",
-      "closing_fair_odds": 2.535,
-      "clv": 0.0653,
-      "profit": 12.77,
-      "score": "Mississippi St Bulldogs 71 - 78 Wake Forest Demon Deacons",
-      "settled_at": "2026-11-26T08:15:42Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Wake Forest Demon Deacons at 38.3%. That makes the fair price 2.61.",
-        "Unibet (NL) pays 2.70. That is +3.5% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.1% of my fund. I play 0.6× Kelly, capped at 7%: 7.51 of my 407.75.",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "7e80238993676447af08e8e875166631-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T09:00:56Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "7e80238993676447af08e8e875166631",
-      "game": "SIU-Edwardsville Cougars vs Northern Illinois Huskies",
-      "home": "SIU-Edwardsville Cougars",
-      "away": "Northern Illinois Huskies",
-      "start": "2026-11-26T00:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "SIU-Edwardsville Cougars",
-      "point": null,
-      "pick": "SIU-Edwardsville Cougars",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 2.6,
-      "eff_odds": 2.6,
-      "fair_odds": 2.506,
-      "edge": 0.0374,
-      "stake": 8.3,
-      "status": "lost",
-      "closing_fair_odds": 2.365,
-      "clv": 0.0992,
-      "profit": -8.3,
-      "score": "SIU-Edwardsville Cougars 65 - 68 Northern Illinois Huskies",
-      "settled_at": "2026-11-26T08:15:42Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates SIU-Edwardsville Cougars at 39.9%. That makes the fair price 2.51.",
-        "Unibet (NL) pays 2.60. That is +3.7% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.3% of my fund. I play 0.6× Kelly, capped at 7%: 8.30 of my 395.85.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T08:01:05Z",
-      "text": "Results:\n- Lost -8.67: Weber State Wildcats (Winner) in Utah Tech Trailblazers vs Weber State Wildcats (Utah Tech Trailblazers 82 - 77 Weber State Wildcats)\n- Won +12.10: Cal Baptist Lancers (Winner) in UC San Diego Tritons vs Cal Baptist Lancers (UC San Diego Tritons 77 - 83 Cal Baptist Lancers)\n- Won +19.78: Cal Baptist Lancers +12.5 (Spread) in UC San Diego Tritons vs Cal Baptist Lancers (UC San Diego Tritons 77 - 83 Cal Baptist Lancers)\n- Won +20.57: Montana Grizzlies (Winner) in Northern Arizona Lumberjacks vs Montana Grizzlies (Northern Arizona Lumberjacks 62 - 80 Montana Grizzlies)\n- Lost -4.18: Eastern Washington Eagles (Winner) in Portland St Vikings vs Eastern Washington Eagles (Portland St Vikings 86 - 71 Eastern Washington Eagles)\n- Won +7.73: UC Davis Aggies (Winner) in North Dakota St Bison vs UC Davis Aggies (North Dakota St Bison 95 - 98 UC Davis Aggies)\n- Won +24.37: Elon Phoenix (Winner) in Elon Phoenix vs James Madison Dukes (Elon Phoenix 78 - 70 James Madison Dukes)\n- Won +25.72: Southern Illinois Salukis (Winner) in Southern Illinois Salukis vs Washington St Cougars (Southern Illinois Salukis 84 - 69 Washington St Cougars)\n- Lost -12.14: Sacramento St Hornets (Winner) in CSU Fullerton Titans vs Sacramento St Hornets (CSU Fullerton Titans 94 - 84 Sacramento St Hornets)\n- Lost -4.18: Milwaukee Panthers (Winner) in Milwaukee Panthers vs Wright St Raiders (Milwaukee Panthers 67 - 86 Wright St Raiders)\n- Won +4.39: South Dakota Coyotes (Winner) in North Florida Ospreys vs South Dakota Coyotes (North Florida Ospreys 67 - 78 South Dakota Coyotes)\n- Won +4.68: Northern Illinois Huskies (Winner) in Green Bay Phoenix vs Northern Illinois Huskies (Green Bay Phoenix 71 - 74 Northern Illinois Huskies)\n- Won +34.13: Idaho State Bengals (Winner) in Southern Utah Thunderbirds vs Idaho State Bengals (Southern Utah Thunderbirds 70 - 86 Idaho State Bengals)\n- Lost -23.91: Idaho Vandals (Winner) in N Colorado Bears vs Idaho Vandals (N Colorado Bears 76 - 74 Idaho Vandals)\n- Lost -10.94: Cal Poly Mustangs (Winner) in CSU Northridge Matadors vs Cal Poly Mustangs (CSU Northridge Matadors 96 - 92 Cal Poly Mustangs)"
-    },
-    {
-      "t": "2026-12-04T09:45:33Z",
-      "text": "Results:\n- Lost -2.14: Utah Jazz (Winner) in Portland Trail Blazers vs Utah Jazz (Portland Trail Blazers 118 - 109 Utah Jazz)\n- Lost -16.50: Chicago Bulls (Winner) in Chicago Bulls vs Cleveland Cavaliers (Chicago Bulls 104 - 116 Cleveland Cavaliers)"
-    },
     {
       "t": "2026-12-04T12:01:09Z",
       "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Hawai'i Rainbow Warriors** (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors, take it at 2.49 or higher"
@@ -10182,6 +10180,14 @@
     {
       "t": "2026-12-05T05:00:55Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Green Bay Phoenix** (Winner) in Green Bay Phoenix vs Wright St Raiders (College basketball (US)) at 3.0 on BetOnline.ag, stake 16.88, edge +2.1%\n- The Quant 🧭 scout: **Ohio Bobcats -1** (Spread) in Central Michigan Chippewas vs Ohio Bobcats (College basketball (US)) at 1.95 on BetAnything, stake 4.76, edge +0.8%"
+    },
+    {
+      "t": "2026-12-05T06:00:53Z",
+      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Michigan Wolverines** (Winner) in Michigan Wolverines vs Louisville Cardinals, take it at 3.02 or higher\n- **Kent State Golden Flashes** (Winner) in Toledo Rockets vs Kent State Golden Flashes, take it at 2.36 or higher"
+    },
+    {
+      "t": "2026-12-05T06:00:53Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Michigan Wolverines** (Winner) in Michigan Wolverines vs Louisville Cardinals (College basketball (US)) at 3.15 on Betfair, stake 14.85, edge +1.9%\n- The Quant: **Kent State Golden Flashes** (Winner) in Toledo Rockets vs Kent State Golden Flashes (College basketball (US)) at 2.36 on BetOnline.ag, stake 13.52, edge +1.1%"
     }
   ]
 }
