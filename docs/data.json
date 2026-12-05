@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:45:37Z",
+  "updated": "2026-12-05T07:00:56Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18091,
-  "last_scan": "2026-12-05@6",
+  "credits_left": 18083,
+  "last_scan": "2026-12-05@7",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,8 +301,8 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 335,
-      "open": 33,
+      "bets": 336,
+      "open": 34,
       "won": 122,
       "lost": 180,
       "staked": 2268.01,
@@ -1538,7 +1538,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 217,
+          "bets": 218,
           "profit": 450.22,
           "roi": 0.2702,
           "avg_clv": 0.0259,
@@ -1567,7 +1567,7 @@
         },
         {
           "name": "Winner",
-          "bets": 269,
+          "bets": 270,
           "profit": 411.77,
           "roi": 0.2468,
           "avg_clv": 0.0297,
@@ -1614,7 +1614,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 335,
+          "bets": 336,
           "profit": 452.15,
           "roi": 0.1994,
           "avg_clv": 0.0268,
@@ -1698,12 +1698,12 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T06:00:53Z",
+        "t": "2026-12-05T07:00:56Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
-        "placed": 2,
-        "wild_choice": "Saw Memphis Tigers at 5.70. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
+        "placed": 1,
+        "wild_choice": "Saw Northwestern Wildcats at 9.36. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
         "scouts": 0,
         "passed": [
           {
@@ -1734,13 +1734,13 @@
             "reason": "Only +0.74% edge. I need +1.0% before I move."
           },
           {
-            "game": "Toledo Rockets vs Kent State Golden Flashes",
+            "game": "Cincinnati Bearcats vs Xavier Musketeers",
             "league": "College basketball (US)",
-            "pick": "Kent State Golden Flashes",
-            "odds": 2.35,
-            "book": "Unibet (NL)",
-            "edge": 0.0071,
-            "reason": "Only +0.71% edge. I need +1.0% before I move."
+            "pick": "Xavier Musketeers",
+            "odds": 2.85,
+            "book": "Unibet (SE)",
+            "edge": 0.0063,
+            "reason": "Only +0.63% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -2095,7 +2095,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 11180,
+            "n": 11396,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2454,6 +2454,47 @@
       ],
       "stake_frac": 0.005,
       "min_odds_real": 1.95
+    },
+    {
+      "id": "58a98f438d123252a52b3677dbe5f3c1-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T07:00:56Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "58a98f438d123252a52b3677dbe5f3c1",
+      "game": "Central Michigan Chippewas vs Ohio Bobcats",
+      "home": "Central Michigan Chippewas",
+      "away": "Ohio Bobcats",
+      "start": "2026-12-05T20:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Central Michigan Chippewas",
+      "point": null,
+      "pick": "Central Michigan Chippewas",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 2.15,
+      "eff_odds": 2.15,
+      "fair_odds": 2.126,
+      "edge": 0.0111,
+      "stake": 15.55,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Central Michigan Chippewas at 47.0%. That makes the fair price 2.13.",
+        "BetOnline.ag pays 2.15. That is +1.1% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.0% of my fund. I play 1× Kelly, capped at 15%: 15.55 of my 952.15.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.01633,
+      "min_odds_real": 2.15
     },
     {
       "id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee-quant-h2h",
@@ -10027,56 +10068,9 @@
         "I read 1 article about Brooklyn Nets lately (nothing that changes much): “Nets searching for answers as early defensive collapses fuel losing streak”",
         "Scout stake: 2.04 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "698d6d78acf30f4ff4e4aaf6670249ee-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T09:00:56Z",
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "698d6d78acf30f4ff4e4aaf6670249ee",
-      "game": "Memphis Grizzlies vs Los Angeles Clippers",
-      "home": "Memphis Grizzlies",
-      "away": "Los Angeles Clippers",
-      "start": "2026-11-26T01:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Los Angeles Clippers",
-      "point": null,
-      "pick": "Los Angeles Clippers",
-      "book": "Everygame",
-      "book_key": "everygame",
-      "odds": 3.15,
-      "eff_odds": 3.15,
-      "fair_odds": 3.084,
-      "edge": 0.0214,
-      "stake": 3.54,
-      "status": "lost",
-      "closing_fair_odds": 3.336,
-      "clv": -0.0557,
-      "profit": -3.54,
-      "score": "Memphis Grizzlies 115 - 97 Los Angeles Clippers",
-      "settled_at": "2026-11-26T07:15:33Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Los Angeles Clippers at 32.4%. That makes the fair price 3.08.",
-        "Everygame pays 3.15. That is +2.1% above fair. My bar is +2.0%.",
-        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 3.54 of my 395.85.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T12:01:09Z",
-      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Hawai'i Rainbow Warriors** (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors, take it at 2.49 or higher"
-    },
-    {
-      "t": "2026-12-04T12:01:09Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **Hawai'i Rainbow Warriors** (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors (College basketball (US)) at 2.51 on BetOnline.ag, stake 28.74, edge +2.8%"
-    },
     {
       "t": "2026-12-04T13:01:00Z",
       "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Quinnipiac Bobcats** (Winner) in Iona Gaels vs Quinnipiac Bobcats, take it at 2.55 or higher\n- **Kansas St Wildcats** (Winner) in Seton Hall Pirates vs Kansas St Wildcats, take it at 4.09 or higher"
@@ -10188,6 +10182,14 @@
     {
       "t": "2026-12-05T06:00:53Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Michigan Wolverines** (Winner) in Michigan Wolverines vs Louisville Cardinals (College basketball (US)) at 3.15 on Betfair, stake 14.85, edge +1.9%\n- The Quant: **Kent State Golden Flashes** (Winner) in Toledo Rockets vs Kent State Golden Flashes (College basketball (US)) at 2.36 on BetOnline.ag, stake 13.52, edge +1.1%"
+    },
+    {
+      "t": "2026-12-05T07:00:56Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats, take it at 2.15 or higher"
+    },
+    {
+      "t": "2026-12-05T07:00:56Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats (College basketball (US)) at 2.15 on BetOnline.ag, stake 15.55, edge +1.1%"
     }
   ]
 }
