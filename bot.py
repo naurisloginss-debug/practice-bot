@@ -1612,7 +1612,7 @@ def props_scan(api, bets, state, now, notes, strategy="quant"):
         real = CONFIG.get("real_money", {})
         notes.append(f"🏀 Player props: placed {len(placed)} practice bet{'s' if len(placed) != 1 else ''} after checking {looked} NBA games:\n" + "\n".join(
             f"- **{b['pick']}** in {b['game']} at {b['odds']} on {b['book']}, edge +{b['edge']*100:.1f}%"
-            + (f", at {real['bookmaker']} take it at {b['min_odds_real']:.2f} or higher" if real.get("bookmaker") else "") for b in placed))
+            for b in placed))
 
 
 def levels_stake(bets, strategy):
@@ -1894,6 +1894,9 @@ def scan(api, bets, state, now, notes):
         else:
             need = P(b["strategy"], "min_edge")
         b["min_odds_real"] = round(b["fair_odds"] * (1 + need), 2)
+        # Real money only gets picks whose edge is big enough to survive the Latvian bookmakers' bigger cut.
+        b["real_pick"] = bool(not b.get("wild") and not b.get("gut") and not b.get("prop")
+                              and b["edge"] >= CONFIG.get("real_money", {}).get("min_edge_real", 0.06))
     for b in placed:  # what the character read about these teams goes into its reasoning
         extra = news_thought(news, b, now)
         if extra:
@@ -1927,7 +1930,7 @@ def scan(api, bets, state, now, notes):
     if placed:
         real = CONFIG.get("real_money", {})
         if real.get("bookmaker") and real.get("status") == "active":
-            tips = [b for b in placed if parse(b["start"]) > now]
+            tips = [b for b in placed if b.get("real_pick") and parse(b["start"]) > now]
             if tips:
                 notes.append(f"💶 Bet now at {real['bookmaker']} ({len(tips)} pick{'s' if len(tips) != 1 else ''}, open the app for stakes):\n" + "\n".join(
                     f"- **{b['pick']}** ({b['market_name']}) in {b['game']}, take it at {b['min_odds_real']:.2f} or higher"

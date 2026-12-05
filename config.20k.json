@@ -355,7 +355,107 @@
     "start": "2026-12-05",
     "boldness": "same as practice",
     "strategy": "quant",
-    "status": "active"
+    "status": "active",
+    "min_edge_real": 0.06,
+    "filter_note": "Since 2026-12-06 the real list only shows picks with an edge of 6% or more (Latvian bookmakers pay 3-8% less than the best international prices). Review after two weeks of Optibet odds.",
+    "manual_bets": [
+      {
+        "id": "dee3d903611f0595e906ec5a4e04ac29-quant-spreads",
+        "pick": "San Diego Toreros +8.5",
+        "game": "Wyoming Cowboys vs San Diego Toreros",
+        "start": "2026-12-05T21:00:00Z",
+        "odds": 1.95,
+        "stake": 21.5,
+        "status": "open",
+        "profit": 0,
+        "min": 1.94,
+        "league": "College basketball (US)",
+        "market": "Spread",
+        "edge": 0.0415,
+        "seen": 1.95,
+        "t": "2026-12-05T20:25:00Z"
+      },
+      {
+        "id": "bb9ea7822daa3a7d3a9da6ac17ba83bd-quant-h2h",
+        "skipped": true,
+        "min": 3.9,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.0281,
+        "seen": 3.6,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "9cab8c550295c0791eeac6a755389ac6-quant-h2h",
+        "skipped": true,
+        "min": 3.9,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.0359,
+        "seen": 3.8,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "a5eb64327d16ec16ee9440a0bac80ab9-quant-h2h",
+        "skipped": true,
+        "min": 3.61,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.036,
+        "seen": 3.6,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "f11a900f220dbd28bf9828a197cf53b7-quant-h2h",
+        "skipped": true,
+        "min": 3.6,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.0372,
+        "seen": 3.4,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "9e89b8ce4f2a373fb200cbe10bc76e82-quant-h2h",
+        "skipped": true,
+        "min": 2.73,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.0348,
+        "seen": 2.65,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "1ed7d4e1d04fdbad1b400ad0cb60195d-quant-h2h",
+        "skipped": true,
+        "min": 4.41,
+        "league": "College basketball (US)",
+        "market": "Winner",
+        "edge": 0.0302,
+        "seen": 4.2,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "a5eb64327d16ec16ee9440a0bac80ab9-quant-spreads",
+        "skipped": true,
+        "min": 1.97,
+        "league": "College basketball (US)",
+        "market": "Spread",
+        "edge": 0.0234,
+        "seen": 1.91,
+        "t": "2026-12-05T20:30:00Z"
+      },
+      {
+        "id": "e2bcfc72a5e47157804b77b301bd4efe-quant-spreads",
+        "skipped": true,
+        "min": 1.98,
+        "league": "College basketball (US)",
+        "market": "Spread",
+        "edge": 0.0182,
+        "seen": 1.91,
+        "t": "2026-12-05T20:30:00Z"
+      }
+    ]
   },
   "props": {
     "sport": "basketball_nba",
