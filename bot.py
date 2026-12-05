@@ -1539,7 +1539,7 @@ def prop_fair(books):
 
 def props_scan(api, bets, state, now, notes, strategy="quant"):
     PR = CONFIG.get("props")
-    if not PR or strategy not in CONFIG["strategies"]:
+    if not PR or strategy not in CONFIG["strategies"] or PR.get("paused"):
         return
     hours = [h for h in PR["scan_hours_utc"] if h <= now.hour]
     if not hours:
@@ -1731,8 +1731,10 @@ def settle_props(bets, now, notes):
     waiting = [b for b in bets if b.get("prop") and b["status"] == "open" and parse(b["start"]) + timedelta(hours=4) <= now]
     if not waiting:
         return
-    cache, results = {}, []
+    cache, results, failed = {}, [], False
     for b in waiting:
+        if failed:
+            break
         game_date = (parse(b["start"]) - timedelta(hours=6)).date().isoformat()  # US date of the game
         try:
             key = ("nba", b["start"], b["home"])
@@ -1741,16 +1743,15 @@ def settle_props(bets, now, notes):
                     cache[key] = nba_box_score(b["start"], b["home"], b["away"], cache)
                 except Exception as ex:
                     print(f"props settle: NBA CDN error {ex!r}")
+                    cache["schedule"] = {}
                     cache[key] = espn_box_score(game_date, b["home"], b["away"], cache)
             stats = cache[key]
             print(f"props settle: {b['game']} {game_date} -> {'no box score' if stats is None else str(len(stats)) + ' players'}")
         except Exception as ex:
             print(f"props settle: {b['game']} {game_date} -> error {ex!r}")
-            stats = None
+            stats, failed = None, True
         if stats is None:
-            if parse(b["start"]) + timedelta(days=5) <= now:
-                b.update(status="void", profit=0.0, settled_at=iso(now), score="no box score found")
-            continue
+            continue  # stays open until a results source answers; never auto-voided
         player = stats.get(_norm(b["player"]))
         val = player.get(PROP_STAT[b["market"]]) if player else None
         if val is None:  # didn't play: bookmakers void the bet
