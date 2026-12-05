@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:30:44Z",
+  "updated": "2026-12-05T20:45:32Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -257,7 +257,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17960,
+  "credits_left": 17959,
   "last_scan": "2026-12-05@20",
   "strategies": {
     "quant": {
@@ -1982,7 +1982,7 @@
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
           "on": 0.0326,
-          "off": 0.0254,
+          "off": 0.025,
           "bets": 36
         },
         {
@@ -1993,7 +1993,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0562,
-          "off": 0.0204,
+          "off": 0.0201,
           "bets": 38
         },
         {
@@ -2003,9 +2003,9 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.0284,
+          "on": 0.0272,
           "off": 0.0258,
-          "bets": 65
+          "bets": 67
         }
       ],
       "self_rules": {
