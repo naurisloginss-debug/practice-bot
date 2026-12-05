@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:45:31Z",
+  "updated": "2026-12-05T08:00:57Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18083,
-  "last_scan": "2026-12-05@7",
+  "credits_left": 18077,
+  "last_scan": "2026-12-05@8",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 336,
-      "open": 34,
+      "bets": 337,
+      "open": 35,
       "won": 122,
       "lost": 180,
       "staked": 2268.01,
       "profit": 452.15,
       "roi": 0.1994,
-      "avg_edge": 0.0268,
+      "avg_edge": 0.0267,
       "avg_clv": 0.0268,
       "beat_close": 0.6376,
       "clv_count": 287,
@@ -1538,7 +1538,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 218,
+          "bets": 219,
           "profit": 450.22,
           "roi": 0.2702,
           "avg_clv": 0.0259,
@@ -1567,7 +1567,7 @@
         },
         {
           "name": "Winner",
-          "bets": 270,
+          "bets": 271,
           "profit": 411.77,
           "roi": 0.2468,
           "avg_clv": 0.0297,
@@ -1614,7 +1614,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 336,
+          "bets": 337,
           "profit": 452.15,
           "roi": 0.1994,
           "avg_clv": 0.0268,
@@ -1698,21 +1698,21 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T07:00:56Z",
+        "t": "2026-12-05T08:00:57Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
         "placed": 1,
-        "wild_choice": "Saw Northwestern Wildcats at 9.36. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
+        "wild_choice": "Saw North Dakota Fighting Hawks at 7.13. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Old Dominion Monarchs vs Richmond Spiders",
+            "game": "Ball State Cardinals vs Eastern Michigan Eagles",
             "league": "College basketball (US)",
-            "pick": "Over 140.5",
-            "odds": 2.0,
-            "book": "Unibet (NL)",
-            "edge": 0.0289,
+            "pick": "Under 128",
+            "odds": 1.96,
+            "book": "GTbets",
+            "edge": 0.0108,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
           },
           {
@@ -1725,15 +1725,6 @@
             "reason": "Odds 9.36 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Pennsylvania Quakers vs Temple Owls",
-            "league": "College basketball (US)",
-            "pick": "Temple Owls -1.5",
-            "odds": 2.02,
-            "book": "Unibet (NL)",
-            "edge": 0.0074,
-            "reason": "Only +0.74% edge. I need +1.0% before I move."
-          },
-          {
             "game": "Cincinnati Bearcats vs Xavier Musketeers",
             "league": "College basketball (US)",
             "pick": "Xavier Musketeers",
@@ -1741,6 +1732,15 @@
             "book": "Unibet (SE)",
             "edge": 0.0063,
             "reason": "Only +0.63% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "UC Irvine Anteaters vs UC San Diego Tritons",
+            "league": "College basketball (US)",
+            "pick": "Under 153",
+            "odds": 1.95,
+            "book": "BetOnline.ag",
+            "edge": 0.0056,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
           }
         ]
       },
@@ -2095,7 +2095,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 11396,
+            "n": 11610,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2251,6 +2251,47 @@
       ],
       "stake_frac": 0.005,
       "min_odds_real": 2.22
+    },
+    {
+      "id": "e2bcfc72a5e47157804b77b301bd4efe-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T08:00:57Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "e2bcfc72a5e47157804b77b301bd4efe",
+      "game": "Northern Arizona Lumberjacks vs Montana St Bobcats",
+      "home": "Northern Arizona Lumberjacks",
+      "away": "Montana St Bobcats",
+      "start": "2026-12-06T01:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Northern Arizona Lumberjacks",
+      "point": null,
+      "pick": "Northern Arizona Lumberjacks",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 3.95,
+      "eff_odds": 3.95,
+      "fair_odds": 3.885,
+      "edge": 0.0168,
+      "stake": 9.18,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Northern Arizona Lumberjacks at 25.7%. That makes the fair price 3.88.",
+        "Unibet (SE) pays 3.95. That is +1.7% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.6% of my fund. I play 1× Kelly, capped at 15%: 9.18 of my 952.15.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.00964,
+      "min_odds_real": 3.92
     },
     {
       "id": "660e53501179ad96e6e960f9b259529e-quant-player_assists-Neemias Queta-1.5",
@@ -10029,56 +10070,9 @@
         "I read 1 article about Phoenix Suns lately (nothing that changes much): “Houston Rockets vs. Phoenix Suns game preview”",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "9e203cbbc6d37b7b0d9c08cb89fe0b28-quant-totals-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T05:00:53Z",
-      "scout": true,
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
-      "game": "Milwaukee Bucks vs Brooklyn Nets",
-      "home": "Milwaukee Bucks",
-      "away": "Brooklyn Nets",
-      "start": "2026-11-26T01:10:00Z",
-      "market": "totals",
-      "market_name": "Total",
-      "name": "Over",
-      "point": 231.5,
-      "pick": "Over 231.5",
-      "book": "888sport",
-      "book_key": "sport888",
-      "odds": 1.95,
-      "eff_odds": 1.95,
-      "fair_odds": 1.94,
-      "edge": 0.0052,
-      "stake": 2.04,
-      "status": "lost",
-      "closing_fair_odds": null,
-      "clv": null,
-      "profit": -2.04,
-      "score": "Milwaukee Bucks 97 - 104 Brooklyn Nets",
-      "settled_at": "2026-11-26T07:15:33Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 1 bet like this (NBA total bets at favourites).",
-        "Over 231.5 at 1.95 is +0.52% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "I read 3 articles about Milwaukee Bucks lately (nothing that changes much): “Observations after Sixers beat Bucks to move to 3-0, Embiid posts triple-double”",
-        "I read 1 article about Brooklyn Nets lately (nothing that changes much): “Nets searching for answers as early defensive collapses fuel losing streak”",
-        "Scout stake: 2.04 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T13:01:00Z",
-      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Quinnipiac Bobcats** (Winner) in Iona Gaels vs Quinnipiac Bobcats, take it at 2.55 or higher\n- **Kansas St Wildcats** (Winner) in Seton Hall Pirates vs Kansas St Wildcats, take it at 4.09 or higher"
-    },
-    {
-      "t": "2026-12-04T13:01:00Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Quinnipiac Bobcats** (Winner) in Iona Gaels vs Quinnipiac Bobcats (College basketball (US)) at 2.57 on BetOnline.ag, stake 28.94, edge +2.9%\n- The Quant: **Kansas St Wildcats** (Winner) in Seton Hall Pirates vs Kansas St Wildcats (College basketball (US)) at 4.37 on BetOnline.ag, stake 41.61, edge +9.0%"
-    },
     {
       "t": "2026-12-04T15:01:02Z",
       "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **UConn Huskies** (Winner) in Illinois Fighting Illini vs UConn Huskies, take it at 2.75 or higher"
@@ -10190,6 +10184,14 @@
     {
       "t": "2026-12-05T07:00:56Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats (College basketball (US)) at 2.15 on BetOnline.ag, stake 15.55, edge +1.1%"
+    },
+    {
+      "t": "2026-12-05T08:00:57Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Northern Arizona Lumberjacks** (Winner) in Northern Arizona Lumberjacks vs Montana St Bobcats, take it at 3.92 or higher"
+    },
+    {
+      "t": "2026-12-05T08:00:57Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Northern Arizona Lumberjacks** (Winner) in Northern Arizona Lumberjacks vs Montana St Bobcats (College basketball (US)) at 3.95 on Unibet (SE), stake 9.18, edge +1.7%"
     }
   ]
 }
