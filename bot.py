@@ -2127,6 +2127,7 @@ def write_dashboard(bets, state, now, notes, arena=None):
         "order": list(CONFIG["strategies"]),
         "real_money": CONFIG.get("real_money"),
         "treats": CONFIG.get("treats", []),
+        "partner_messages": CONFIG.get("partner_messages", []),
         "arena": arena,
         "credits_left": state.get("credits_left"),
         "last_scan": state.get("last_scan"),

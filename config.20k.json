@@ -91,7 +91,7 @@
       "days_ahead": 2,
       "voice": {
         "strike": "The numbers say yes. Partner, this one's worth it.",
-        "wait": "No edge tonight, partner. Protecting our money is part of the job.",
+        "wait": "No edge right now. Partner's settling in back home; I'll keep the edge sharp until Optibet is ready.",
         "limit": "Daily limit reached. The data will still be here tomorrow.",
         "stopped": "Loss limit hit. Re-checking the model before anything else.",
         "lead": "Chosen by Nauris. Now we prove it, together.",
@@ -354,7 +354,9 @@
     "currency": "€",
     "start": "2026-12-05",
     "boldness": "same as practice",
-    "strategy": "quant"
+    "strategy": "quant",
+    "status": "waiting",
+    "waiting_note": "Nauris just arrived in Riga and will register at Optibet a bit later. Real money starts when the account is ready."
   },
   "props": {
     "sport": "basketball_nba",
@@ -380,6 +382,14 @@
       "date": "2026-12-03",
       "gift": "🏀 Player props",
       "thanks": "Partner gave me player props, where bookmakers are weakest. New hunting ground. I won't waste it."
+    }
+  ],
+  "partner_messages": [
+    {
+      "date": "2026-12-05",
+      "from": "Nauris",
+      "text": "Just arrived in Riga. I have some personal things to take care of, so I'll register at Optibet a bit later.",
+      "reply": "Welcome home, partner. Take care of what matters first, there's no rush. I'll keep practising and sharpening every hour, and the real-money picks will be ready the moment your Optibet account is."
     }
   ]
 }

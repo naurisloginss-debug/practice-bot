@@ -335,6 +335,8 @@ function render() {
     <div class="hero-note">${esc(s.style || '')}</div>
   </section>
 
+  ${messagesCard()}
+
   ${treatsCard()}
 
   ${challengeCard(s)}
@@ -524,6 +526,16 @@ function character(s) {
     </div></section>`;
 }
 
+function messagesCard() {
+  const m = data.partner_messages || [];
+  if (!m.length) return '';
+  const x = m[m.length - 1];
+  return `<section class="card treats"><h2>💬 Partners</h2>
+    <div class="thought" style="border-top:0"><b>Nauris:</b> ${esc(x.text)} <span class="sub">${new Date(x.date + 'T12:00:00Z').toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}</span></div>
+    <div class="bubble" style="margin-top:8px">🧮 ${esc(x.reply)}</div>
+  </section>`;
+}
+
 function treatsCard() {
   const t = data.treats || [];
   if (!t.length) return '';
@@ -700,7 +712,7 @@ function realCard() {
   return `<section class="card real"><h2>💶 Real money · ${esc(rm.bookmaker)}</h2>
     <div class="race-top"><div><div class="iqnum num">${money(st.fund)} ${esc(cur)}</div>
       <div class="sub">started with ${money(rm.fund)} ${esc(cur)} · <span class="${st.profit > 0 ? 'pos' : st.profit < 0 ? 'neg' : ''}">${signed(st.profit)} ${esc(cur)}</span>${staked ? ` · ${pct(st.profit / staked)} on stakes` : ''}</div></div>
-      <p class="sub" style="margin:0;max-width:420px">${now < +starts ? `Starts ${starts.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. ` : ''}Bet only if ${esc(rm.bookmaker)} pays at least the minimum odds. Stakes are The Quant's own boldness, scaled to your real fund.</p></div>
+      <p class="sub" style="margin:0;max-width:420px">${rm.status === 'waiting' ? `⏳ ${esc(rm.waiting_note || 'Waiting for the bookmaker account.')} ` : now < +starts ? `Starts ${starts.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. ` : ''}Bet only if ${esc(rm.bookmaker)} pays at least the minimum odds. Stakes are The Quant's own boldness, scaled to your real fund.</p></div>
     <h2 style="margin-top:14px">Bet now (${tips.length})</h2>
     ${tips.length ? `<div class="matches">${tips.slice(0, 25).map(b => `<div class="match"><div>
         <div class="teams">${esc(b.home)} <span class="sub">vs</span> ${esc(b.away)}</div>
