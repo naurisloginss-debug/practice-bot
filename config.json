@@ -350,7 +350,7 @@
   },
   "real_money": {
     "bookmaker": "Optibet",
-    "fund": 400,
+    "fund": 200,
     "currency": "€",
     "start": "2026-12-05",
     "boldness": "same as practice",
@@ -460,7 +460,14 @@
       "basketball_nba": 0.04,
       "basketball_euroleague": 0.04,
       "basketball_ncaab": 0.07
-    }
+    },
+    "withdrawn": [
+      {
+        "date": "2026-12-05",
+        "amount": 200,
+        "note": "Withdrew 200 € of the 400 € after the first night: Latvian prices leave fewer edges."
+      }
+    ]
   },
   "props": {
     "sport": "basketball_nba",
@@ -520,6 +527,12 @@
       "from": "Nauris",
       "text": "In Latvia we can only bet at licensed bookmakers, and they pay less on small US college games. Focus our real picks on NBA and EuroLeague.",
       "reply": "Understood, partner. NBA and EuroLeague first: that's where Optibet's prices are closest to the market. College picks only when the edge is big. I'll keep practising everywhere so I don't lose my sharpness."
+    },
+    {
+      "date": "2026-12-05",
+      "from": "Nauris",
+      "text": "I took 200 € out and left 200 € in, because we can't play the way we did in practice.",
+      "reply": "Smart move, partner. Fewer edges means less money at risk. My stakes shrink with the fund, and I'll earn the rest back with proof, not hope."
     }
   ]
 }
