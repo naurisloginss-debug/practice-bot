@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:52:12Z",
+  "updated": "2026-12-05T10:00:56Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18065,
-  "last_scan": "2026-12-05@9",
+  "credits_left": 18059,
+  "last_scan": "2026-12-05@10",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 339,
-      "open": 29,
+      "bets": 341,
+      "open": 31,
       "won": 124,
       "lost": 186,
       "staked": 2498.17,
       "profit": 373.57,
       "roi": 0.1495,
-      "avg_edge": 0.0265,
+      "avg_edge": 0.0264,
       "avg_clv": 0.0268,
       "beat_close": 0.6376,
       "clv_count": 287,
@@ -1570,7 +1570,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 221,
+          "bets": 223,
           "profit": 396.36,
           "roi": 0.2118,
           "avg_clv": 0.0259,
@@ -1599,7 +1599,7 @@
         },
         {
           "name": "Winner",
-          "bets": 273,
+          "bets": 275,
           "profit": 333.19,
           "roi": 0.1755,
           "avg_clv": 0.0297,
@@ -1646,7 +1646,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 339,
+          "bets": 341,
           "profit": 373.57,
           "roi": 0.1495,
           "avg_clv": 0.0268,
@@ -1666,7 +1666,7 @@
         "profit": 8.95
       },
       "wild": {
-        "bets": 30,
+        "bets": 31,
         "won": 5,
         "lost": 23,
         "profit": 4.7,
@@ -1730,14 +1730,23 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T09:00:54Z",
+        "t": "2026-12-05T10:00:56Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
         "placed": 2,
-        "wild_choice": "Feeling sharp after beating the market 7 times in a row. Took a shot: North Dakota Fighting Hawks at 7.13.",
+        "wild_choice": "Feeling sharp after beating the market 7 times in a row. Took a shot: Memphis Tigers at 5.70.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Detroit Pistons vs Boston Celtics",
+            "league": "NBA",
+            "pick": "Boston Celtics",
+            "odds": 1.56,
+            "book": "MyBookie.ag",
+            "edge": 0.0094,
+            "reason": "Odds 1.56 are outside my game (1.6–4.5)."
+          },
           {
             "game": "BYU Cougars vs Northwestern Wildcats",
             "league": "College basketball (US)",
@@ -1764,15 +1773,6 @@
             "book": "BetOnline.ag",
             "edge": 0.0056,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
-          {
-            "game": "Detroit Pistons vs Boston Celtics",
-            "league": "NBA",
-            "pick": "Boston Celtics",
-            "odds": 1.58,
-            "book": "MyBookie.ag",
-            "edge": 0.0055,
-            "reason": "Odds 1.58 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -2127,7 +2127,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 11838,
+            "n": 12078,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2283,6 +2283,47 @@
       ],
       "stake_frac": 0.005,
       "min_odds_real": 2.22
+    },
+    {
+      "id": "bcab0ecf011bec23dc733a76c7619e63-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T10:00:56Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "bcab0ecf011bec23dc733a76c7619e63",
+      "game": "UC Riverside Highlanders vs Cal Baptist Lancers",
+      "home": "UC Riverside Highlanders",
+      "away": "Cal Baptist Lancers",
+      "start": "2026-12-06T02:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Cal Baptist Lancers",
+      "point": null,
+      "pick": "Cal Baptist Lancers",
+      "book": "LeoVegas (SE)",
+      "book_key": "leovegas_se",
+      "odds": 3.75,
+      "eff_odds": 3.75,
+      "fair_odds": 3.689,
+      "edge": 0.0164,
+      "stake": 8.82,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Cal Baptist Lancers at 27.1%. That makes the fair price 3.69.",
+        "LeoVegas (SE) pays 3.75. That is +1.6% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.6% of my fund. I play 1× Kelly, capped at 15%: 8.82 of my 873.57.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.0101,
+      "min_odds_real": 3.73
     },
     {
       "id": "e2bcfc72a5e47157804b77b301bd4efe-quant-h2h",
@@ -2939,6 +2980,47 @@
       ],
       "stake_frac": 0.0156,
       "min_odds_real": 3.02
+    },
+    {
+      "id": "ce83cc34e42b23a81af2e7baf079ce7b-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T10:00:56Z",
+      "wild": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "ce83cc34e42b23a81af2e7baf079ce7b",
+      "game": "Baylor Bears vs Memphis Tigers",
+      "home": "Baylor Bears",
+      "away": "Memphis Tigers",
+      "start": "2026-12-05T17:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Memphis Tigers",
+      "point": null,
+      "pick": "Memphis Tigers",
+      "book": "Betfair",
+      "book_key": "betfair_ex_eu",
+      "odds": 5.7,
+      "eff_odds": 5.465,
+      "fair_odds": 5.475,
+      "edge": -0.0017,
+      "stake": 2.18,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: Memphis Tigers at 5.70. The market gives it 18%.",
+        "Feeling sharp after beating the market 7 times in a row.",
+        "Statistically silly. Doing it anyway, for science.",
+        "I read 1 article about Memphis Tigers lately (nothing that changes much): “NBA Cup Knockout Round preview, analysis: Breaking down Wembanyama&#39;s Spurs vs. Flagg&#39;s Mavericks, more”",
+        "My choice, tiny stake: 2.18 (0.25% of my fund). Kept out of my serious record."
+      ],
+      "stake_frac": 0.0025,
+      "min_odds_real": 5.47
     },
     {
       "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
@@ -10028,93 +10110,9 @@
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
         "A hunch gets a small stake: 2.08 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "48369de2888c9b053bc390ff138c9434-quant-spreads-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-26T01:00:54Z",
-      "scout": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "48369de2888c9b053bc390ff138c9434",
-      "game": "Colorado St Rams vs Clemson Tigers",
-      "home": "Colorado St Rams",
-      "away": "Clemson Tigers",
-      "start": "2026-11-26T05:30:00Z",
-      "market": "spreads",
-      "market_name": "Spread",
-      "name": "Colorado St Rams",
-      "point": 4.0,
-      "pick": "Colorado St Rams +4",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 1.96,
-      "eff_odds": 1.96,
-      "fair_odds": 1.944,
-      "edge": 0.008,
-      "stake": 2.06,
-      "status": "won",
-      "closing_fair_odds": 2.005,
-      "clv": -0.0225,
-      "profit": 1.98,
-      "score": "Colorado St Rams 77 - 75 Clemson Tigers",
-      "settled_at": "2026-11-26T14:30:48Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (College basketball (US) spread bets at favourites).",
-        "Colorado St Rams +4 at 1.96 is +0.80% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.06 (0.5% of my fund). The result feeds my learning."
-      ]
-    },
-    {
-      "id": "87fec8c093d5b8f825bc61121105cc27-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "87fec8c093d5b8f825bc61121105cc27",
-      "game": "Saint Louis Billikens vs Stanford Cardinal",
-      "home": "Saint Louis Billikens",
-      "away": "Stanford Cardinal",
-      "start": "2026-11-26T04:59:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Stanford Cardinal",
-      "point": null,
-      "pick": "Stanford Cardinal",
-      "book": "Everygame",
-      "book_key": "everygame",
-      "odds": 2.7,
-      "eff_odds": 2.7,
-      "fair_odds": 2.484,
-      "edge": 0.0868,
-      "stake": 18.76,
-      "status": "lost",
-      "closing_fair_odds": 2.551,
-      "clv": 0.0586,
-      "profit": -18.76,
-      "score": "Saint Louis Billikens 66 - 64 Stanford Cardinal",
-      "settled_at": "2026-11-26T08:15:42Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Stanford Cardinal at 40.2%. That makes the fair price 2.48.",
-        "Everygame pays 2.70. That is +8.7% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 5.1% of my fund. I play 0.6× Kelly, capped at 7%: 18.76 of my 409.84.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T16:01:00Z",
-      "text": "🏀 Player props: placed 3 practice bets after checking 2 NBA games:\n- **Tyrese Maxey Over 3.5 reb** in Atlanta Hawks vs Philadelphia 76ers at 1.97 on BetOnline.ag, edge +2.5%, at Optibet take it at 1.96 or higher\n- **Nickeil Alexander-Walker Under 21.5 pts** in Atlanta Hawks vs Philadelphia 76ers at 1.93 on BetRivers, edge +2.4%, at Optibet take it at 1.92 or higher\n- **Devin Vassell Under 2.5 ast** in Dallas Mavericks vs San Antonio Spurs at 2.15 on BetRivers, edge +3.2%, at Optibet take it at 2.12 or higher"
-    },
-    {
-      "t": "2026-12-04T17:01:00Z",
-      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Brown Bears** (Winner) in Bryant Bulldogs vs Brown Bears, take it at 2.19 or higher"
-    },
     {
       "t": "2026-12-04T17:01:00Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Brown Bears** (Winner) in Bryant Bulldogs vs Brown Bears (College basketball (US)) at 2.2 on Unibet (NL), stake 30.07, edge +2.3%"
@@ -10226,6 +10224,14 @@
     {
       "t": "2026-12-05T09:15:31Z",
       "text": "Results:\n- Lost -24.72: Dallas Mavericks (Winner) in Dallas Mavericks vs San Antonio Spurs (Dallas Mavericks 122 - 129 San Antonio Spurs)"
+    },
+    {
+      "t": "2026-12-05T10:00:56Z",
+      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Cal Baptist Lancers** (Winner) in UC Riverside Highlanders vs Cal Baptist Lancers, take it at 3.73 or higher\n- **Memphis Tigers** (Winner) in Baylor Bears vs Memphis Tigers, take it at 5.47 or higher (🎲 wild)"
+    },
+    {
+      "t": "2026-12-05T10:00:56Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Cal Baptist Lancers** (Winner) in UC Riverside Highlanders vs Cal Baptist Lancers (College basketball (US)) at 3.75 on LeoVegas (SE), stake 8.82, edge +1.6%\n- The Quant 🎲 wild: **Memphis Tigers** (Winner) in Baylor Bears vs Memphis Tigers (College basketball (US)) at 5.7 on Betfair, stake 2.18, edge +-0.2%"
     }
   ]
 }
