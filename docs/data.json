@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:45:33Z",
+  "updated": "2026-12-05T20:00:56Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -252,8 +252,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17972,
-  "last_scan": "2026-12-05@19",
+  "credits_left": 17962,
+  "last_scan": "2026-12-05@20",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -285,7 +285,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 873.57,
+      "fund": 910.72,
       "lessons": [
         {
           "kind": "avoid",
@@ -328,13 +328,13 @@
           "detail": "+3.2% vs the market, beat it on 71% of 131 bets"
         }
       ],
-      "bets": 366,
-      "open": 56,
-      "won": 124,
-      "lost": 186,
-      "staked": 2498.17,
-      "profit": 373.57,
-      "roi": 0.1495,
+      "bets": 367,
+      "open": 52,
+      "won": 126,
+      "lost": 189,
+      "staked": 2542.69,
+      "profit": 410.72,
+      "roi": 0.1615,
       "avg_edge": 0.026,
       "avg_clv": 0.0257,
       "beat_close": 0.6414,
@@ -1583,6 +1583,26 @@
         {
           "t": "2026-12-05T09:15:31Z",
           "fund": 873.57
+        },
+        {
+          "t": "2026-12-05T20:00:56Z",
+          "fund": 871.27
+        },
+        {
+          "t": "2026-12-05T20:00:56Z",
+          "fund": 857.85
+        },
+        {
+          "t": "2026-12-05T20:00:56Z",
+          "fund": 888.18
+        },
+        {
+          "t": "2026-12-05T20:00:56Z",
+          "fund": 886.0
+        },
+        {
+          "t": "2026-12-05T20:00:56Z",
+          "fund": 910.72
         }
       ],
       "by_league": [
@@ -1597,9 +1617,9 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 248,
-          "profit": 396.36,
-          "roi": 0.2118,
+          "bets": 249,
+          "profit": 433.51,
+          "roi": 0.2262,
           "avg_clv": 0.0243,
           "beat_close": 0.6515,
           "clv_count": 198
@@ -1626,9 +1646,9 @@
         },
         {
           "name": "Winner",
-          "bets": 295,
-          "profit": 333.19,
-          "roi": 0.1755,
+          "bets": 296,
+          "profit": 370.34,
+          "roi": 0.1906,
           "avg_clv": 0.0283,
           "beat_close": 0.6484,
           "clv_count": 273
@@ -1673,9 +1693,9 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 366,
-          "profit": 373.57,
-          "roi": 0.1495,
+          "bets": 367,
+          "profit": 410.72,
+          "roi": 0.1615,
           "avg_clv": 0.0257,
           "beat_close": 0.6414,
           "clv_count": 304
@@ -1695,8 +1715,8 @@
       "wild": {
         "bets": 33,
         "won": 5,
-        "lost": 23,
-        "profit": 4.7,
+        "lost": 25,
+        "profit": 0.22,
         "best": 7.61,
         "avg_clv": 0.028,
         "appetite": 0.55
@@ -1757,11 +1777,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T19:01:01Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-05T20:00:56Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 57,
-        "placed": 0,
+        "looked": 46,
+        "placed": 1,
         "wild_choice": null,
         "scouts": 0,
         "passed": [
@@ -1784,13 +1804,13 @@
             "reason": "Odds 7.00 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Utah Valley Wolverines vs Sacramento St Hornets",
+            "game": "Albany Great Danes vs Army Knights",
             "league": "College basketball (US)",
-            "pick": "Over 153.5",
-            "odds": 1.93,
-            "book": "Unibet (NL)",
-            "edge": 0.0078,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+            "pick": "Army Knights",
+            "odds": 2.38,
+            "book": "Unibet (SE)",
+            "edge": 0.0088,
+            "reason": "Only +0.88% edge. I need +1.0% before I move."
           },
           {
             "game": "Detroit Pistons vs Boston Celtics",
@@ -1968,7 +1988,7 @@
           "from": "Study day",
           "since": "2026-11-25T23:45:38Z",
           "on": 0.0562,
-          "off": 0.0205,
+          "off": 0.0204,
           "bets": 38
         },
         {
@@ -1978,9 +1998,9 @@
           "effect": "Keeps trying every bet type (+1 scout bet a day).",
           "from": "New ground",
           "since": "2026-11-26T21:30:45Z",
-          "on": 0.0287,
+          "on": 0.0284,
           "off": 0.0258,
-          "bets": 64
+          "bets": 65
         }
       ],
       "self_rules": {
@@ -2154,7 +2174,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 14302,
+            "n": 14436,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2175,10 +2195,10 @@
           },
           {
             "conf": "solid",
-            "n": 1050,
+            "n": 1059,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 1050 games"
+            "detail": "49% happened, 50% priced, 1059 games"
           },
           {
             "conf": "solid",
@@ -2207,25 +2227,11 @@
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
             "detail": "49% happened, 46% priced, 173 games"
-          },
-          {
-            "conf": "watching",
-            "n": 810,
-            "z": 1.5593679282805937,
-            "text": "Home wins in College basketball (US) happen less often than priced.",
-            "detail": "58% happened vs 60% priced, 810 games"
-          },
-          {
-            "conf": "watching",
-            "n": 810,
-            "z": 1.5593679282805872,
-            "text": "Away wins in College basketball (US) happen more often than priced.",
-            "detail": "42% happened vs 40% priced, 810 games"
           }
         ],
         "rules": 0,
         "studied": 1430,
-        "resolved": 1320
+        "resolved": 1330
       }
     }
   },
@@ -2838,6 +2844,48 @@
       ],
       "stake_frac": 0.01572,
       "min_odds_real": 2.97
+    },
+    {
+      "id": "c9934183056108a3cb87fccf6ffcf8ca-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T20:00:56Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "c9934183056108a3cb87fccf6ffcf8ca",
+      "game": "Albany Great Danes vs Army Knights",
+      "home": "Albany Great Danes",
+      "away": "Army Knights",
+      "start": "2026-12-06T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Army Knights",
+      "point": null,
+      "pick": "Army Knights",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.4,
+      "eff_odds": 2.4,
+      "fair_odds": 2.359,
+      "edge": 0.0173,
+      "stake": 18.2,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Army Knights at 42.4%. That makes the fair price 2.36.",
+        "Unibet (NL) pays 2.40. That is +1.7% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.2% of my fund. I play 1× Kelly, capped at 15%: 18.20 of my 873.57.",
+        "I read 2 articles about Albany Great Danes lately (nothing that changes much): “Why are so many people celebrating the struggles of the great Nikola Jokić?”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.02083,
+      "min_odds_real": 2.38
     },
     {
       "id": "047ce440565d407b8777b2963f747eeb-quant-h2h",
@@ -3893,12 +3941,12 @@
       "fair_odds": 5.297,
       "edge": -0.0088,
       "stake": 2.3,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 5.684,
       "clv": -0.0763,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.3,
+      "score": "Florida St Seminoles 95 - 81 Dayton Flyers",
+      "settled_at": "2026-12-05T20:00:56Z",
       "thoughts": [
         "Wild one: Dayton Flyers at 5.25. The market gives it 19%.",
         "Feeling sharp after beating the market 4 times in a row.",
@@ -3932,12 +3980,12 @@
       "fair_odds": 2.421,
       "edge": 0.0121,
       "stake": 13.42,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 2.365,
       "clv": 0.0358,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -13.42,
+      "score": "St. John's Red Storm 64 - 62 Arizona Wildcats",
+      "settled_at": "2026-12-05T20:00:56Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Arizona Wildcats at 41.3%. That makes the fair price 2.42.",
         "BetOnline.ag pays 2.45. That is +1.2% above fair. My bar is +1.0%.",
@@ -3973,12 +4021,12 @@
       "fair_odds": 2.986,
       "edge": 0.0189,
       "stake": 14.85,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.645,
       "clv": 0.1502,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 30.33,
+      "score": "Michigan Wolverines 91 - 74 Louisville Cardinals",
+      "settled_at": "2026-12-05T20:00:56Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Michigan Wolverines at 33.5%. That makes the fair price 2.99.",
         "Betfair pays 3.15 (3.04 after the exchange fee). That is +1.9% above fair. My bar is +1.0%.",
@@ -4015,12 +4063,12 @@
       "fair_odds": 5.475,
       "edge": -0.0017,
       "stake": 2.18,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 5.227,
       "clv": 0.0456,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.18,
+      "score": "Baylor Bears 90 - 76 Memphis Tigers",
+      "settled_at": "2026-12-05T20:00:56Z",
       "thoughts": [
         "Wild one: Memphis Tigers at 5.70. The market gives it 18%.",
         "Feeling sharp after beating the market 7 times in a row.",
@@ -4055,12 +4103,12 @@
       "fair_odds": 3.049,
       "edge": 0.0167,
       "stake": 11.77,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 3.028,
       "clv": 0.0239,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 24.72,
+      "score": "Rhode Island Rams 75 - 71 Providence Friars",
+      "settled_at": "2026-12-05T20:00:56Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Rhode Island Rams at 32.8%. That makes the fair price 3.05.",
         "Unibet (NL) pays 3.10. That is +1.7% above fair. My bar is +1.0%.",
@@ -10150,56 +10198,9 @@
         "I read 3 articles about North Texas Mean Green lately (nothing that changes much): “Scoring each round of the Draymond Green vs. Eddie Johnson beef, which goes back further than you think”",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "74d396c4a2e6763a77d3f70ba178d6b9-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-28T05:00:56Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "74d396c4a2e6763a77d3f70ba178d6b9",
-      "game": "UNC Wilmington Seahawks vs Liberty Flames",
-      "home": "UNC Wilmington Seahawks",
-      "away": "Liberty Flames",
-      "start": "2026-11-28T20:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Liberty Flames",
-      "point": null,
-      "pick": "Liberty Flames",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 3.1,
-      "eff_odds": 3.1,
-      "fair_odds": 3.035,
-      "edge": 0.0214,
-      "stake": 4.33,
-      "status": "lost",
-      "closing_fair_odds": 2.73,
-      "clv": 0.1354,
-      "profit": -4.33,
-      "score": "UNC Wilmington Seahawks 83 - 80 Liberty Flames",
-      "settled_at": "2026-11-29T02:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Liberty Flames at 32.9%. That makes the fair price 3.04.",
-        "LeoVegas (SE) pays 3.10. That is +2.1% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.0% of my fund. I play 0.6× Kelly, capped at 7%: 4.33 of my 473.41.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-05T00:01:01Z",
-      "text": "🎯 🧮 The Quant's challenge today: 🗺️ New ground. Make a bet in the bet type I use least: spread."
-    },
-    {
-      "t": "2026-12-05T00:01:01Z",
-      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Memphis Grizzlies** (Winner) in Portland Trail Blazers vs Memphis Grizzlies, take it at 2.76 or higher (💭 gut)"
-    },
     {
       "t": "2026-12-05T00:01:01Z",
       "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Memphis Grizzlies** (Winner) in Portland Trail Blazers vs Memphis Grizzlies (NBA) at 2.75 on William Hill, stake 4.59, edge +0.5%"
@@ -10311,6 +10312,14 @@
     {
       "t": "2026-12-05T17:00:58Z",
       "text": "Placed 3 practice bets:\n- The Quant: **Hofstra Pride +25** (Spread) in LSU Tigers vs Hofstra Pride (College basketball (US)) at 1.95 on Everygame, stake 24.47, edge +2.1%\n- The Quant: **Northern Arizona Lumberjacks +6.5** (Spread) in Northern Arizona Lumberjacks vs Montana St Bobcats (College basketball (US)) at 2.0 on 888sport, stake 20.65, edge +1.8%\n- The Quant: **Colorado St Rams** (Winner) in Colorado Buffaloes vs Colorado St Rams (College basketball (US)) at 2.7 on Unibet (SE), stake 10.14, edge +1.2%"
+    },
+    {
+      "t": "2026-12-05T20:00:56Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Army Knights** (Winner) in Albany Great Danes vs Army Knights (College basketball (US)) at 2.4 on Unibet (NL), stake 18.20, edge +1.7%"
+    },
+    {
+      "t": "2026-12-05T20:00:56Z",
+      "text": "Results:\n- Lost -2.30: Dayton Flyers (Winner) in Florida St Seminoles vs Dayton Flyers (Florida St Seminoles 95 - 81 Dayton Flyers)\n- Lost -13.42: Arizona Wildcats (Winner) in St. John's Red Storm vs Arizona Wildcats (St. John's Red Storm 64 - 62 Arizona Wildcats)\n- Won +30.33: Michigan Wolverines (Winner) in Michigan Wolverines vs Louisville Cardinals (Michigan Wolverines 91 - 74 Louisville Cardinals)\n- Lost -2.18: Memphis Tigers (Winner) in Baylor Bears vs Memphis Tigers (Baylor Bears 90 - 76 Memphis Tigers)\n- Won +24.72: Rhode Island Rams (Winner) in Rhode Island Rams vs Providence Friars (Rhode Island Rams 75 - 71 Providence Friars)"
     }
   ]
 }
