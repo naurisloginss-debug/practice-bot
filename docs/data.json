@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:51:46Z",
+  "updated": "2026-12-05T02:00:59Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -34,7 +34,7 @@
       "quant": {
         "iq": 166,
         "iq_gain": 8,
-        "streak": 4,
+        "streak": 6,
         "best_streak": 9,
         "achievements": [
           {
@@ -140,17 +140,17 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 215
+            "now": 283
           },
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 116
+            "now": 118
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 67,
+            "now": 68,
             "unit": "%",
             "pending": false
           }
@@ -214,14 +214,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 188,
+          "measured": 190,
           "need": 0,
           "clv": 0.029,
           "cautious": 0.0238,
-          "beat": 0.6862,
+          "beat": 0.6895,
           "challenges": 0.773,
           "traits": 3,
-          "score": 37.38
+          "score": 37.42
         }
       ],
       "ranking": [
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18132,
-  "last_scan": "2026-12-05@1",
+  "credits_left": 18120,
+  "last_scan": "2026-12-05@2",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -263,7 +263,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 918.16,
+      "fund": 952.15,
       "lessons": [
         {
           "kind": "avoid",
@@ -283,7 +283,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
-          "detail": "+4.9% vs the market, beat it on 72% of 40 bets"
+          "detail": "+4.9% vs the market, beat it on 73% of 41 bets"
         },
         {
           "kind": "favour",
@@ -293,7 +293,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: NBA · winner",
-          "detail": "+3.2% vs the market, beat it on 67% of 48 bets"
+          "detail": "+3.1% vs the market, beat it on 67% of 49 bets"
         },
         {
           "kind": "favour",
@@ -301,17 +301,17 @@
           "detail": "+3.3% vs the market, beat it on 69% of 118 bets"
         }
       ],
-      "bets": 323,
-      "open": 23,
-      "won": 121,
-      "lost": 179,
-      "staked": 2235.85,
-      "profit": 418.16,
-      "roi": 0.187,
-      "avg_edge": 0.0272,
+      "bets": 328,
+      "open": 26,
+      "won": 122,
+      "lost": 180,
+      "staked": 2268.01,
+      "profit": 452.15,
+      "roi": 0.1994,
+      "avg_edge": 0.0271,
       "avg_clv": 0.0267,
-      "beat_close": 0.6338,
-      "clv_count": 284,
+      "beat_close": 0.6364,
+      "clv_count": 286,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -1516,6 +1516,14 @@
         {
           "t": "2026-12-04T09:45:33Z",
           "fund": 918.16
+        },
+        {
+          "t": "2026-12-05T02:00:59Z",
+          "fund": 916.07
+        },
+        {
+          "t": "2026-12-05T02:00:59Z",
+          "fund": 952.15
         }
       ],
       "by_league": [
@@ -1524,15 +1532,15 @@
           "bets": 95,
           "profit": 33.9,
           "roi": 0.0841,
-          "avg_clv": 0.0338,
-          "beat_close": 0.6118,
-          "clv_count": 85
+          "avg_clv": 0.0335,
+          "beat_close": 0.6207,
+          "clv_count": 87
         },
         {
           "name": "College basketball (US)",
-          "bets": 205,
-          "profit": 414.14,
-          "roi": 0.2531,
+          "bets": 210,
+          "profit": 450.22,
+          "roi": 0.2702,
           "avg_clv": 0.0257,
           "beat_close": 0.6444,
           "clv_count": 180
@@ -1540,8 +1548,8 @@
         {
           "name": "EuroLeague",
           "bets": 23,
-          "profit": -29.88,
-          "roi": -0.152,
+          "profit": -31.97,
+          "roi": -0.1609,
           "avg_clv": 0.0046,
           "beat_close": 0.6316,
           "clv_count": 19
@@ -1553,18 +1561,18 @@
           "bets": 7,
           "profit": 0,
           "roi": null,
-          "avg_clv": 0.0325,
-          "beat_close": 0.75,
-          "clv_count": 4
+          "avg_clv": 0.0318,
+          "beat_close": 0.8,
+          "clv_count": 5
         },
         {
           "name": "Winner",
-          "bets": 260,
-          "profit": 377.78,
-          "roi": 0.2309,
-          "avg_clv": 0.0297,
-          "beat_close": 0.6431,
-          "clv_count": 255
+          "bets": 263,
+          "profit": 411.77,
+          "roi": 0.2468,
+          "avg_clv": 0.0296,
+          "beat_close": 0.6445,
+          "clv_count": 256
         },
         {
           "name": "Player rebounds",
@@ -1586,7 +1594,7 @@
         },
         {
           "name": "Spread",
-          "bets": 17,
+          "bets": 19,
           "profit": 58.25,
           "roi": 0.4492,
           "avg_clv": 0.011,
@@ -1606,12 +1614,12 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 323,
-          "profit": 418.16,
-          "roi": 0.187,
+          "bets": 328,
+          "profit": 452.15,
+          "roi": 0.1994,
           "avg_clv": 0.0267,
-          "beat_close": 0.6338,
-          "clv_count": 284
+          "beat_close": 0.6364,
+          "clv_count": 286
         }
       ],
       "gut": {
@@ -1626,10 +1634,10 @@
         "profit": 8.95
       },
       "wild": {
-        "bets": 28,
+        "bets": 29,
         "won": 5,
-        "lost": 22,
-        "profit": 6.79,
+        "lost": 23,
+        "profit": 4.7,
         "best": 7.61,
         "avg_clv": 0.0312,
         "appetite": 0.55
@@ -1690,49 +1698,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T01:00:54Z",
-        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
+        "t": "2026-12-05T02:00:59Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 4,
-        "placed": 0,
-        "wild_choice": "No long shot worth a look today.",
+        "looked": 70,
+        "placed": 5,
+        "wild_choice": "Feeling sharp after beating the market 4 times in a row. Took a shot: Dayton Flyers at 5.25.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Lindenwood Lions vs Omaha Mavericks",
+            "league": "College basketball (US)",
+            "pick": "Lindenwood Lions",
+            "odds": 1.91,
+            "book": "GTbets",
+            "edge": 0.0342,
+            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
+          },
+          {
+            "game": "Old Dominion Monarchs vs Richmond Spiders",
+            "league": "College basketball (US)",
+            "pick": "Over 140.5",
+            "odds": 2.0,
+            "book": "Unibet (NL)",
+            "edge": 0.0263,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Wichita St Shockers vs Boise State Broncos",
+            "league": "College basketball (US)",
+            "pick": "Under 159.5",
+            "odds": 1.96,
+            "book": "GTbets",
+            "edge": 0.0161,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
           {
             "game": "Detroit Pistons vs Boston Celtics",
             "league": "NBA",
             "pick": "Detroit Pistons",
             "odds": 2.6,
-            "book": "William Hill",
-            "edge": 0.0093,
-            "reason": "Only +0.93% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Dallas Mavericks vs San Antonio Spurs",
-            "league": "NBA",
-            "pick": "Over 225",
-            "odds": 1.92,
-            "book": "GTbets",
-            "edge": -0.0351,
-            "reason": "I've learned to stay away from NBA total at these odds."
-          },
-          {
-            "game": "Portland Trail Blazers vs Memphis Grizzlies",
-            "league": "NBA",
-            "pick": "Under 224.5",
-            "odds": 1.92,
-            "book": "GTbets",
-            "edge": -0.0375,
-            "reason": "I've learned to stay away from NBA total at these odds."
-          },
-          {
-            "game": "Detroit Pistons vs Boston Celtics",
-            "league": "NBA",
-            "pick": "Over 206",
-            "odds": 1.92,
-            "book": "GTbets",
-            "edge": -0.04,
-            "reason": "I've learned to stay away from NBA total at these odds."
+            "book": "888sport",
+            "edge": 0.0069,
+            "reason": "Only +0.69% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -1742,9 +1750,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 188,
+        "measured": 190,
         "clv": 0.029,
-        "beat": 0.6862,
+        "beat": 0.6895,
         "cold": false
       },
       "explorer": {
@@ -2085,7 +2093,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 8378,
+            "n": 8520,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2106,17 +2114,17 @@
           },
           {
             "conf": "solid",
-            "n": 1032,
+            "n": 1039,
             "z": 0,
             "text": "The market prices overs in College basketball (US) accurately.",
-            "detail": "49% happened, 50% priced, 1032 games"
+            "detail": "49% happened, 50% priced, 1039 games"
           },
           {
             "conf": "solid",
-            "n": 207,
+            "n": 209,
             "z": 0,
-            "text": "When I find value, the market moves my way before kick-off 66% of the time.",
-            "detail": "207 bets measured"
+            "text": "When I find value, the market moves my way before kick-off 67% of the time.",
+            "detail": "209 bets measured"
           },
           {
             "conf": "solid",
@@ -2141,22 +2149,22 @@
           },
           {
             "conf": "watching",
-            "n": 794,
-            "z": 1.625033927224811,
+            "n": 799,
+            "z": 1.7042851642771142,
             "text": "Home wins in College basketball (US) happen less often than priced.",
-            "detail": "58% happened vs 61% priced, 794 games"
+            "detail": "57% happened vs 60% priced, 799 games"
           },
           {
             "conf": "watching",
-            "n": 794,
-            "z": 1.6250339272248013,
+            "n": 799,
+            "z": 1.7042851642771142,
             "text": "Away wins in College basketball (US) happen more often than priced.",
-            "detail": "42% happened vs 39% priced, 794 games"
+            "detail": "43% happened vs 40% priced, 799 games"
           }
         ],
         "rules": 0,
-        "studied": 1323,
-        "resolved": 1299
+        "studied": 1391,
+        "resolved": 1307
       }
     }
   },
@@ -2243,6 +2251,211 @@
       ]
     },
     {
+      "id": "964ca9d08bcf2a98f268f185c61405ee-quant-spreads",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T02:00:59Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "964ca9d08bcf2a98f268f185c61405ee",
+      "game": "South Alabama Jaguars vs UTSA Roadrunners",
+      "home": "South Alabama Jaguars",
+      "away": "UTSA Roadrunners",
+      "start": "2026-12-05T20:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "South Alabama Jaguars",
+      "point": -5.5,
+      "pick": "South Alabama Jaguars -5.5",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 2.06,
+      "eff_odds": 2.06,
+      "fair_odds": 2.0,
+      "edge": 0.03,
+      "stake": 33.78,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates South Alabama Jaguars -5.5 at 50.0%. That makes the fair price 2.00.",
+        "Unibet (SE) pays 2.06. That is +3.0% above fair. My bar is +1.0%.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.8% of my fund. I play 1× Kelly, capped at 15%: 33.78 of my 918.16.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.03679,
+      "min_odds_real": 2.02
+    },
+    {
+      "id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T02:00:59Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee",
+      "game": "Bowling Green Falcons vs Western Michigan Broncos",
+      "home": "Bowling Green Falcons",
+      "away": "Western Michigan Broncos",
+      "start": "2026-12-05T19:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Bowling Green Falcons",
+      "point": null,
+      "pick": "Bowling Green Falcons",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.05,
+      "eff_odds": 2.05,
+      "fair_odds": 2.0,
+      "edge": 0.025,
+      "stake": 36.95,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Bowling Green Falcons at 50.0%. That makes the fair price 2.00.",
+        "Unibet (NL) pays 2.05. That is +2.5% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.4% of my fund. I play 1× Kelly, capped at 15%: 36.95 of my 918.16.",
+        "I read 12 articles about Bowling Green Falcons lately (bad news for them): “Jalen Green trade has many implications for Rockets”",
+        "I read 1 article about Western Michigan Broncos lately (nothing that changes much): “3 thoughts as the Mavericks square off with the San Antonio Spurs in the NBA Cup quarterfinals”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.04024,
+      "min_odds_real": 2.02
+    },
+    {
+      "id": "f8ca369ced72b833e2901d40329aa2d0-quant-spreads",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T02:00:59Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "f8ca369ced72b833e2901d40329aa2d0",
+      "game": "Drexel Dragons vs La Salle Explorers",
+      "home": "Drexel Dragons",
+      "away": "La Salle Explorers",
+      "start": "2026-12-05T19:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "La Salle Explorers",
+      "point": -1.5,
+      "pick": "La Salle Explorers -1.5",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 2.11,
+      "eff_odds": 2.11,
+      "fair_odds": 2.016,
+      "edge": 0.0467,
+      "stake": 50.26,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates La Salle Explorers -1.5 at 49.6%. That makes the fair price 2.02.",
+        "GTbets pays 2.11. That is +4.7% above fair. My bar is +1.0%.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 4.2% of my fund. I play 1× Kelly, capped at 15%: 50.26 of my 918.16.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.05474,
+      "min_odds_real": 2.04
+    },
+    {
+      "id": "c328211f2e5dc8bf62ec48ca2c125add-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T02:00:59Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "c328211f2e5dc8bf62ec48ca2c125add",
+      "game": "Marquette Golden Eagles vs Wisconsin Badgers",
+      "home": "Marquette Golden Eagles",
+      "away": "Wisconsin Badgers",
+      "start": "2026-12-05T19:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Wisconsin Badgers",
+      "point": null,
+      "pick": "Wisconsin Badgers",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 3.4,
+      "eff_odds": 3.4,
+      "fair_odds": 3.314,
+      "edge": 0.026,
+      "stake": 16.8,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Wisconsin Badgers at 30.2%. That makes the fair price 3.31.",
+        "Unibet (SE) pays 3.40. That is +2.6% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.1% of my fund. I play 1× Kelly, capped at 15%: 16.80 of my 918.16.",
+        "I read 3 articles about Marquette Golden Eagles lately (nothing that changes much): “Steph Curry returns to Warriors practice Friday, one step closer to game action”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.0183,
+      "min_odds_real": 3.35
+    },
+    {
+      "id": "7bec2d3b979f30d49297b18cfb24514a-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T02:00:59Z",
+      "wild": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "7bec2d3b979f30d49297b18cfb24514a",
+      "game": "Florida St Seminoles vs Dayton Flyers",
+      "home": "Florida St Seminoles",
+      "away": "Dayton Flyers",
+      "start": "2026-12-05T17:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Dayton Flyers",
+      "point": null,
+      "pick": "Dayton Flyers",
+      "book": "GTbets",
+      "book_key": "gtbets",
+      "odds": 5.25,
+      "eff_odds": 5.25,
+      "fair_odds": 5.297,
+      "edge": -0.0088,
+      "stake": 2.3,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: Dayton Flyers at 5.25. The market gives it 19%.",
+        "Feeling sharp after beating the market 4 times in a row.",
+        "Statistically silly. Doing it anyway, for science.",
+        "My choice, tiny stake: 2.30 (0.25% of my fund). Kept out of my serious record."
+      ],
+      "stake_frac": 0.00251,
+      "min_odds_real": 5.3
+    },
+    {
       "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
       "strategy": "quant",
       "placed_at": "2026-12-04T12:01:09Z",
@@ -2309,8 +2522,8 @@
       "edge": 0.0518,
       "stake": 24.72,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.947,
+      "clv": 0.0135,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -2354,8 +2567,8 @@
       "edge": 0.032,
       "stake": 33.21,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 2.09,
+      "clv": 0.0288,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
@@ -2758,12 +2971,12 @@
       "fair_odds": 2.15,
       "edge": 0.0233,
       "stake": 30.07,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.223,
       "clv": -0.0103,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 36.08,
+      "score": "Bryant Bulldogs 64 - 67 Brown Bears",
+      "settled_at": "2026-12-05T02:00:59Z",
       "thoughts": [
         "Pinnacle, the sharpest bookmaker, rates Brown Bears at 46.5%. That makes the fair price 2.15.",
         "Unibet (NL) pays 2.20. That is +2.3% above fair. My bar is +2.0%.",
@@ -2801,12 +3014,12 @@
       "fair_odds": 8.679,
       "edge": -0.0206,
       "stake": 2.09,
-      "status": "open",
+      "status": "lost",
       "closing_fair_odds": 11.755,
       "clv": -0.2769,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": -2.09,
+      "score": "Olympiacos 97 - 81 ASVEL Lyon Villeurbanne",
+      "settled_at": "2026-12-05T02:00:59Z",
       "thoughts": [
         "Wild one: ASVEL Lyon Villeurbanne at 8.50. The market gives it 12%.",
         "Statistically silly. Doing it anyway, for science.",
@@ -9831,214 +10044,9 @@
         "Real Madrid -6.5 at 2.00 is +2.59% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
         "Scout stake: 2.25 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "c9a675960fa0ad6070fe3e6b378809a0-quant-h2h-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-24T17:01:00Z",
-      "scout": true,
-      "league_key": "basketball_euroleague",
-      "league": "EuroLeague",
-      "sport": "Basketball",
-      "event_id": "c9a675960fa0ad6070fe3e6b378809a0",
-      "game": "Saski Baskonia vs Anadolu Efes",
-      "home": "Saski Baskonia",
-      "away": "Anadolu Efes",
-      "start": "2026-11-25T19:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Anadolu Efes",
-      "point": null,
-      "pick": "Anadolu Efes",
-      "book": "888sport",
-      "book_key": "sport888",
-      "odds": 1.8,
-      "eff_odds": 1.8,
-      "fair_odds": 1.789,
-      "edge": 0.0062,
-      "stake": 2.25,
-      "status": "lost",
-      "closing_fair_odds": 1.826,
-      "clv": -0.0144,
-      "profit": -2.25,
-      "score": "Saski Baskonia 86 - 81 Anadolu Efes",
-      "settled_at": "2026-11-26T01:15:32Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 1 bet like this (EuroLeague winner bets at favourites).",
-        "Anadolu Efes at 1.80 is +0.62% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "Scout stake: 2.25 (0.5% of my fund). The result feeds my learning."
-      ]
-    },
-    {
-      "id": "121900856124ad773bef8181c1d657f8-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "121900856124ad773bef8181c1d657f8",
-      "game": "Xavier Musketeers vs Texas A&M Aggies",
-      "home": "Xavier Musketeers",
-      "away": "Texas A&M Aggies",
-      "start": "2026-11-25T19:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Xavier Musketeers",
-      "point": null,
-      "pick": "Xavier Musketeers",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 2.61,
-      "eff_odds": 2.61,
-      "fair_odds": 2.535,
-      "edge": 0.0298,
-      "stake": 6.79,
-      "status": "won",
-      "closing_fair_odds": 2.469,
-      "clv": 0.0571,
-      "profit": 10.93,
-      "score": "Xavier Musketeers 88 - 83 Texas A&M Aggies",
-      "settled_at": "2026-11-26T02:01:03Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Xavier Musketeers at 39.5%. That makes the fair price 2.54.",
-        "BetOnline.ag pays 2.61. That is +3.0% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.8% of my fund. I play 0.6× Kelly, capped at 7%: 6.79 of my 409.84.",
-        "I read 1 article about Texas A&M Aggies lately (nothing that changes much): “Today's top games to watch, best bets, odds: Mavericks vs. Nuggets, Louisville vs. Texas Tech and more”",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "a1ee21718811e522957cf904fb3ec31f-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "basketball_euroleague",
-      "league": "EuroLeague",
-      "sport": "Basketball",
-      "event_id": "a1ee21718811e522957cf904fb3ec31f",
-      "game": "Olympiacos vs Hapoel Tel Aviv",
-      "home": "Olympiacos",
-      "away": "Hapoel Tel Aviv",
-      "start": "2026-11-25T19:15:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Hapoel Tel Aviv",
-      "point": null,
-      "pick": "Hapoel Tel Aviv",
-      "book": "Winamax (DE)",
-      "book_key": "winamax_de",
-      "odds": 3.25,
-      "eff_odds": 3.25,
-      "fair_odds": 3.07,
-      "edge": 0.0587,
-      "stake": 9.58,
-      "status": "lost",
-      "closing_fair_odds": 3.156,
-      "clv": 0.0298,
-      "profit": -9.58,
-      "score": "Olympiacos 104 - 79 Hapoel Tel Aviv",
-      "settled_at": "2026-11-26T01:15:32Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Hapoel Tel Aviv at 32.6%. That makes the fair price 3.07.",
-        "Winamax (DE) pays 3.25. That is +5.9% above fair. My bar is +2.0%.",
-        "My record on EuroLeague winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.6% of my fund. I play 0.6× Kelly, capped at 7%: 9.58 of my 409.84.",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "be3aefca8fa30c9f2569e0523c7c1b1e-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "be3aefca8fa30c9f2569e0523c7c1b1e",
-      "game": "Arizona St Sun Devils vs LSU Tigers",
-      "home": "Arizona St Sun Devils",
-      "away": "LSU Tigers",
-      "start": "2026-11-25T19:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Arizona St Sun Devils",
-      "point": null,
-      "pick": "Arizona St Sun Devils",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 2.7,
-      "eff_odds": 2.7,
-      "fair_odds": 2.645,
-      "edge": 0.0207,
-      "stake": 4.48,
-      "status": "lost",
-      "closing_fair_odds": 2.519,
-      "clv": 0.072,
-      "profit": -4.48,
-      "score": "Arizona St Sun Devils 92 - 94 LSU Tigers",
-      "settled_at": "2026-11-26T02:01:03Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Arizona St Sun Devils at 37.8%. That makes the fair price 2.65.",
-        "Unibet (NL) pays 2.70. That is +2.1% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.2% of my fund. I play 0.6× Kelly, capped at 7%: 4.48 of my 409.84.",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "40589eed5e6894d5b8598ee721b9d57b-quant-totals-scout",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T09:00:56Z",
-      "scout": true,
-      "league_key": "basketball_euroleague",
-      "league": "EuroLeague",
-      "sport": "Basketball",
-      "event_id": "40589eed5e6894d5b8598ee721b9d57b",
-      "game": "Dubai Basketball vs KK Partizan NIS",
-      "home": "Dubai Basketball",
-      "away": "KK Partizan NIS",
-      "start": "2026-11-25T16:00:00Z",
-      "market": "totals",
-      "market_name": "Total",
-      "name": "Under",
-      "point": 164.5,
-      "pick": "Under 164.5",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 1.93,
-      "eff_odds": 1.93,
-      "fair_odds": 1.911,
-      "edge": 0.01,
-      "stake": 1.98,
-      "status": "won",
-      "closing_fair_odds": null,
-      "clv": null,
-      "profit": 1.84,
-      "score": "Dubai Basketball 71 - 84 KK Partizan NIS",
-      "settled_at": "2026-11-25T19:00:58Z",
-      "thoughts": [
-        "🧭 Exploring. I've only made 0 bets like this (EuroLeague total bets at favourites).",
-        "Under 164.5 at 1.93 is +1.00% above fair: below my usual bar, but the only way to learn if this kind of bet works for me is to try it.",
-        "I read 5 articles about Dubai Basketball lately (good news for them): “2027 NBA Draft Big Board: Quentin Coleman's meteoric rise, Tyran Stokes stays at No. 1, returners boost stock”",
-        "Scout stake: 1.98 (0.5% of my fund). The result feeds my learning."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T22:00:59Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Idaho Vandals** (Winner) in N Colorado Bears vs Idaho Vandals (College basketball (US)) at 2.0 on Everygame, stake 23.91, edge +1.8%\n- The Quant: **Cal Poly Mustangs** (Winner) in CSU Northridge Matadors vs Cal Poly Mustangs (College basketball (US)) at 2.7 on Unibet (NL), stake 10.94, edge +1.4%"
-    },
-    {
-      "t": "2026-12-03T22:00:59Z",
-      "text": "🏀 Player props: placed 6 practice bets after checking 5 NBA games:\n- **Jalen Smith Over 2.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.55 on BetRivers, edge +4.2%, at Optibet take it at 2.50 or higher\n- **Matas Buzelis Under 1.5 ast** in Chicago Bulls vs Cleveland Cavaliers at 2.35 on BetMGM, edge +2.4%, at Optibet take it at 2.34 or higher\n- **Jalen Smith Under 14.5 pts** in Chicago Bulls vs Cleveland Cavaliers at 2.15 on Bovada, edge +3.2%, at Optibet take it at 2.12 or higher\n- **Deni Avdija Over 5.5 ast** in Portland Trail Blazers vs Utah Jazz at 2.1 on BetRivers, edge +2.6%, at Optibet take it at 2.09 or higher\n- **Toumani Camara Over 4.5 reb** in Portland Trail Blazers vs Utah Jazz at 1.93 on BetRivers, edge +3.2%, at Optibet take it at 1.91 or higher\n- **Sidy Cissoko Over 3.5 reb** in Portland Trail Blazers vs Utah Jazz at 1.97 on BetRivers, edge +2.4%, at Optibet take it at 1.96 or higher"
-    },
-    {
-      "t": "2026-12-04T00:00:58Z",
-      "text": "🎯 🧮 The Quant's challenge today: 🎯 Precision day. Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market."
-    },
     {
       "t": "2026-12-04T02:00:55Z",
       "text": "Results:\n- Lost -14.52: Vermont Catamounts (Winner) in Vermont Catamounts vs Princeton Tigers (Vermont Catamounts 73 - 78 Princeton Tigers)"
@@ -10146,6 +10154,18 @@
     {
       "t": "2026-12-05T00:01:01Z",
       "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Memphis Grizzlies** (Winner) in Portland Trail Blazers vs Memphis Grizzlies (NBA) at 2.75 on William Hill, stake 4.59, edge +0.5%"
+    },
+    {
+      "t": "2026-12-05T02:00:59Z",
+      "text": "💶 Bet now at Optibet (5 picks, open the app for stakes):\n- **Bowling Green Falcons** (Winner) in Bowling Green Falcons vs Western Michigan Broncos, take it at 2.02 or higher\n- **La Salle Explorers -1.5** (Spread) in Drexel Dragons vs La Salle Explorers, take it at 2.04 or higher\n- **Wisconsin Badgers** (Winner) in Marquette Golden Eagles vs Wisconsin Badgers, take it at 3.35 or higher\n- **South Alabama Jaguars -5.5** (Spread) in South Alabama Jaguars vs UTSA Roadrunners, take it at 2.02 or higher\n- **Dayton Flyers** (Winner) in Florida St Seminoles vs Dayton Flyers, take it at 5.30 or higher (🎲 wild)"
+    },
+    {
+      "t": "2026-12-05T02:00:59Z",
+      "text": "Placed 5 practice bets:\n- The Quant: **Bowling Green Falcons** (Winner) in Bowling Green Falcons vs Western Michigan Broncos (College basketball (US)) at 2.05 on Unibet (NL), stake 36.95, edge +2.5%\n- The Quant: **La Salle Explorers -1.5** (Spread) in Drexel Dragons vs La Salle Explorers (College basketball (US)) at 2.11 on GTbets, stake 50.26, edge +4.7%\n- The Quant: **Wisconsin Badgers** (Winner) in Marquette Golden Eagles vs Wisconsin Badgers (College basketball (US)) at 3.4 on Unibet (SE), stake 16.80, edge +2.6%\n- The Quant: **South Alabama Jaguars -5.5** (Spread) in South Alabama Jaguars vs UTSA Roadrunners (College basketball (US)) at 2.06 on Unibet (SE), stake 33.78, edge +3.0%\n- The Quant 🎲 wild: **Dayton Flyers** (Winner) in Florida St Seminoles vs Dayton Flyers (College basketball (US)) at 5.25 on GTbets, stake 2.30, edge +-0.9%"
+    },
+    {
+      "t": "2026-12-05T02:00:59Z",
+      "text": "Results:\n- Lost -2.09: ASVEL Lyon Villeurbanne (Winner) in Olympiacos vs ASVEL Lyon Villeurbanne (Olympiacos 97 - 81 ASVEL Lyon Villeurbanne)\n- Won +36.08: Brown Bears (Winner) in Bryant Bulldogs vs Brown Bears (Bryant Bulldogs 64 - 67 Brown Bears)"
     }
   ]
 }
