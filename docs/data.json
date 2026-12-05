@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:45:30Z",
+  "updated": "2026-12-05T00:01:01Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18145,
-  "last_scan": "2026-12-04@23",
+  "credits_left": 18138,
+  "last_scan": "2026-12-05@0",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,8 +301,8 @@
           "detail": "+3.3% vs the market, beat it on 69% of 118 bets"
         }
       ],
-      "bets": 322,
-      "open": 22,
+      "bets": 323,
+      "open": 23,
       "won": 121,
       "lost": 179,
       "staked": 2235.85,
@@ -1521,7 +1521,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 94,
+          "bets": 95,
           "profit": 33.9,
           "roi": 0.0841,
           "avg_clv": 0.0338,
@@ -1559,7 +1559,7 @@
         },
         {
           "name": "Winner",
-          "bets": 259,
+          "bets": 260,
           "profit": 377.78,
           "roi": 0.2309,
           "avg_clv": 0.0297,
@@ -1606,7 +1606,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 322,
+          "bets": 323,
           "profit": 418.16,
           "roi": 0.187,
           "avg_clv": 0.0267,
@@ -1615,7 +1615,7 @@
         }
       ],
       "gut": {
-        "bets": 47,
+        "bets": 48,
         "measured": 46,
         "avg_clv": 0.018,
         "beat": 0.5652,
@@ -1690,49 +1690,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-04T23:00:58Z",
-        "mood": "No edge tonight, partner. Protecting our money is part of the job.",
+        "t": "2026-12-05T00:01:01Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 8,
-        "placed": 0,
-        "wild_choice": "No wild bets today: today's challenge is about discipline.",
+        "looked": 5,
+        "placed": 1,
+        "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Portland Trail Blazers vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Memphis Grizzlies",
+            "odds": 2.75,
+            "book": "William Hill",
+            "edge": 0.0048,
+            "reason": "Only +0.48% edge. I need +1.0% before I move."
+          },
           {
             "game": "Norfolk St Spartans vs Florida A&M Rattlers",
             "league": "College basketball (US)",
             "pick": "Norfolk St Spartans",
             "odds": 1.34,
             "book": "BetOnline.ag",
-            "edge": -0.0225,
+            "edge": -0.0023,
             "reason": "Odds 1.34 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "Atlanta Hawks vs Philadelphia 76ers",
-            "league": "NBA",
-            "pick": "Atlanta Hawks",
-            "odds": 1.98,
-            "book": "MyBookie.ag",
-            "edge": -0.0252,
-            "reason": "I've learned to stay away from NBA winner at these odds."
-          },
-          {
-            "game": "Portland Trail Blazers vs Memphis Grizzlies",
-            "league": "NBA",
-            "pick": "Portland Trail Blazers",
-            "odds": 1.53,
-            "book": "Betfair",
-            "edge": -0.0261,
-            "reason": "Odds 1.53 are outside my game (1.6–4.5)."
           },
           {
             "game": "Norfolk St Spartans vs Florida A&M Rattlers",
             "league": "College basketball (US)",
             "pick": "Over 137.5",
             "odds": 1.92,
-            "book": "GTbets",
-            "edge": -0.0274,
+            "book": "Unibet (NL)",
+            "edge": -0.0098,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Portland Trail Blazers vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Under 224.5",
+            "odds": 1.92,
+            "book": "GTbets",
+            "edge": -0.0375,
+            "reason": "I've learned to stay away from NBA total at these odds."
           }
         ]
       },
@@ -1761,18 +1761,28 @@
       },
       "challenge": {
         "today": {
-          "day": "2026-12-04",
-          "id": "precision",
-          "emoji": "🎯",
-          "title": "Precision day",
-          "text": "Only bets with an edge 1% above my usual bar, and at least 2 of them must beat the market.",
-          "status": "done",
+          "day": "2026-12-05",
+          "id": "new_ground",
+          "emoji": "🗺️",
+          "title": "New ground",
+          "text": "Make a bet in the bet type I use least: spread.",
+          "status": "active",
           "market": "spreads",
-          "target": 201,
-          "league": null,
-          "detail": "7 bets beat the market."
+          "target": 217,
+          "league": null
         },
         "recent": [
+          {
+            "day": "2026-12-05",
+            "id": "new_ground",
+            "emoji": "🗺️",
+            "title": "New ground",
+            "text": "Make a bet in the bet type I use least: spread.",
+            "status": "active",
+            "market": "spreads",
+            "target": 217,
+            "league": null
+          },
           {
             "day": "2026-12-04",
             "id": "precision",
@@ -1856,18 +1866,6 @@
             "target": 94,
             "league": null,
             "detail": "1 bet beat the market."
-          },
-          {
-            "day": "2026-11-27",
-            "id": "sharp_eye",
-            "emoji": "🦅",
-            "title": "Sharp eye",
-            "text": "Find a +3% edge that holds up against the market.",
-            "status": "done",
-            "market": "spreads",
-            "target": 89,
-            "league": null,
-            "detail": "1 bet beat the market."
           }
         ],
         "done": 17,
@@ -1889,9 +1887,9 @@
           "effect": "Picks its spots carefully (it sets its own edge bar).",
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
-          "on": 0.0324,
-          "off": 0.0259,
-          "bets": 24
+          "on": 0.0326,
+          "off": 0.0255,
+          "bets": 33
         },
         {
           "id": "study",
@@ -1953,7 +1951,7 @@
       },
       "mind": {
         "iq": 166,
-        "iq_week": 16,
+        "iq_week": 10,
         "iq_history": [
           {
             "d": "2026-11-04",
@@ -2078,12 +2076,16 @@
           {
             "d": "2026-12-04",
             "iq": 166
+          },
+          {
+            "d": "2026-12-05",
+            "iq": 166
           }
         ],
         "facts": [
           {
             "conf": "solid",
-            "n": 8366,
+            "n": 8376,
             "z": 0,
             "text": "Unibet (SE) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2159,6 +2161,47 @@
     }
   },
   "bets": [
+    {
+      "id": "c831f17ecf92e2899770e70dd077daad-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T00:01:01Z",
+      "gut": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "c831f17ecf92e2899770e70dd077daad",
+      "game": "Portland Trail Blazers vs Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "start": "2026-12-06T03:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Memphis Grizzlies",
+      "point": null,
+      "pick": "Memphis Grizzlies",
+      "book": "William Hill",
+      "book_key": "williamhill",
+      "odds": 2.75,
+      "eff_odds": 2.75,
+      "fair_odds": 2.737,
+      "edge": 0.0048,
+      "stake": 4.59,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "I read that Portland Trail Blazers have trouble: “NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries”. The price on Memphis Grizzlies may not have caught up yet.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 4 articles about Portland Trail Blazers lately (bad news for them): “NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries”",
+        "I read 5 articles about Memphis Grizzlies lately (nothing that changes much): “NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries”",
+        "A hunch gets a small stake: 4.59 (0.5% of my fund). My gut is trusted 67% right now, and every hunch is graded against the market."
+      ],
+      "stake_frac": 0.005,
+      "min_odds_real": 2.76
+    },
     {
       "id": "660e53501179ad96e6e960f9b259529e-quant-player_assists-Neemias Queta-1.5",
       "strategy": "quant",
@@ -9981,59 +10024,9 @@
         "I read 5 articles about Dubai Basketball lately (good news for them): “2027 NBA Draft Big Board: Quentin Coleman's meteoric rise, Tyran Stokes stays at No. 1, returners boost stock”",
         "Scout stake: 1.98 (0.5% of my fund). The result feeds my learning."
       ]
-    },
-    {
-      "id": "62f11de81607e09d5edea5c4e1b26feb-quant-h2h-wild",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T01:00:51Z",
-      "wild": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "62f11de81607e09d5edea5c4e1b26feb",
-      "game": "Kansas St Wildcats vs Gonzaga Bulldogs",
-      "home": "Kansas St Wildcats",
-      "away": "Gonzaga Bulldogs",
-      "start": "2026-11-25T05:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Kansas St Wildcats",
-      "point": null,
-      "pick": "Kansas St Wildcats",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 10.1,
-      "eff_odds": 10.1,
-      "fair_odds": 10.215,
-      "edge": -0.0113,
-      "stake": 1.13,
-      "status": "lost",
-      "closing_fair_odds": 10.481,
-      "clv": -0.0364,
-      "profit": -1.13,
-      "score": "Kansas St Wildcats 61 - 101 Gonzaga Bulldogs",
-      "settled_at": "2026-11-25T13:45:31Z",
-      "thoughts": [
-        "Wild one: Kansas St Wildcats at 10.10. The market gives it 10%.",
-        "Feeling sharp after beating the market 3 times in a row.",
-        "Statistically silly. Doing it anyway, for science.",
-        "My choice, tiny stake: 1.13 (0.25% of my fund). Kept out of my serious record."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-03T21:01:05Z",
-      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Vermont Catamounts** (Winner) in Vermont Catamounts vs Princeton Tigers, take it at 2.29 or higher\n- **Idaho State Bengals** (Winner) in Southern Utah Thunderbirds vs Idaho State Bengals, take it at 2.36 or higher"
-    },
-    {
-      "t": "2026-12-03T21:01:05Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Vermont Catamounts** (Winner) in Vermont Catamounts vs Princeton Tigers (College basketball (US)) at 2.3 on Unibet (NL), stake 14.52, edge +1.4%\n- The Quant: **Idaho State Bengals** (Winner) in Southern Utah Thunderbirds vs Idaho State Bengals (College basketball (US)) at 2.4 on Unibet (NL), stake 24.38, edge +2.6%"
-    },
-    {
-      "t": "2026-12-03T22:00:59Z",
-      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Idaho Vandals** (Winner) in N Colorado Bears vs Idaho Vandals, take it at 1.98 or higher\n- **Cal Poly Mustangs** (Winner) in CSU Northridge Matadors vs Cal Poly Mustangs, take it at 2.69 or higher"
-    },
     {
       "t": "2026-12-03T22:00:59Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Idaho Vandals** (Winner) in N Colorado Bears vs Idaho Vandals (College basketball (US)) at 2.0 on Everygame, stake 23.91, edge +1.8%\n- The Quant: **Cal Poly Mustangs** (Winner) in CSU Northridge Matadors vs Cal Poly Mustangs (College basketball (US)) at 2.7 on Unibet (NL), stake 10.94, edge +1.4%"
@@ -10141,6 +10134,18 @@
     {
       "t": "2026-12-04T23:45:30Z",
       "text": "✅ 🧮 The Quant completed 🎯 Precision day: 7 bets beat the market."
+    },
+    {
+      "t": "2026-12-05T00:01:01Z",
+      "text": "🎯 🧮 The Quant's challenge today: 🗺️ New ground. Make a bet in the bet type I use least: spread."
+    },
+    {
+      "t": "2026-12-05T00:01:01Z",
+      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Memphis Grizzlies** (Winner) in Portland Trail Blazers vs Memphis Grizzlies, take it at 2.76 or higher (💭 gut)"
+    },
+    {
+      "t": "2026-12-05T00:01:01Z",
+      "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Memphis Grizzlies** (Winner) in Portland Trail Blazers vs Memphis Grizzlies (NBA) at 2.75 on William Hill, stake 4.59, edge +0.5%"
     }
   ]
 }
