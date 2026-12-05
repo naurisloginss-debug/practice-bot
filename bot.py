@@ -1896,7 +1896,8 @@ def scan(api, bets, state, now, notes):
         b["min_odds_real"] = round(b["fair_odds"] * (1 + need), 2)
         # Real money only gets picks whose edge is big enough to survive the Latvian bookmakers' bigger cut.
         b["real_pick"] = bool(not b.get("wild") and not b.get("gut") and not b.get("prop")
-                              and b["edge"] >= CONFIG.get("real_money", {}).get("min_edge_real", 0.06))
+                              and b["edge"] >= CONFIG.get("real_money", {}).get("min_edge_real_by_league", {}).get(
+                                  b.get("league_key", ""), CONFIG.get("real_money", {}).get("min_edge_real", 0.06)))
     for b in placed:  # what the character read about these teams goes into its reasoning
         extra = news_thought(news, b, now)
         if extra:

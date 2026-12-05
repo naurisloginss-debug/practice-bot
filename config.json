@@ -357,7 +357,7 @@
     "strategy": "quant",
     "status": "active",
     "min_edge_real": 0.06,
-    "filter_note": "Since 2026-12-06 the real list only shows picks with an edge of 6% or more (Latvian bookmakers pay 3-8% less than the best international prices). Review after two weeks of Optibet odds.",
+    "filter_note": "Since 2026-12-06: NBA and EuroLeague picks go to the real list from a 4% edge (Latvian bookmakers compete hard on these, so their prices sit closer to the market); US college picks need 7%. Review after two weeks of Optibet odds.",
     "manual_bets": [
       {
         "id": "dee3d903611f0595e906ec5a4e04ac29-quant-spreads",
@@ -455,7 +455,12 @@
         "seen": 1.91,
         "t": "2026-12-05T20:30:00Z"
       }
-    ]
+    ],
+    "min_edge_real_by_league": {
+      "basketball_nba": 0.04,
+      "basketball_euroleague": 0.04,
+      "basketball_ncaab": 0.07
+    }
   },
   "props": {
     "sport": "basketball_nba",
@@ -509,6 +514,12 @@
       "from": "Nauris",
       "text": "I'm set. 400 € is in. Guide me through the bets.",
       "reply": "Welcome to the real thing, partner. One bet at a time, only at the right price. If Optibet's odds are below my minimum, we skip it. No regrets."
+    },
+    {
+      "date": "2026-12-05",
+      "from": "Nauris",
+      "text": "In Latvia we can only bet at licensed bookmakers, and they pay less on small US college games. Focus our real picks on NBA and EuroLeague.",
+      "reply": "Understood, partner. NBA and EuroLeague first: that's where Optibet's prices are closest to the market. College picks only when the edge is big. I'll keep practising everywhere so I don't lose my sharpness."
     }
   ]
 }
