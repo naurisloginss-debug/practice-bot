@@ -1692,7 +1692,9 @@ def settle_props(bets, now, notes):
         game_date = (parse(b["start"]) - timedelta(hours=6)).date().isoformat()  # US date of the game
         try:
             stats = box_score(game_date, b["home"], b["away"], cache)
-        except Exception:
+            print(f"props settle: {b['game']} {game_date} -> {'no box score' if stats is None else str(len(stats)) + ' players'}")
+        except Exception as ex:
+            print(f"props settle: {b['game']} {game_date} -> error {ex!r}")
             stats = None
         if stats is None:
             if parse(b["start"]) + timedelta(days=3) <= now:
