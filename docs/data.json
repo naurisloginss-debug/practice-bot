@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:45:31Z",
+  "updated": "2026-12-05T13:00:58Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -252,8 +252,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18045,
-  "last_scan": "2026-12-05@12",
+  "credits_left": 18037,
+  "last_scan": "2026-12-05@13",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -323,8 +323,8 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 342,
-      "open": 32,
+      "bets": 344,
+      "open": 34,
       "won": 124,
       "lost": 186,
       "staked": 2498.17,
@@ -1592,7 +1592,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 224,
+          "bets": 226,
           "profit": 396.36,
           "roi": 0.2118,
           "avg_clv": 0.0259,
@@ -1621,7 +1621,7 @@
         },
         {
           "name": "Winner",
-          "bets": 276,
+          "bets": 278,
           "profit": 333.19,
           "roi": 0.1755,
           "avg_clv": 0.0297,
@@ -1668,7 +1668,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 342,
+          "bets": 344,
           "profit": 373.57,
           "roi": 0.1495,
           "avg_clv": 0.0268,
@@ -1752,11 +1752,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T12:00:56Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-05T13:00:58Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
-        "placed": 0,
+        "placed": 2,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
@@ -1770,13 +1770,22 @@
             "reason": "Only +0.63% edge. I need +1.0% before I move."
           },
           {
-            "game": "UC Irvine Anteaters vs UC San Diego Tritons",
+            "game": "Oklahoma Sooners vs Arizona St Sun Devils",
             "league": "College basketball (US)",
-            "pick": "Under 153",
-            "odds": 1.95,
-            "book": "BetOnline.ag",
-            "edge": 0.0056,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+            "pick": "Oklahoma Sooners",
+            "odds": 2.12,
+            "book": "Unibet (NL)",
+            "edge": 0.0051,
+            "reason": "Only +0.51% edge. I need +1.0% before I move."
+          },
+          {
+            "game": "CSU Bakersfield Roadrunners vs CSU Northridge Matadors",
+            "league": "College basketball (US)",
+            "pick": "CSU Northridge Matadors -1.5",
+            "odds": 2.01,
+            "book": "GTbets",
+            "edge": 0.005,
+            "reason": "Only +0.50% edge. I need +1.0% before I move."
           },
           {
             "game": "UNC Greensboro Spartans vs Furman Paladins",
@@ -1786,15 +1795,6 @@
             "book": "BetOnline.ag",
             "edge": 0.0026,
             "reason": "Odds 1.33 are outside my game (1.6–4.5)."
-          },
-          {
-            "game": "UC Irvine Anteaters vs UC San Diego Tritons",
-            "league": "College basketball (US)",
-            "pick": "UC San Diego Tritons",
-            "odds": 3.8,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0016,
-            "reason": "Only +0.16% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -2149,7 +2149,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 12554,
+            "n": 12792,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2468,6 +2468,47 @@
       ],
       "stake_frac": 0.00845,
       "min_odds_real": 4.18
+    },
+    {
+      "id": "d8168638a3dd403a92a72adea7937daf-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T13:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "d8168638a3dd403a92a72adea7937daf",
+      "game": "Wichita St Shockers vs Boise State Broncos",
+      "home": "Wichita St Shockers",
+      "away": "Boise State Broncos",
+      "start": "2026-12-06T00:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Boise State Broncos",
+      "point": null,
+      "pick": "Boise State Broncos",
+      "book": "Everygame",
+      "book_key": "everygame",
+      "odds": 3.0,
+      "eff_odds": 3.0,
+      "fair_odds": 2.945,
+      "edge": 0.0186,
+      "stake": 13.73,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Boise State Broncos at 34.0%. That makes the fair price 2.94.",
+        "Everygame pays 3.00. That is +1.9% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.9% of my fund. I play 1× Kelly, capped at 15%: 13.73 of my 873.57.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.01572,
+      "min_odds_real": 2.97
     },
     {
       "id": "047ce440565d407b8777b2963f747eeb-quant-h2h",
@@ -3083,6 +3124,48 @@
       ],
       "stake_frac": 0.0025,
       "min_odds_real": 5.47
+    },
+    {
+      "id": "a72636545ee57f9eb3fe16f491364d80-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T13:00:58Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "a72636545ee57f9eb3fe16f491364d80",
+      "game": "Rhode Island Rams vs Providence Friars",
+      "home": "Rhode Island Rams",
+      "away": "Providence Friars",
+      "start": "2026-12-05T17:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Rhode Island Rams",
+      "point": null,
+      "pick": "Rhode Island Rams",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 3.1,
+      "eff_odds": 3.1,
+      "fair_odds": 3.049,
+      "edge": 0.0167,
+      "stake": 11.77,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Rhode Island Rams at 32.8%. That makes the fair price 3.05.",
+        "Unibet (NL) pays 3.10. That is +1.7% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 0.8% of my fund. I play 1× Kelly, capped at 15%: 11.77 of my 873.57.",
+        "I read 2 articles about Rhode Island Rams lately (nothing that changes much): “Drake Powell, Joshua Jefferson contribute as Long Island get Revenge vs Capital City”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.01347,
+      "min_odds_real": 3.08
     },
     {
       "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630-quant-h2h",
@@ -10058,90 +10141,9 @@
         "Full Kelly says 2.8% of my fund. I play 0.6× Kelly, capped at 7%: 10.25 of my 412.48.",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "a0efacdfc613932ff56223ca6412613e-quant-h2h-gut",
-      "strategy": "quant",
-      "placed_at": "2026-11-26T13:00:59Z",
-      "gut": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "a0efacdfc613932ff56223ca6412613e",
-      "game": "UCF Knights vs Boston College Eagles",
-      "home": "UCF Knights",
-      "away": "Boston College Eagles",
-      "start": "2026-11-26T18:30:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Boston College Eagles",
-      "point": null,
-      "pick": "Boston College Eagles",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 2.15,
-      "eff_odds": 2.15,
-      "fair_odds": 2.115,
-      "edge": 0.0167,
-      "stake": 2.05,
-      "status": "won",
-      "closing_fair_odds": 2.236,
-      "clv": -0.0383,
-      "profit": 2.36,
-      "score": "UCF Knights 73 - 75 Boston College Eagles",
-      "settled_at": "2026-11-27T03:01:00Z",
-      "thoughts": [
-        "Only +1.67% edge, just under my +2.0% bar. Can't prove it, but I like it.",
-        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
-        "I read 3 articles about Boston College Eagles lately (nothing that changes much): “Boston Celtics Daily Links 11/25/26”",
-        "A hunch gets a small stake: 2.05 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
-      ]
-    },
-    {
-      "id": "fce1d0e39b7353f5d69bc77cf21ee9d1-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-26T09:00:59Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "fce1d0e39b7353f5d69bc77cf21ee9d1",
-      "game": "San Diego St Aztecs vs Maryland Terrapins",
-      "home": "San Diego St Aztecs",
-      "away": "Maryland Terrapins",
-      "start": "2026-11-26T18:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "San Diego St Aztecs",
-      "point": null,
-      "pick": "San Diego St Aztecs",
-      "book": "LeoVegas (SE)",
-      "book_key": "leovegas_se",
-      "odds": 2.65,
-      "eff_odds": 2.65,
-      "fair_odds": 2.551,
-      "edge": 0.039,
-      "stake": 8.69,
-      "status": "won",
-      "closing_fair_odds": 2.615,
-      "clv": 0.0132,
-      "profit": 14.34,
-      "score": "San Diego St Aztecs 75 - 71 Maryland Terrapins",
-      "settled_at": "2026-11-27T03:01:00Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates San Diego St Aztecs at 39.2%. That makes the fair price 2.55.",
-        "LeoVegas (SE) pays 2.65. That is +3.9% above fair. My bar is +2.0%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 2.4% of my fund. I play 0.6× Kelly, capped at 7%: 8.69 of my 410.50.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T19:01:00Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **Manhattan Jaspers** (Winner) in Fairfield Stags vs Manhattan Jaspers (College basketball (US)) at 4.2 on BetAnything, stake 11.54, edge +2.4%"
-    },
     {
       "t": "2026-12-04T22:00:54Z",
       "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Rider Broncs** (Winner) in Canisius Golden Griffins vs Rider Broncs, take it at 2.30 or higher"
@@ -10257,6 +10259,10 @@
     {
       "t": "2026-12-05T11:00:57Z",
       "text": "Placed 1 practice bet:\n- The Quant 🎲 wild: **Northwestern Wildcats** (Winner) in BYU Cougars vs Northwestern Wildcats (College basketball (US)) at 9.36 on BetOnline.ag, stake 2.18, edge +0.8%"
+    },
+    {
+      "t": "2026-12-05T13:00:58Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Rhode Island Rams** (Winner) in Rhode Island Rams vs Providence Friars (College basketball (US)) at 3.1 on Unibet (NL), stake 11.77, edge +1.7%\n- The Quant: **Boise State Broncos** (Winner) in Wichita St Shockers vs Boise State Broncos (College basketball (US)) at 3.0 on Everygame, stake 13.73, edge +1.9%"
     }
   ]
 }
