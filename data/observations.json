@@ -29454,22 +29454,6 @@
       75.0
     ]
   },
-  "3979d7feb3ee7512ba551f1bbe534c9d": {
-    "league": "soccer_argentina_primera_division",
-    "start": "2026-11-28T15:00:00Z",
-    "home": "Boca Juniors",
-    "away": "Gimnasia La Plata",
-    "h2h": {
-      "home": 0.6344,
-      "away": 0.142,
-      "draw": 0.2236
-    },
-    "tot": {
-      "point": 2.5,
-      "over": 0.4895
-    },
-    "result": null
-  },
   "d8be32bfd4622f27dc8b0430979d8593": {
     "league": "soccer_argentina_primera_division",
     "start": "2026-11-29T23:30:00Z",
@@ -35387,7 +35371,10 @@
       "point": 2.75,
       "over": 0.5104
     },
-    "result": null
+    "result": [
+      3.0,
+      2.0
+    ]
   },
   "dd678b08adbb539074969adeef43df79": {
     "league": "soccer_germany_bundesliga2",
@@ -35403,7 +35390,10 @@
       "point": 3.0,
       "over": 0.5065
     },
-    "result": null
+    "result": [
+      1.0,
+      3.0
+    ]
   },
   "16d332f63d847ac022b810359622dd2d": {
     "league": "soccer_germany_bundesliga2",
@@ -35419,7 +35409,10 @@
       "point": 3.0,
       "over": 0.4714
     },
-    "result": null
+    "result": [
+      0.0,
+      1.0
+    ]
   },
   "6b06c9cbaa874f2f831fcc7e63a0443c": {
     "league": "soccer_france_ligue_two",
@@ -40527,6 +40520,429 @@
     "tot": {
       "point": 152.0,
       "over": 0.5
+    },
+    "result": null
+  },
+  "fe8c88ca0257cd8a55ec8187fdf1f79c": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T18:00:00Z",
+    "home": "Stonehill Skyhawks",
+    "away": "Holy Cross Crusaders",
+    "h2h": {
+      "away": 0.2456,
+      "home": 0.7544
+    },
+    "tot": {
+      "point": 142.0,
+      "over": 0.4895
+    },
+    "result": null
+  },
+  "8f82484f2d1c3a7ddd5e0412b9244b1e": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T18:00:00Z",
+    "home": "Maine Black Bears",
+    "away": "Stony Brook Seawolves",
+    "h2h": {
+      "home": 0.3089,
+      "away": 0.6911
+    },
+    "tot": {
+      "point": 135.5,
+      "over": 0.5053
+    },
+    "result": null
+  },
+  "5b4e646b8f9eef60a54f369e7fca3bc3": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Bellarmine Knights",
+    "away": "Eastern Illinois Panthers",
+    "h2h": {
+      "home": 0.8258,
+      "away": 0.1742
+    },
+    "tot": {
+      "point": 133.0,
+      "over": 0.4934
+    },
+    "result": null
+  },
+  "ab11f64272cb9d5a8ce34679c97d1437": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Bucknell Bison",
+    "away": "St. Thomas (MN) Tommies",
+    "h2h": {
+      "home": 0.2122,
+      "away": 0.7878
+    },
+    "tot": {
+      "point": 146.0,
+      "over": 0.4947
+    },
+    "result": null
+  },
+  "bec2967b08eb7beb0c299672d5f0688b": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Campbell Fighting Camels",
+    "away": "Norfolk St Spartans",
+    "h2h": {
+      "home": 0.8499,
+      "away": 0.1501
+    },
+    "tot": {
+      "point": 143.0,
+      "over": 0.5079
+    },
+    "result": null
+  },
+  "f884475eeded731f66cb182bc7650b9c": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Chicago St Cougars",
+    "away": "Illinois St Redbirds",
+    "h2h": {
+      "home": 0.1058,
+      "away": 0.8942
+    },
+    "tot": {
+      "point": 139.0,
+      "over": 0.5079
+    },
+    "result": null
+  },
+  "a23ba8c8aa8cda399eff9360ac7c3687": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Colgate Raiders",
+    "away": "Cornell Big Red",
+    "h2h": {
+      "home": 0.6435,
+      "away": 0.3565
+    },
+    "tot": {
+      "point": 156.5,
+      "over": 0.4895
+    },
+    "result": null
+  },
+  "922f2373793fb578917166ba213f4291": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "East Carolina Pirates",
+    "away": "Radford Highlanders",
+    "h2h": {
+      "home": 0.5848,
+      "away": 0.4152
+    },
+    "tot": {
+      "point": 144.5,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "9ed87d7095a34d7e56502acf498e7584": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "GW Revolutionaries",
+    "away": "LIU Sharks",
+    "h2h": null,
+    "tot": {
+      "point": 149.5,
+      "over": 0.5066
+    },
+    "result": null
+  },
+  "00e0f6c67559be80f40a1cffc89bddfe": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "SE Louisiana Lions",
+    "away": "Incarnate Word Cardinals",
+    "h2h": {
+      "away": 0.2969,
+      "home": 0.7031
+    },
+    "tot": {
+      "point": 139.5,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "2f209995ee97215bf5a6cda465b115f6": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Lehigh Mountain Hawks",
+    "away": "Monmouth Hawks",
+    "h2h": {
+      "home": 0.5234,
+      "away": 0.4766
+    },
+    "tot": {
+      "point": 142.0,
+      "over": 0.5053
+    },
+    "result": null
+  },
+  "d2ed28e20d3ccf84d3de96abd181b501": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Maryland-Eastern Shore Hawks",
+    "away": "North Carolina A&T Aggies",
+    "h2h": {
+      "home": 0.3089,
+      "away": 0.6911
+    },
+    "tot": {
+      "point": 132.5,
+      "over": 0.5026
+    },
+    "result": null
+  },
+  "16e22b573830e7fc00092e840ceec46c": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Morgan St Bears",
+    "away": "Mercyhurst Lakers",
+    "h2h": {
+      "away": 0.574,
+      "home": 0.426
+    },
+    "tot": {
+      "point": 140.5,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "6c2257ee73b58ab90dfba8da0ee07dc2": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "Morehead St Eagles",
+    "away": "Presbyterian Blue Hose",
+    "h2h": {
+      "home": 0.3741,
+      "away": 0.6259
+    },
+    "tot": {
+      "point": 145.0,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "d2defa38d70d7725fd449be9988c922e": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:00:00Z",
+    "home": "North Carolina Central Eagles",
+    "away": "South Carolina Upstate Spartans",
+    "h2h": {
+      "home": 0.5641,
+      "away": 0.4359
+    },
+    "tot": {
+      "point": 142.0,
+      "over": 0.5066
+    },
+    "result": null
+  },
+  "44044a646b6c0828c4b2d80598f97f0e": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T19:30:00Z",
+    "home": "Fresno St Bulldogs",
+    "away": "Southern Jaguars",
+    "h2h": {
+      "home": 0.8648,
+      "away": 0.1352
+    },
+    "tot": {
+      "point": 154.0,
+      "over": 0.4974
+    },
+    "result": null
+  },
+  "721332f422224b30c84505e76178c549": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T20:00:00Z",
+    "home": "Coastal Carolina Chanticleers",
+    "away": "Winthrop Eagles",
+    "h2h": {
+      "home": 0.6293,
+      "away": 0.3707
+    },
+    "tot": {
+      "point": 157.5,
+      "over": 0.4921
+    },
+    "result": null
+  },
+  "934b96d83f4683aa50d1110d9b00367e": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T20:00:00Z",
+    "home": "Jacksonville Dolphins",
+    "away": "Florida Int'l Golden Panthers",
+    "h2h": {
+      "away": 0.6114,
+      "home": 0.3886
+    },
+    "tot": {
+      "point": 159.5,
+      "over": 0.4816
+    },
+    "result": null
+  },
+  "e368a501444a8a2d0ab5f7af02a532af": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T21:00:00Z",
+    "home": "Nicholls St Colonels",
+    "away": "Texas A&M-CC Islanders",
+    "h2h": {
+      "home": 0.4701,
+      "away": 0.5299
+    },
+    "tot": {
+      "point": 138.5,
+      "over": 0.5053
+    },
+    "result": null
+  },
+  "98a99550a21cc9765f3456b7b9c0172f": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T21:30:00Z",
+    "home": "Boston Univ. Terriers",
+    "away": "New Hampshire Wildcats",
+    "h2h": {
+      "home": 0.7837,
+      "away": 0.2163
+    },
+    "tot": {
+      "point": 137.0,
+      "over": 0.5053
+    },
+    "result": null
+  },
+  "331a62a24fb753fea45d9300976d027f": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T22:00:00Z",
+    "home": "Miami Hurricanes",
+    "away": "Stetson Hatters",
+    "h2h": null,
+    "tot": {
+      "point": 153.0,
+      "over": 0.4934
+    },
+    "result": null
+  },
+  "934f8b7ae6495d2479676502925c362b": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T23:00:00Z",
+    "home": "Florida A&M Rattlers",
+    "away": "Tennessee St Tigers",
+    "h2h": null,
+    "tot": {
+      "point": 151.0,
+      "over": 0.4868
+    },
+    "result": null
+  },
+  "87a43e2794fa6bac22ee0bb42ca9694c": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-05T23:00:00Z",
+    "home": "New Orleans Privateers",
+    "away": "UT Rio Grande Valley Vaqueros",
+    "h2h": {
+      "home": 0.401,
+      "away": 0.599
+    },
+    "tot": {
+      "point": 148.5,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "c9934183056108a3cb87fccf6ffcf8ca": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T00:00:00Z",
+    "home": "Albany Great Danes",
+    "away": "Army Knights",
+    "h2h": {
+      "home": 0.5812,
+      "away": 0.4188
+    },
+    "tot": {
+      "point": 140.0,
+      "over": 0.5053
+    },
+    "result": null
+  },
+  "642621e985622dd4f02ef507ccfc34d3": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T00:00:00Z",
+    "home": "Marshall Thundering Herd",
+    "away": "Bethune-Cookman Wildcats",
+    "h2h": {
+      "away": 0.2909,
+      "home": 0.7091
+    },
+    "tot": {
+      "point": 153.0,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "0b37f5c72f01ea93f3ad47c7354515c8": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T00:00:00Z",
+    "home": "Boston College Eagles",
+    "away": "UMass Lowell River Hawks",
+    "h2h": null,
+    "tot": {
+      "point": 136.0,
+      "over": 0.5
+    },
+    "result": null
+  },
+  "5afccd4f8edce7c495ceb57ee0c9bba5": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T00:00:00Z",
+    "home": "Lamar Cardinals",
+    "away": "Northwestern St Demons",
+    "h2h": {
+      "home": 0.8883,
+      "away": 0.1117
+    },
+    "tot": {
+      "point": 152.0,
+      "over": 0.5026
+    },
+    "result": null
+  },
+  "10ec3ef433439f8fab1ccacb5123cc34": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T01:00:00Z",
+    "home": "Stephen F. Austin Lumberjacks",
+    "away": "East Texas A&M Lions",
+    "h2h": {
+      "away": 0.1394,
+      "home": 0.8606
+    },
+    "tot": {
+      "point": 141.5,
+      "over": 0.5197
+    },
+    "result": null
+  },
+  "a5eb64327d16ec16ee9440a0bac80ab9": {
+    "league": "basketball_ncaab",
+    "start": "2026-12-06T01:30:00Z",
+    "home": "Howard Bison",
+    "away": "Hampton Pirates",
+    "h2h": {
+      "away": 0.28,
+      "home": 0.72
+    },
+    "tot": {
+      "point": 135.0,
+      "over": 0.5197
     },
     "result": null
   }
