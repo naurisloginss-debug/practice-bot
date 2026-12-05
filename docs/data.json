@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T08:45:30Z",
+  "updated": "2026-12-05T09:00:54Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -230,8 +230,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 18075,
-  "last_scan": "2026-12-05@8",
+  "credits_left": 18069,
+  "last_scan": "2026-12-05@9",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -301,14 +301,14 @@
           "detail": "+3.3% vs the market, beat it on 70% of 119 bets"
         }
       ],
-      "bets": 337,
-      "open": 28,
+      "bets": 339,
+      "open": 30,
       "won": 124,
       "lost": 185,
       "staked": 2473.45,
       "profit": 398.29,
       "roi": 0.161,
-      "avg_edge": 0.0267,
+      "avg_edge": 0.0265,
       "avg_clv": 0.0268,
       "beat_close": 0.6376,
       "clv_count": 287,
@@ -1566,7 +1566,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 219,
+          "bets": 221,
           "profit": 396.36,
           "roi": 0.2118,
           "avg_clv": 0.0259,
@@ -1595,7 +1595,7 @@
         },
         {
           "name": "Winner",
-          "bets": 271,
+          "bets": 273,
           "profit": 357.91,
           "roi": 0.191,
           "avg_clv": 0.0297,
@@ -1642,7 +1642,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 337,
+          "bets": 339,
           "profit": 398.29,
           "roi": 0.161,
           "avg_clv": 0.0268,
@@ -1651,7 +1651,7 @@
         }
       ],
       "gut": {
-        "bets": 49,
+        "bets": 50,
         "measured": 46,
         "avg_clv": 0.018,
         "beat": 0.5652,
@@ -1662,7 +1662,7 @@
         "profit": 8.95
       },
       "wild": {
-        "bets": 29,
+        "bets": 30,
         "won": 5,
         "lost": 23,
         "profit": 4.7,
@@ -1726,23 +1726,14 @@
         ]
       },
       "diary": {
-        "t": "2026-12-05T08:00:57Z",
+        "t": "2026-12-05T09:00:54Z",
         "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 81,
-        "placed": 1,
-        "wild_choice": "Saw North Dakota Fighting Hawks at 7.13. Tempting, but I passed. Feeling sharp after beating the market 7 times in a row.",
+        "placed": 2,
+        "wild_choice": "Feeling sharp after beating the market 7 times in a row. Took a shot: North Dakota Fighting Hawks at 7.13.",
         "scouts": 0,
         "passed": [
-          {
-            "game": "Ball State Cardinals vs Eastern Michigan Eagles",
-            "league": "College basketball (US)",
-            "pick": "Under 128",
-            "odds": 1.96,
-            "book": "GTbets",
-            "edge": 0.0108,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
           {
             "game": "BYU Cougars vs Northwestern Wildcats",
             "league": "College basketball (US)",
@@ -1769,6 +1760,15 @@
             "book": "BetOnline.ag",
             "edge": 0.0056,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Detroit Pistons vs Boston Celtics",
+            "league": "NBA",
+            "pick": "Boston Celtics",
+            "odds": 1.58,
+            "book": "MyBookie.ag",
+            "edge": 0.0055,
+            "reason": "Odds 1.58 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -2123,7 +2123,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 11610,
+            "n": 11838,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2446,6 +2446,47 @@
       "min_odds_real": 2.36
     },
     {
+      "id": "b610bf6715667708789dce59204b3ed2-quant-h2h-wild",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T09:00:54Z",
+      "wild": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "b610bf6715667708789dce59204b3ed2",
+      "game": "UTEP Miners vs North Dakota Fighting Hawks",
+      "home": "UTEP Miners",
+      "away": "North Dakota Fighting Hawks",
+      "start": "2026-12-05T21:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "North Dakota Fighting Hawks",
+      "point": null,
+      "pick": "North Dakota Fighting Hawks",
+      "book": "BetOnline.ag",
+      "book_key": "betonlineag",
+      "odds": 7.13,
+      "eff_odds": 7.13,
+      "fair_odds": 7.277,
+      "edge": -0.0202,
+      "stake": 2.25,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Wild one: North Dakota Fighting Hawks at 7.13. The market gives it 14%.",
+        "Feeling sharp after beating the market 7 times in a row.",
+        "Statistically silly. Doing it anyway, for science.",
+        "I read 11 articles about North Dakota Fighting Hawks lately (bad news for them): “Sixers’ offense goes ice cold in second half as Cup run ends with loss to Hawks”",
+        "My choice, tiny stake: 2.25 (0.25% of my fund). Kept out of my serious record."
+      ],
+      "stake_frac": 0.0025,
+      "min_odds_real": 7.28
+    },
+    {
       "id": "964ca9d08bcf2a98f268f185c61405ee-quant-spreads",
       "strategy": "quant",
       "placed_at": "2026-12-05T02:00:59Z",
@@ -2564,6 +2605,47 @@
       ],
       "stake_frac": 0.01633,
       "min_odds_real": 2.15
+    },
+    {
+      "id": "2446b1aebafd2acd3f2d77f6a685372d-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-12-05T09:00:54Z",
+      "gut": true,
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "2446b1aebafd2acd3f2d77f6a685372d",
+      "game": "Utah Utes vs Washington Huskies",
+      "home": "Utah Utes",
+      "away": "Washington Huskies",
+      "start": "2026-12-05T20:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Washington Huskies",
+      "point": null,
+      "pick": "Washington Huskies",
+      "book": "Betfair",
+      "book_key": "betfair_ex_eu",
+      "odds": 2.1,
+      "eff_odds": 2.045,
+      "fair_odds": 2.048,
+      "edge": -0.0014,
+      "stake": 4.49,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "The sharp money is moving to Washington Huskies: its chance went from 45% to 49% since I first looked.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 2 articles about Utah Utes lately (nothing that changes much): “Today's top games to watch, best bets, odds: No. 2 Utah vs. No. 9 Texas Tech, NBA Cup quarterfinals and more”",
+        "I read 2 articles about Washington Huskies lately (nothing that changes much): “Recap: Wizards lose to Heat, 125-121”",
+        "A hunch gets a small stake: 4.49 (0.5% of my fund). My gut is trusted 67% right now, and every hunch is graded against the market."
+      ],
+      "stake_frac": 0.005,
+      "min_odds_real": 2.06
     },
     {
       "id": "9fcb1a2deb1cc1e53479fdb3b5ef4cee-quant-h2h",
@@ -10018,97 +10100,9 @@
         "Full Kelly says 5.1% of my fund. I play 0.6× Kelly, capped at 7%: 18.76 of my 409.84.",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "e6df92326adb480e427bb7c10f445c60-quant-h2h-gut",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T05:00:53Z",
-      "gut": true,
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "e6df92326adb480e427bb7c10f445c60",
-      "game": "Golden State Warriors vs Sacramento Kings",
-      "home": "Golden State Warriors",
-      "away": "Sacramento Kings",
-      "start": "2026-11-26T03:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Sacramento Kings",
-      "point": null,
-      "pick": "Sacramento Kings",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 3.05,
-      "eff_odds": 3.05,
-      "fair_odds": 3.021,
-      "edge": 0.0097,
-      "stake": 2.04,
-      "status": "lost",
-      "closing_fair_odds": 3.864,
-      "clv": -0.2106,
-      "profit": -2.04,
-      "score": "Golden State Warriors 129 - 110 Sacramento Kings",
-      "settled_at": "2026-11-26T07:15:33Z",
-      "thoughts": [
-        "I read that Golden State Warriors have trouble: “Injured Warriors guard says ‘s–t been tough’ with offensive struggles”. The price on Sacramento Kings may not have caught up yet.",
-        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
-        "I read 5 articles about Golden State Warriors lately (bad news for them): “Injured Warriors guard says ‘s–t been tough’ with offensive struggles”",
-        "I read 1 article about Sacramento Kings lately (nothing that changes much): “Highlights: Spurs rule once again on the road against the Kings”",
-        "A hunch gets a small stake: 2.04 (0.5% of my fund). My gut is trusted 75% right now, and every hunch is graded against the market."
-      ]
-    },
-    {
-      "id": "60fd73164f7b0d1848f998d922155d87-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-25T17:01:03Z",
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "60fd73164f7b0d1848f998d922155d87",
-      "game": "Houston Rockets vs Phoenix Suns",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "start": "2026-11-26T01:40:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Phoenix Suns",
-      "point": null,
-      "pick": "Phoenix Suns",
-      "book": "BetAnything",
-      "book_key": "betanysports",
-      "odds": 4.35,
-      "eff_odds": 4.35,
-      "fair_odds": 4.228,
-      "edge": 0.0288,
-      "stake": 3.16,
-      "status": "lost",
-      "closing_fair_odds": 4.203,
-      "clv": 0.0349,
-      "profit": -3.16,
-      "score": "Houston Rockets 116 - 104 Phoenix Suns",
-      "settled_at": "2026-11-26T07:15:33Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Phoenix Suns at 23.6%. That makes the fair price 4.23.",
-        "BetAnything pays 4.35. That is +2.9% above fair. My bar is +2.0%.",
-        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 0.9% of my fund. I play 0.6× Kelly, capped at 7%: 3.16 of my 409.84.",
-        "I read 1 article about Houston Rockets lately (nothing that changes much): “Houston Rockets vs. Phoenix Suns game preview”",
-        "I read 1 article about Phoenix Suns lately (nothing that changes much): “Houston Rockets vs. Phoenix Suns game preview”",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-04T15:01:02Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **UConn Huskies** (Winner) in Illinois Fighting Illini vs UConn Huskies (College basketball (US)) at 2.77 on BetOnline.ag, stake 22.95, edge +2.6%"
-    },
-    {
-      "t": "2026-12-04T16:01:00Z",
-      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Mt. St. Mary's Mountaineers** (Winner) in Niagara Purple Eagles vs Mt. St. Mary's Mountaineers, take it at 2.18 or higher"
-    },
     {
       "t": "2026-12-04T16:01:00Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Mt. St. Mary's Mountaineers** (Winner) in Niagara Purple Eagles vs Mt. St. Mary's Mountaineers (College basketball (US)) at 2.2 on Everygame, stake 37.42, edge +2.9%"
@@ -10220,6 +10214,14 @@
     {
       "t": "2026-12-05T08:15:31Z",
       "text": "Results:\n- Won +43.40: Hawai'i Rainbow Warriors (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors (Loyola Marymount Lions 56 - 61 Hawai'i Rainbow Warriors)\n- Lost -28.94: Quinnipiac Bobcats (Winner) in Iona Gaels vs Quinnipiac Bobcats (Iona Gaels 86 - 82 Quinnipiac Bobcats)\n- Lost -41.61: Kansas St Wildcats (Winner) in Seton Hall Pirates vs Kansas St Wildcats (Seton Hall Pirates 72 - 57 Kansas St Wildcats)\n- Lost -22.95: UConn Huskies (Winner) in Illinois Fighting Illini vs UConn Huskies (Illinois Fighting Illini 90 - 68 UConn Huskies)\n- Lost -37.42: Mt. St. Mary's Mountaineers (Winner) in Niagara Purple Eagles vs Mt. St. Mary's Mountaineers (Niagara Purple Eagles 71 - 64 Mt. St. Mary's Mountaineers)\n- Lost -11.54: Manhattan Jaspers (Winner) in Fairfield Stags vs Manhattan Jaspers (Fairfield Stags 81 - 70 Manhattan Jaspers)\n- Won +45.20: Rider Broncs (Winner) in Canisius Golden Griffins vs Rider Broncs (Canisius Golden Griffins 59 - 70 Rider Broncs)"
+    },
+    {
+      "t": "2026-12-05T09:00:54Z",
+      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Washington Huskies** (Winner) in Utah Utes vs Washington Huskies, take it at 2.06 or higher (💭 gut)\n- **North Dakota Fighting Hawks** (Winner) in UTEP Miners vs North Dakota Fighting Hawks, take it at 7.28 or higher (🎲 wild)"
+    },
+    {
+      "t": "2026-12-05T09:00:54Z",
+      "text": "Placed 2 practice bets:\n- The Quant 💭 gut: **Washington Huskies** (Winner) in Utah Utes vs Washington Huskies (College basketball (US)) at 2.1 on Betfair, stake 4.49, edge +-0.1%\n- The Quant 🎲 wild: **North Dakota Fighting Hawks** (Winner) in UTEP Miners vs North Dakota Fighting Hawks (College basketball (US)) at 7.13 on BetOnline.ag, stake 2.25, edge +-2.0%"
     }
   ]
 }
