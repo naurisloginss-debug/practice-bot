@@ -1655,7 +1655,51 @@ def espn_json(url):
         return json.loads(res.read())
 
 
-def box_score(game_date, home, away, cache):
+NBA_CDN = "https://cdn.nba.com/static/json"
+
+
+def _norm(name):
+    import unicodedata
+    n = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    for suf in (" jr.", " jr", " sr.", " sr", " iii", " ii", " iv"):
+        if n.endswith(suf):
+            n = n[: -len(suf)]
+    return n.replace(".", "").replace("'", "").strip()
+
+
+def nba_box_score(start, home, away, cache):
+    """Player stats from the NBA's public CDN files: schedule -> gameId -> box score."""
+    if "schedule" not in cache:
+        cache["schedule"] = espn_json(f"{NBA_CDN}/staticData/scheduleLeagueV2.json")
+    t0 = parse(start)
+    for day in cache["schedule"].get("leagueSchedule", {}).get("gameDates", []):
+        for g in day.get("games", []):
+            try:
+                gt = parse(g["gameDateTimeUTC"])
+            except Exception:
+                continue
+            if abs((gt - t0).total_seconds()) > 6 * 3600:
+                continue
+            h, a = g.get("homeTeam", {}).get("teamName", "?"), g.get("awayTeam", {}).get("teamName", "?")
+            teams = {home, away}
+            if not (any(t.endswith(h) for t in teams) and any(t.endswith(a) for t in teams)):
+                continue
+            box = espn_json(f"{NBA_CDN}/liveData/boxscore/boxscore_{g['gameId']}.json").get("game", {})
+            if box.get("gameStatus") != 3:
+                return None
+            stats = {}
+            for side in ("homeTeam", "awayTeam"):
+                for p in box.get(side, {}).get("players", []):
+                    st = p.get("statistics", {})
+                    if p.get("played") in ("0", 0, False) or not st.get("minutes") or st.get("minutes") in ("PT00M00.00S",):
+                        stats[_norm(p.get("name", ""))] = {}
+                    else:
+                        stats[_norm(p.get("name", ""))] = {"PTS": float(st.get("points", 0)), "REB": float(st.get("reboundsTotal", 0)), "AST": float(st.get("assists", 0))}
+            return stats
+    return None
+
+
+def espn_box_score(game_date, home, away, cache):
     """Player stats for one NBA game from ESPN's public scoreboard: {player: {'PTS': n, 'REB': n, 'AST': n}}."""
     key = (game_date, home, away)
     if key in cache:
@@ -1677,7 +1721,7 @@ def box_score(game_date, home, away, cache):
                         row = dict(zip(labels, a.get("stats", [])))
                         nm = a.get("athlete", {}).get("displayName")
                         if nm:
-                            stats[nm] = {k: float(row[k]) for k in ("PTS", "REB", "AST") if k in row and row[k] not in ("", "--")}
+                            stats[_norm(nm)] = {k: float(row[k]) for k in ("PTS", "REB", "AST") if k in row and row[k] not in ("", "--")}
             cache[key] = stats
             return stats
     return None
@@ -1691,16 +1735,23 @@ def settle_props(bets, now, notes):
     for b in waiting:
         game_date = (parse(b["start"]) - timedelta(hours=6)).date().isoformat()  # US date of the game
         try:
-            stats = box_score(game_date, b["home"], b["away"], cache)
+            key = ("nba", b["start"], b["home"])
+            if key not in cache:
+                try:
+                    cache[key] = nba_box_score(b["start"], b["home"], b["away"], cache)
+                except Exception as ex:
+                    print(f"props settle: NBA CDN error {ex!r}")
+                    cache[key] = espn_box_score(game_date, b["home"], b["away"], cache)
+            stats = cache[key]
             print(f"props settle: {b['game']} {game_date} -> {'no box score' if stats is None else str(len(stats)) + ' players'}")
         except Exception as ex:
             print(f"props settle: {b['game']} {game_date} -> error {ex!r}")
             stats = None
         if stats is None:
-            if parse(b["start"]) + timedelta(days=3) <= now:
+            if parse(b["start"]) + timedelta(days=5) <= now:
                 b.update(status="void", profit=0.0, settled_at=iso(now), score="no box score found")
             continue
-        player = stats.get(b["player"])
+        player = stats.get(_norm(b["player"]))
         val = player.get(PROP_STAT[b["market"]]) if player else None
         if val is None:  # didn't play: bookmakers void the bet
             b.update(status="void", profit=0.0, settled_at=iso(now), score=f"{b['player']} did not play")
