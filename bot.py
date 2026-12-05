@@ -1926,7 +1926,7 @@ def scan(api, bets, state, now, notes):
                            "passed": [{k: m[k] for k in ("game", "league", "pick", "odds", "book", "edge", "reason")} for m in top]}
     if placed:
         real = CONFIG.get("real_money", {})
-        if real.get("bookmaker"):
+        if real.get("bookmaker") and real.get("status") == "active":
             tips = [b for b in placed if parse(b["start"]) > now]
             if tips:
                 notes.append(f"💶 Bet now at {real['bookmaker']} ({len(tips)} pick{'s' if len(tips) != 1 else ''}, open the app for stakes):\n" + "\n".join(
