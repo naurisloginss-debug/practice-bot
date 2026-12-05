@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:00:59Z",
+  "updated": "2026-12-05T02:15:31Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -155,7 +155,7 @@
             "pending": false
           }
         ],
-        "score": 287,
+        "score": 290,
         "trophies": [
           {
             "kind": "mastermind",
@@ -219,9 +219,9 @@
           "clv": 0.029,
           "cautious": 0.0238,
           "beat": 0.6895,
-          "challenges": 0.773,
+          "challenges": 0.783,
           "traits": 3,
-          "score": 37.42
+          "score": 37.47
         }
       ],
       "ranking": [
@@ -1774,10 +1774,11 @@
           "emoji": "🗺️",
           "title": "New ground",
           "text": "Make a bet in the bet type I use least: spread.",
-          "status": "active",
+          "status": "done",
           "market": "spreads",
           "target": 217,
-          "league": null
+          "league": null,
+          "detail": "Bet La Salle Explorers -1.5 (spread)."
         },
         "recent": [
           {
@@ -1786,10 +1787,11 @@
             "emoji": "🗺️",
             "title": "New ground",
             "text": "Make a bet in the bet type I use least: spread.",
-            "status": "active",
+            "status": "done",
             "market": "spreads",
             "target": 217,
-            "league": null
+            "league": null,
+            "detail": "Bet La Salle Explorers -1.5 (spread)."
           },
           {
             "day": "2026-12-04",
@@ -1876,7 +1878,7 @@
             "detail": "1 bet beat the market."
           }
         ],
-        "done": 17,
+        "done": 18,
         "retired": [
           "🧘 Discipline day",
           "🧭 Explorer day",
@@ -1884,8 +1886,8 @@
           "🦅 Sharp eye",
           "🐶 Underdog hunter"
         ],
-        "judged": 22,
-        "streak": 12
+        "judged": 23,
+        "streak": 13
       },
       "traits": [
         {
@@ -1895,9 +1897,9 @@
           "effect": "Picks its spots carefully (it sets its own edge bar).",
           "from": "Precision day",
           "since": "2026-11-23T18:30:49Z",
-          "on": 0.0326,
+          "on": 0.032,
           "off": 0.0255,
-          "bets": 33
+          "bets": 35
         },
         {
           "id": "study",
@@ -10048,10 +10050,6 @@
   ],
   "log": [
     {
-      "t": "2026-12-04T02:00:55Z",
-      "text": "Results:\n- Lost -14.52: Vermont Catamounts (Winner) in Vermont Catamounts vs Princeton Tigers (Vermont Catamounts 73 - 78 Princeton Tigers)"
-    },
-    {
       "t": "2026-12-04T02:45:32Z",
       "text": "Results:\n- Won +74.05: Pallacanestro Olimpia Milano (Winner) in Hapoel Tel Aviv vs Pallacanestro Olimpia Milano (Hapoel Tel Aviv 74 - 83 Pallacanestro Olimpia Milano)\n- Lost -6.88: KK Crvena zvezda (Winner) in Fenerbahce SK vs KK Crvena zvezda (Fenerbahce SK 95 - 85 KK Crvena zvezda)\n- Won +20.56: Saski Baskonia (Winner) in Saski Baskonia vs Maccabi Tel Aviv (Saski Baskonia 89 - 64 Maccabi Tel Aviv)\n- Lost -2.09: FC Barcelona Bàsquet (Winner) in Real Madrid vs FC Barcelona Bàsquet (Real Madrid 89 - 77 FC Barcelona Bàsquet)"
     },
@@ -10166,6 +10164,10 @@
     {
       "t": "2026-12-05T02:00:59Z",
       "text": "Results:\n- Lost -2.09: ASVEL Lyon Villeurbanne (Winner) in Olympiacos vs ASVEL Lyon Villeurbanne (Olympiacos 97 - 81 ASVEL Lyon Villeurbanne)\n- Won +36.08: Brown Bears (Winner) in Bryant Bulldogs vs Brown Bears (Bryant Bulldogs 64 - 67 Brown Bears)"
+    },
+    {
+      "t": "2026-12-05T02:15:31Z",
+      "text": "✅ 🧮 The Quant completed 🗺️ New ground: Bet La Salle Explorers -1.5 (spread)."
     }
   ]
 }
