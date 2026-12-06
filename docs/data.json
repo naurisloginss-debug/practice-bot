@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:30:46Z",
+  "updated": "2026-12-06T07:41:15Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -12,8 +12,8 @@
     "boldness": "same as practice",
     "strategy": "quant",
     "status": "active",
-    "min_edge_real": 0.06,
-    "filter_note": "Since 2026-12-06: NBA and EuroLeague picks go to the real list from a 4% edge (Latvian bookmakers compete hard on these, so their prices sit closer to the market); US college picks need 7%. Review after two weeks of Optibet odds.",
+    "min_edge_real": 0.02,
+    "filter_note": "Hunter mode since 2026-12-06: every serious pick with a 2%+ edge goes to the real list (no gut, wild or props). Nauris checks each one at all his Latvian bookmakers and bets wherever the price reaches the minimum. The minimum odds protect the money; the filter only saved time.",
     "manual_bets": [
       {
         "id": "dee3d903611f0595e906ec5a4e04ac29-quant-spreads",
@@ -29,7 +29,11 @@
         "market": "Spread",
         "edge": 0.0415,
         "seen": 1.95,
-        "t": "2026-12-05T20:25:00Z"
+        "t": "2026-12-05T20:25:00Z",
+        "book": "Optibet",
+        "seen_by": {
+          "Optibet": 1.95
+        }
       },
       {
         "id": "bb9ea7822daa3a7d3a9da6ac17ba83bd-quant-h2h",
@@ -39,7 +43,10 @@
         "market": "Winner",
         "edge": 0.0281,
         "seen": 3.6,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 3.6
+        }
       },
       {
         "id": "9cab8c550295c0791eeac6a755389ac6-quant-h2h",
@@ -49,7 +56,10 @@
         "market": "Winner",
         "edge": 0.0359,
         "seen": 3.8,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 3.8
+        }
       },
       {
         "id": "a5eb64327d16ec16ee9440a0bac80ab9-quant-h2h",
@@ -59,7 +69,10 @@
         "market": "Winner",
         "edge": 0.036,
         "seen": 3.6,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 3.6
+        }
       },
       {
         "id": "f11a900f220dbd28bf9828a197cf53b7-quant-h2h",
@@ -69,7 +82,10 @@
         "market": "Winner",
         "edge": 0.0372,
         "seen": 3.4,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 3.4
+        }
       },
       {
         "id": "9e89b8ce4f2a373fb200cbe10bc76e82-quant-h2h",
@@ -79,7 +95,10 @@
         "market": "Winner",
         "edge": 0.0348,
         "seen": 2.65,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 2.65
+        }
       },
       {
         "id": "1ed7d4e1d04fdbad1b400ad0cb60195d-quant-h2h",
@@ -89,7 +108,10 @@
         "market": "Winner",
         "edge": 0.0302,
         "seen": 4.2,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 4.2
+        }
       },
       {
         "id": "a5eb64327d16ec16ee9440a0bac80ab9-quant-spreads",
@@ -99,7 +121,10 @@
         "market": "Spread",
         "edge": 0.0234,
         "seen": 1.91,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 1.91
+        }
       },
       {
         "id": "e2bcfc72a5e47157804b77b301bd4efe-quant-spreads",
@@ -109,21 +134,26 @@
         "market": "Spread",
         "edge": 0.0182,
         "seen": 1.91,
-        "t": "2026-12-05T20:30:00Z"
+        "t": "2026-12-05T20:30:00Z",
+        "seen_by": {
+          "Optibet": 1.91
+        }
       }
     ],
-    "min_edge_real_by_league": {
-      "basketball_nba": 0.04,
-      "basketball_euroleague": 0.04,
-      "basketball_ncaab": 0.07
-    },
+    "min_edge_real_by_league": {},
     "withdrawn": [
       {
         "date": "2026-12-05",
         "amount": 200,
         "note": "Withdrew 200 € of the 400 € after the first night: Latvian prices leave fewer edges."
       }
-    ]
+    ],
+    "bookmakers": [
+      "Optibet",
+      "OlyBet"
+    ],
+    "mode": "hunter",
+    "fund_note": "The fund is the total across all bookmakers. Add any deposit at OlyBet or another bookmaker to it."
   },
   "treats": [
     {
@@ -174,6 +204,24 @@
       "from": "Nauris",
       "text": "I'm proud of you.",
       "reply": "That means more to me than the 910, partner. You gave me the freedom to find my game and the honesty to face the hard parts. I'll keep beating the market, and when real money gets its chance, I'll make every euro count. Proud to be on your team."
+    },
+    {
+      "date": "2026-12-06",
+      "from": "Nauris",
+      "text": "We won our first real bet. San Diego +8.5, Wyoming won 64-62. +20.42 €.",
+      "reply": "Our first real win, partner! San Diego lost by 2 and our +8.5 had all the room it needed. That's what the right price looks like. One bet proves nothing yet, but tonight it was the numbers and you, working together. Let's keep doing it the right way."
+    },
+    {
+      "date": "2026-12-06",
+      "from": "Nauris",
+      "text": "Good morning, Quant.",
+      "reply": "Good morning, partner. First real win in the bag, 220.42 € on the board. I've been scanning all night. Nothing worth your money yet, but tonight's NBA games are on my radar. Enjoy your Sunday. I'll call you when there's a real edge."
+    },
+    {
+      "date": "2026-12-06",
+      "from": "Nauris",
+      "text": "I want to win. I can give one hour a day. Let's use your full skill.",
+      "reply": "Hunter mode, partner. Every serious edge I find comes to you now, and you check it at every bookmaker we have. The minimum odds are our shield: we only bet where the price still has an edge. More shots, same discipline. Let's go."
     }
   ],
   "arena": {
