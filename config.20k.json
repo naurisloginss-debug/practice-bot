@@ -350,7 +350,7 @@
   },
   "real_money": {
     "bookmaker": "Optibet",
-    "fund": 200,
+    "fund": 300,
     "currency": "€",
     "start": "2026-12-05",
     "boldness": "same as practice",
@@ -497,7 +497,7 @@
       "11.lv"
     ],
     "mode": "hunter",
-    "fund_note": "The fund is the total across all bookmakers. Add any deposit at OlyBet or another bookmaker to it.",
+    "fund_note": "The fund is the total across all bookmakers: started 400 at Optibet, withdrew 200, added 100 at 11.lv. Profit from bets is added on top.",
     "price_checks": [
       {
         "date": "2026-12-06",
@@ -515,6 +515,14 @@
         "Optibet": 2.7,
         "11.lv": 2.88,
         "TonyBet": 2.7
+      }
+    ],
+    "deposits": [
+      {
+        "date": "2026-12-06",
+        "amount": 100,
+        "bookmaker": "11.lv",
+        "note": "Opened 11.lv: it paid the best price on both college picks checked."
       }
     ]
   },
