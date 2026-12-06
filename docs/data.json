@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:45:31Z",
+  "updated": "2026-12-06T08:00:53Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -441,8 +441,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17846,
-  "last_scan": "2026-12-06@7",
+  "credits_left": 17838,
+  "last_scan": "2026-12-06@8",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -517,8 +517,8 @@
           "detail": "+3.2% vs the market, beat it on 71% of 146 bets"
         }
       ],
-      "bets": 379,
-      "open": 38,
+      "bets": 380,
+      "open": 39,
       "won": 138,
       "lost": 203,
       "staked": 3007.99,
@@ -1901,7 +1901,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 100,
+          "bets": 101,
           "profit": -0.93,
           "roi": -0.0021,
           "avg_clv": 0.0342,
@@ -1939,7 +1939,7 @@
         },
         {
           "name": "Winner",
-          "bets": 306,
+          "bets": 307,
           "profit": 383.27,
           "roi": 0.1705,
           "avg_clv": 0.0275,
@@ -1986,7 +1986,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 379,
+          "bets": 380,
           "profit": 590.09,
           "roi": 0.1962,
           "avg_clv": 0.0252,
@@ -1995,7 +1995,7 @@
         }
       ],
       "gut": {
-        "bets": 53,
+        "bets": 54,
         "measured": 51,
         "avg_clv": 0.0129,
         "beat": 0.5294,
@@ -2070,14 +2070,23 @@
         ]
       },
       "diary": {
-        "t": "2026-12-06T07:00:52Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-06T08:00:53Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 31,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Merrimack Warriors vs Fairfield Stags",
+            "league": "College basketball (US)",
+            "pick": "Merrimack Warriors -7.5",
+            "odds": 2.07,
+            "book": "Unibet (NL)",
+            "edge": 0.0082,
+            "reason": "Only +0.82% edge. I need +1.0% before I move."
+          },
           {
             "game": "Oklahoma City Thunder vs Los Angeles Lakers",
             "league": "NBA",
@@ -2104,15 +2113,6 @@
             "book": "Everygame",
             "edge": 0.0027,
             "reason": "I've learned to stay away from NBA total at these odds."
-          },
-          {
-            "game": "Washington St Cougars vs North Dakota St Bison",
-            "league": "College basketball (US)",
-            "pick": "North Dakota St Bison +10.5",
-            "odds": 2.0,
-            "book": "888sport",
-            "edge": 0.0026,
-            "reason": "Only +0.26% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -2471,14 +2471,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 15016,
+            "n": 15116,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2786,
+            "n": 2820,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
@@ -2567,6 +2567,48 @@
       ],
       "stake_frac": 0.0025,
       "min_odds_real": 7.98,
+      "real_pick": false
+    },
+    {
+      "id": "4e4abcf8e47129e452d8e536f709a7bb-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-12-06T08:00:53Z",
+      "gut": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "4e4abcf8e47129e452d8e536f709a7bb",
+      "game": "Oklahoma City Thunder vs Los Angeles Lakers",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "start": "2026-12-07T00:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Oklahoma City Thunder",
+      "point": null,
+      "pick": "Oklahoma City Thunder",
+      "book": "Everygame",
+      "book_key": "everygame",
+      "odds": 2.2,
+      "eff_odds": 2.2,
+      "fair_odds": 2.184,
+      "edge": 0.0072,
+      "stake": 5.45,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "I read that Los Angeles Lakers have trouble: “Lakers’ second year forward, battling knee injuries, makes one thing clear: Cameron Carr is the rookie now”. The price on Oklahoma City Thunder may not have caught up yet.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 2 articles about Oklahoma City Thunder lately (bad news for them): “Lakers starter’s injury status for Thunder game gets clarity from JJ Redick”",
+        "I read 17 articles about Los Angeles Lakers lately (bad news for them): “Lakers look to reverse slippery slope on offense during lighter part of schedule”",
+        "A hunch gets a small stake: 5.45 (0.5% of my fund). My gut is trusted 59% right now, and every hunch is graded against the market."
+      ],
+      "stake_frac": 0.005,
+      "min_odds_real": 2.2,
       "real_pick": false
     },
     {
@@ -10483,52 +10525,9 @@
         "I read 1 article about Arkansas St Red Wolves lately (nothing that changes much): “Game Preview #21: Wolves at Kings Thread”",
         "A hunch gets a small stake: 2.30 (0.5% of my fund). My gut is trusted 72% right now, and every hunch is graded against the market."
       ]
-    },
-    {
-      "id": "1e8c2a27e68b2f6a13c4c4e835db0c96-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-29T17:00:57Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "1e8c2a27e68b2f6a13c4c4e835db0c96",
-      "game": "Fairfield Stags vs Central Connecticut St Blue Devils",
-      "home": "Fairfield Stags",
-      "away": "Central Connecticut St Blue Devils",
-      "start": "2026-11-29T19:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Central Connecticut St Blue Devils",
-      "point": null,
-      "pick": "Central Connecticut St Blue Devils",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 4.16,
-      "eff_odds": 4.16,
-      "fair_odds": 4.039,
-      "edge": 0.0299,
-      "stake": 6.52,
-      "status": "lost",
-      "closing_fair_odds": 4.142,
-      "clv": 0.0044,
-      "profit": -6.52,
-      "score": "Fairfield Stags 71 - 46 Central Connecticut St Blue Devils",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Central Connecticut St Blue Devils at 24.8%. That makes the fair price 4.04.",
-        "BetOnline.ag pays 4.16. That is +3.0% above fair. My bar is +1.5%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 0.9% of my fund. I play 1× Kelly, capped at 10%: 6.52 of my 460.14.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-05T06:00:53Z",
-      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Michigan Wolverines** (Winner) in Michigan Wolverines vs Louisville Cardinals, take it at 3.02 or higher\n- **Kent State Golden Flashes** (Winner) in Toledo Rockets vs Kent State Golden Flashes, take it at 2.36 or higher"
-    },
     {
       "t": "2026-12-05T06:00:53Z",
       "text": "Placed 2 practice bets:\n- The Quant: **Michigan Wolverines** (Winner) in Michigan Wolverines vs Louisville Cardinals (College basketball (US)) at 3.15 on Betfair, stake 14.85, edge +1.9%\n- The Quant: **Kent State Golden Flashes** (Winner) in Toledo Rockets vs Kent State Golden Flashes (College basketball (US)) at 2.36 on BetOnline.ag, stake 13.52, edge +1.1%"
@@ -10644,6 +10643,10 @@
     {
       "t": "2026-12-06T06:00:51Z",
       "text": "Placed 5 practice bets:\n- The Quant: **Georgia Tech Yellow Jackets** (Winner) in Georgia Tech Yellow Jackets vs Murray St Racers (College basketball (US)) at 4.0 on 888sport, stake 8.45, edge +1.4%\n- The Quant 💭 gut: **Orlando Magic** (Winner) in Cleveland Cavaliers vs Orlando Magic (NBA) at 2.15 on GTbets, stake 5.45, edge +-0.5%\n- The Quant 🎲 wild: **Sacramento Kings** (Winner) in Denver Nuggets vs Sacramento Kings (NBA) at 7.8 on Tipico, stake 2.73, edge +-2.3%\n- The Quant 🎲 wild: **North Dakota St Bison** (Winner) in Washington St Cougars vs North Dakota St Bison (College basketball (US)) at 5.76 on BetOnline.ag, stake 2.73, edge +-1.6%\n- The Quant 🎲 wild: **Pacific Tigers** (Winner) in Stanford Cardinal vs Pacific Tigers (College basketball (US)) at 6.05 on BetOnline.ag, stake 2.73, edge +-2.6%"
+    },
+    {
+      "t": "2026-12-06T08:00:53Z",
+      "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Oklahoma City Thunder** (Winner) in Oklahoma City Thunder vs Los Angeles Lakers (NBA) at 2.2 on Everygame, stake 5.45, edge +0.7%"
     }
   ]
 }
