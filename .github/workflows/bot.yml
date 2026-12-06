@@ -56,6 +56,23 @@ jobs:
           echo "Could not save results after 4 attempts."
           exit 1
 
+      - name: Phone notifications
+        if: hashFiles('push.json') != ''
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC not set, skipping."; exit 0; }
+          python - <<'PY'
+          import json, os, urllib.request
+          for m in json.load(open("push.json")):
+              m.update(topic=os.environ["NTFY_TOPIC"], click="https://naurisloginss-debug.github.io/practice-bot/")
+              req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(m).encode(), headers={"Content-Type": "application/json"})
+              try:
+                  urllib.request.urlopen(req, timeout=15).read()
+              except Exception as e:
+                  print("push failed:", e)
+          PY
+
       - name: Notify
         if: hashFiles('notify.md') != ''
         env:

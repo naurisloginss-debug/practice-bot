@@ -26,6 +26,7 @@ BETS_FILE = ROOT / "data" / "bets.json"
 STATE_FILE = ROOT / "data" / "state.json"
 DASH_FILE = ROOT / "docs" / "data.json"
 NOTIFY_FILE = ROOT / "notify.md"
+PUSH_FILE = ROOT / "push.json"  # phone notifications (sent by the workflow through ntfy when NTFY_TOPIC is set)
 OBS_FILE = ROOT / "data" / "observations.json"
 NEWS_FILE = ROOT / "data" / "news.json"
 API = "https://api.the-odds-api.com/v4"
@@ -2203,6 +2204,44 @@ def write_dashboard(bets, state, now, notes, arena=None):
     save(DASH_FILE, data)
 
 
+def riga_time(t):
+    try:
+        from zoneinfo import ZoneInfo
+        return t.astimezone(ZoneInfo("Europe/Riga")).strftime("%H:%M")
+    except Exception:
+        return (t + timedelta(hours=2)).strftime("%H:%M")
+
+
+def push_messages(bets, state, now):
+    """Short phone notifications from The Quant: new real-money picks, and a reminder shortly before each one starts."""
+    real = CONFIG.get("real_money", {})
+    if real.get("status") != "active":
+        return []
+    books = " / ".join(real.get("bookmakers") or [real.get("bookmaker", "")])
+    live = [b for b in bets if b.get("real_pick") and b["status"] == "open" and parse(b["start"]) > now]
+    ids = {b["id"] for b in live}
+    sent_new = [i for i in state.get("pushed_new", []) if i in ids]
+    sent_rem = [i for i in state.get("pushed_remind", []) if i in ids]
+    out = []
+    line = lambda b: f"{b['pick']} ({b['market_name']}), {riga_time(parse(b['start']))}: take {b['min_odds_real']:.2f}+"
+    new = [b for b in live if b["id"] not in sent_new]
+    if new:
+        new.sort(key=lambda b: b["start"])
+        out.append({"title": f"Quant: {len(new)} new pick{'s' if len(new) != 1 else ''} for {books}",
+                    "message": "\n".join(line(b) for b in new[:8]) + ("\n…more in the app" if len(new) > 8 else ""),
+                    "tags": ["moneybag"]})
+        sent_new += [b["id"] for b in new]
+    soon = [b for b in live if b["id"] not in sent_rem and parse(b["start"]) - now <= timedelta(minutes=90)]
+    if soon:
+        soon.sort(key=lambda b: b["start"])
+        out.append({"title": "Quant: check the odds now",
+                    "message": "Starting soon. Bet only at the minimum or higher:\n" + "\n".join(line(b) for b in soon),
+                    "tags": ["alarm_clock"]})
+        sent_rem += [b["id"] for b in soon]
+    state["pushed_new"], state["pushed_remind"] = sent_new, sent_rem
+    return out
+
+
 def main():
     key = os.environ.get("ODDS_API_KEY", "").strip()
     if not key:
@@ -2246,12 +2285,19 @@ def main():
             up = lv["n"] > next((x["n"] for x in LEVELS if x["title"] == before), 0) and not lv["cold"]
             notes.append(f"{c['emoji']} {c['name']} {'levelled up' if up else 'changed level'}: {before} → {lv['badge']} {now_title}. {lv['perk']}")
         state["levels"][s] = now_title
+    try:
+        pushes = push_messages(bets, state, now)
+    except Exception as e:
+        print("Phone notifications failed:", e)
+        pushes = []
     arena = competition(bets, state, now, notes)
     save(BETS_FILE, bets)
     write_dashboard(bets, state, now, notes, arena)
     save(STATE_FILE, state)
     if notes:
         NOTIFY_FILE.write_text("\n\n".join(notes) + "\n")
+    if pushes:
+        PUSH_FILE.write_text(json.dumps(pushes, ensure_ascii=False))
     print("\n\n".join(notes) or "Nothing due this hour.")
 
 
