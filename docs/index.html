@@ -316,7 +316,9 @@ function render() {
 
   const start = s.start_fund || data.start_fund, change = s.fund - start, v = verdict(s);
   const mine = data.bets.filter(b => b.strategy === current);
-  const open = mine.filter(b => b.status === 'open').sort((a, b) => a.start.localeCompare(b.start));
+  // Upcoming games first; games already started (waiting for a result) after them.
+  const nowMs = Date.now();
+  const open = mine.filter(b => b.status === 'open').sort((a, b) => ((+new Date(a.start) < nowMs) - (+new Date(b.start) < nowMs)) || a.start.localeCompare(b.start));
   const done = mine.filter(b => b.status !== 'open').sort((a, b) => (b.settled_at || '').localeCompare(a.settled_at || ''));
   const winRate = s.won + s.lost ? Math.round(s.won / (s.won + s.lost) * 100) : null;
 
@@ -741,7 +743,7 @@ function realCard() {
         <div class="pick">${esc(b.pick)}${kind(b)} <span class="sub">${esc(b.market_name)}</span></div>
         <div class="meta">${esc(b.league)} · ${day(b.start)} · ${rel(b.start)}</div>
         <div class="meta">Take it at <b>${Number(b.min_odds_real).toFixed(2)} or higher</b> · our price ${Number(b.odds).toFixed(2)} elsewhere</div>
-        <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">${booksOf(rm).map(bk => `<input type="text" inputmode="decimal" class="roddsin" data-rodds="${esc(b.id)}" data-book="${esc(bk)}" placeholder="${esc(bk)}" aria-label="Odds ${esc(bk)} shows for ${esc(b.pick)}" style="width:92px;padding:8px;border-radius:8px;border:1px solid var(--line,#444);background:transparent;color:inherit;font:inherit">`).join('')}<button type="button" class="rbtn" data-rplace="${esc(b.id)}">✅ Placed</button><button type="button" class="rbtn ghost" data-rskip="${esc(b.id)}">Skip</button><button type="button" class="rbtn ghost" data-rnone="${esc(b.id)}">Not offered</button></div>
+        <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">${booksOf(rm).map(bk => `<input type="text" inputmode="decimal" class="roddsin" data-rodds="${esc(b.id)}" data-book="${esc(bk)}" placeholder="${esc(bk)}" aria-label="Odds ${esc(bk)} shows for ${esc(b.pick)}" style="width:92px;padding:8px;border-radius:8px;border:1px solid var(--line,#444);background:transparent;color:inherit;font:inherit">`).join('')}<button type="button" class="rbtn" data-rplace="${esc(b.id)}" title="Tap after you've placed this bet">I placed it</button><button type="button" class="rbtn ghost" data-rskip="${esc(b.id)}">Skip</button><button type="button" class="rbtn ghost" data-rnone="${esc(b.id)}">Not offered</button></div>
       </div><div class="side"><div class="big num">${money(stakeFor(b))} ${esc(cur)}</div><div class="meta">stake</div></div></div>`).join('')}</div>`
       : `<div class="empty">No picks waiting right now. New picks arrive with each hourly scan and by email.</div>`}
     ${optibetReport(st, rm)}
