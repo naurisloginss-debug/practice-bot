@@ -1,0 +1,22 @@
+name: Phone notification test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send a test notification
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC is not set."; exit 1; }
+          python - <<'PY'
+          import json, os, urllib.request
+          m = {"topic": os.environ["NTFY_TOPIC"], "title": "Quant: hello partner",
+               "message": "This is The Quant. Notifications work. I'll ping you when a real pick arrives, and 90 minutes before it starts so you can check the odds.",
+               "tags": ["basketball"], "click": "https://naurisloginss-debug.github.io/practice-bot/"}
+          req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(m).encode(), headers={"Content-Type": "application/json"})
+          print(urllib.request.urlopen(req, timeout=15).status)
+          PY
