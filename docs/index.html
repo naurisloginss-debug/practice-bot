@@ -697,20 +697,26 @@ function realState() {
   const profit = placed.reduce((s, e) => s + (e.profit || 0), 0);
   return { rm, log, placed, profit, fund: (rm.fund || 400) + profit };
 }
+const booksOf = rm => rm.bookmakers && rm.bookmakers.length ? rm.bookmakers : [rm.bookmaker];
+const seenBy = (e, rm) => e.seen_by || (e.seen ? { [rm.bookmaker]: e.seen } : {});
 function optibetReport(st, rm) {
-  const seen = st.log.filter(e => e.min && (e.seen || e.none));
-  if (!seen.length) return `<p class="sub" style="margin-top:10px">📋 Type the odds ${esc(rm.bookmaker)} shows into the box, then tap Placed or Skip (or "Not offered"). After a week or two The Quant knows where ${esc(rm.bookmaker)} prices fairly.</p>`;
-  const offered = seen.filter(e => e.seen);
-  const pass = offered.filter(e => e.seen >= e.min);
-  const gap = offered.length ? offered.reduce((s, e) => s + (e.seen / e.min - 1), 0) / offered.length : 0;
+  const books = booksOf(rm);
+  const checked = st.log.filter(e => e.min && (Object.keys(seenBy(e, rm)).length || e.none));
+  if (!checked.length) return `<p class="sub" style="margin-top:10px">📋 Type the odds each bookmaker shows into its box, then tap Placed (it picks the best price for you), Skip, or "Not offered". The report learns which bookmaker prices which games best.</p>`;
+  const anyPass = checked.filter(e => Object.values(seenBy(e, rm)).some(o => o >= e.min)).length;
+  const per = books.map(bk => {
+    const g = checked.filter(e => seenBy(e, rm)[bk]);
+    if (!g.length) return `<li>${esc(bk)}: not checked yet</li>`;
+    const p = g.filter(e => seenBy(e, rm)[bk] >= e.min).length, avg = g.reduce((s, e) => s + (seenBy(e, rm)[bk] / e.min - 1), 0) / g.length;
+    return `<li><b>${esc(bk)}</b>: ${p}/${g.length} passed · paid ${avg >= 0 ? '+' : ''}${(avg * 100).toFixed(1)}% vs minimum on average</li>`; }).join('');
   const groups = {};
-  for (const e of offered) { const k = `${e.league || '?'} · ${e.market || '?'}`; (groups[k] = groups[k] || []).push(e); }
+  for (const e of checked) { const k = `${e.league || '?'} · ${e.market || '?'}`; (groups[k] = groups[k] || []).push(e); }
   const rows = Object.entries(groups).sort((a, b) => b[1].length - a[1].length).map(([k, g]) => {
-    const p = g.filter(e => e.seen >= e.min).length, avg = g.reduce((s, e) => s + (e.seen / e.min - 1), 0) / g.length;
-    return `<li>${esc(k)}: ${p}/${g.length} passed · ${avg >= 0 ? '+' : ''}${(avg * 100).toFixed(1)}% vs minimum</li>`; }).join('');
-  return `<details class="help" style="margin-top:12px" open><summary>📋 ${esc(rm.bookmaker)} report (${seen.length} checked)</summary>
-    <p class="sub">Offered ${offered.length} of ${seen.length} · <b>${pass.length} passed</b> the minimum · on average ${esc(rm.bookmaker)} paid <b>${gap >= 0 ? '+' : ''}${(gap * 100).toFixed(1)}%</b> vs The Quant's minimum.</p>
-    <ul class="sub">${rows}</ul></details>`;
+    const p = g.filter(e => Object.values(seenBy(e, rm)).some(o => o >= e.min)).length;
+    return `<li>${esc(k)}: ${p}/${g.length} passed somewhere</li>`; }).join('');
+  return `<details class="help" style="margin-top:12px" open><summary>📋 Bookmaker report (${checked.length} checked)</summary>
+    <p class="sub"><b>${anyPass} of ${checked.length}</b> picks passed at one of your bookmakers.</p>
+    <ul class="sub">${per}</ul><p class="sub" style="margin-bottom:0">By league and bet type:</p><ul class="sub">${rows}</ul></details>`;
 }
 function realCard() {
   const st = realState(), rm = st.rm;
@@ -725,23 +731,23 @@ function realCard() {
   const staked = settled.reduce((s, e) => s + e.stake, 0);
   const kind = b => b.gut ? ' 💭' : b.wild ? ' 🎲' : b.pounce ? ' ⚡' : '';
   const starts = new Date((rm.start || '2026-12-05') + 'T00:00:00');
-  return `<section class="card real"><h2>💶 Real money · ${esc(rm.bookmaker)}</h2>
+  return `<section class="card real"><h2>💶 Real money · ${booksOf(rm).map(esc).join(' + ')}</h2>
     <div class="race-top"><div><div class="iqnum num">${money(st.fund)} ${esc(cur)}</div>
       <div class="sub">started with ${money(rm.fund)} ${esc(cur)} · <span class="${st.profit > 0 ? 'pos' : st.profit < 0 ? 'neg' : ''}">${signed(st.profit)} ${esc(cur)}</span>${staked ? ` · ${pct(st.profit / staked)} on stakes` : ''}</div></div>
-      <p class="sub" style="margin:0;max-width:420px">${rm.status === 'waiting' ? `⏳ ${esc(rm.waiting_note || 'Waiting for the bookmaker account.')} ` : now < +starts ? `Starts ${starts.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. ` : ''}Bet only if ${esc(rm.bookmaker)} pays at least the minimum odds. Stakes are The Quant's own boldness, scaled to your real fund.</p></div>
+      <p class="sub" style="margin:0;max-width:420px">${rm.status === 'waiting' ? `⏳ ${esc(rm.waiting_note || 'Waiting for the bookmaker account.')} ` : now < +starts ? `Starts ${starts.toLocaleDateString(undefined, { day: 'numeric', month: 'long' })}. ` : ''}🏹 Hunter mode: check each pick at ${booksOf(rm).map(esc).join(', ')} and bet wherever the price is at least the minimum. Stakes are The Quant's own boldness, scaled to your real fund.</p></div>
     <h2 style="margin-top:14px">Bet now (${tips.length})</h2>
     ${tips.length ? `<div class="matches">${tips.slice(0, 25).map(b => `<div class="match"><div>
         <div class="teams">${esc(b.home)} <span class="sub">vs</span> ${esc(b.away)}</div>
         <div class="pick">${esc(b.pick)}${kind(b)} <span class="sub">${esc(b.market_name)}</span></div>
         <div class="meta">${esc(b.league)} · ${day(b.start)} · ${rel(b.start)}</div>
         <div class="meta">Take it at <b>${Number(b.min_odds_real).toFixed(2)} or higher</b> · our price ${Number(b.odds).toFixed(2)} elsewhere</div>
-        <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center"><input type="text" inputmode="decimal" class="roddsin" data-rodds="${esc(b.id)}" placeholder="${esc(rm.bookmaker)} odds" aria-label="Odds ${esc(rm.bookmaker)} shows for ${esc(b.pick)}" style="width:110px;padding:8px;border-radius:8px;border:1px solid var(--line,#444);background:transparent;color:inherit;font:inherit"><button type="button" class="rbtn" data-rplace="${esc(b.id)}">✅ Placed</button><button type="button" class="rbtn ghost" data-rskip="${esc(b.id)}">Skip</button><button type="button" class="rbtn ghost" data-rnone="${esc(b.id)}">Not offered</button></div>
+        <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap;align-items:center">${booksOf(rm).map(bk => `<input type="text" inputmode="decimal" class="roddsin" data-rodds="${esc(b.id)}" data-book="${esc(bk)}" placeholder="${esc(bk)}" aria-label="Odds ${esc(bk)} shows for ${esc(b.pick)}" style="width:92px;padding:8px;border-radius:8px;border:1px solid var(--line,#444);background:transparent;color:inherit;font:inherit">`).join('')}<button type="button" class="rbtn" data-rplace="${esc(b.id)}">✅ Placed</button><button type="button" class="rbtn ghost" data-rskip="${esc(b.id)}">Skip</button><button type="button" class="rbtn ghost" data-rnone="${esc(b.id)}">Not offered</button></div>
       </div><div class="side"><div class="big num">${money(stakeFor(b))} ${esc(cur)}</div><div class="meta">stake</div></div></div>`).join('')}</div>`
-      : `<div class="empty">No picks waiting right now. Only picks with an edge of ${Math.round((rm.min_edge_real || 0.06) * 100)}% or more come here, big enough to survive ${esc(rm.bookmaker)}'s lower prices, so some days there are none.</div>`}
+      : `<div class="empty">No picks waiting right now. New picks arrive with each hourly scan and by email.</div>`}
     ${optibetReport(st, rm)}
     <details class="help" style="margin-top:12px"><summary>My real bets (${st.placed.length})</summary>
       ${st.placed.length ? `<div class="matches" style="margin-top:10px">${st.placed.slice().reverse().slice(0, 40).map(e => `<div class="match"><div>
-          <div class="teams">${esc(e.game)}</div><div class="pick">${esc(e.pick)} <span class="odds num">${Number(e.odds).toFixed(2)}</span></div>
+          <div class="teams">${esc(e.game)}</div><div class="pick">${esc(e.pick)} <span class="odds num">${Number(e.odds).toFixed(2)}</span>${e.book ? ` <span class="sub">@ ${esc(e.book)}</span>` : ''}</div>
           <div class="meta">${day(e.start)}</div></div><div class="side">${e.status === 'open' ? `<div class="big num">${money(e.stake)} ${esc(cur)}</div><div class="meta">waiting</div>`
             : `<span class="chip c-${e.status}">${e.status === 'won' ? '✓ Won' : e.status === 'lost' ? '✕ Lost' : 'Void'}</span><div class="big num ${e.profit > 0 ? 'pos' : e.profit < 0 ? 'neg' : ''}">${signed(e.profit)}</div>`}</div></div>`).join('')}</div>`
         : '<div class="sub" style="margin-top:8px">Nothing placed yet.</div>'}
@@ -755,20 +761,24 @@ document.addEventListener('click', e => {
   if (t.dataset.rplace || t.dataset.rskip || t.dataset.rnone) {
     const id = t.dataset.rplace || t.dataset.rskip || t.dataset.rnone, b = data.bets.find(x => x.id === id); if (!b) return;
     const log = realLog();
-    const box = document.querySelector(`[data-rodds="${CSS.escape(id)}"]`);
-    const typed = box ? parseFloat(box.value.replace(',', '.')) : NaN;
-    const info = { min: b.min_odds_real, league: b.league, market: b.market_name, edge: b.edge, seen: typed > 1 ? typed : null };
-    if (t.dataset.rnone) { log.push({ id, skipped: true, none: true, ...info, seen: null, t: new Date().toISOString() }); saveRealLog(log); render(); return; }
-    if (t.dataset.rskip) {
-      if (!info.seen) { const v = parseFloat((prompt(`What odds did ${realState().rm.bookmaker} show for ${b.pick}? (leave empty if you didn't check)`, '') || '').replace(',', '.')); if (v > 1) info.seen = v; }
-      log.push({ id, skipped: true, ...info, t: new Date().toISOString() }); saveRealLog(log); render(); return;
-    }
+    const seen_by = {};
+    document.querySelectorAll(`[data-rodds="${CSS.escape(id)}"]`).forEach(x => { const v = parseFloat(x.value.replace(',', '.')); if (v > 1) seen_by[x.dataset.book] = v; });
+    const info = { min: b.min_odds_real, league: b.league, market: b.market_name, edge: b.edge, seen_by };
+    if (t.dataset.rnone) { log.push({ id, skipped: true, none: true, ...info, t: new Date().toISOString() }); saveRealLog(log); render(); return; }
+    if (t.dataset.rskip) { log.push({ id, skipped: true, ...info, t: new Date().toISOString() }); saveRealLog(log); render(); return; }
     const st = realState();
-    const odds = info.seen || parseFloat((prompt(`Odds you got at ${st.rm.bookmaker} for ${b.pick}?`, Number(b.min_odds_real).toFixed(2)) || '').replace(',', '.'));
+    const ok = Object.entries(seen_by).filter(([, o]) => o >= b.min_odds_real).sort((x, y) => y[1] - x[1]);
+    let book = ok.length ? ok[0][0] : null, odds = ok.length ? ok[0][1] : NaN;
+    if (!book) {
+      book = (prompt(`Which bookmaker did you bet ${b.pick} at? (${booksOf(st.rm).join(', ')})`, booksOf(st.rm)[0]) || '').trim();
+      if (!book) return;
+      odds = parseFloat((prompt(`Odds you got at ${book}?`, Number(b.min_odds_real).toFixed(2)) || '').replace(',', '.'));
+    }
     if (!(odds > 1)) return;
-    const stake = parseFloat((prompt('Stake you placed?', Math.max(0.1, Math.round(b.stake_frac * st.fund * 10) / 10)) || '').replace(',', '.'));
+    if (odds < b.min_odds_real && !confirm(`${odds.toFixed(2)} is below The Quant's minimum ${Number(b.min_odds_real).toFixed(2)}. Record it anyway?`)) return;
+    const stake = parseFloat((prompt(`Stake you placed at ${book}?`, Math.max(0.1, Math.round(b.stake_frac * st.fund * 10) / 10)) || '').replace(',', '.'));
     if (!(stake > 0)) return;
-    log.push({ id, pick: b.pick, game: b.game, start: b.start, odds, stake, status: 'open', profit: 0, ...info, seen: odds, t: new Date().toISOString() });
+    log.push({ id, pick: b.pick, game: b.game, start: b.start, odds, stake, book, status: 'open', profit: 0, ...info, t: new Date().toISOString() });
     saveRealLog(log); render(); return;
   }
   if ('rbackup' in t.dataset) {

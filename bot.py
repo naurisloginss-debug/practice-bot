@@ -1933,7 +1933,7 @@ def scan(api, bets, state, now, notes):
         if real.get("bookmaker") and real.get("status") == "active":
             tips = [b for b in placed if b.get("real_pick") and parse(b["start"]) > now]
             if tips:
-                notes.append(f"💶 Bet now at {real['bookmaker']} ({len(tips)} pick{'s' if len(tips) != 1 else ''}, open the app for stakes):\n" + "\n".join(
+                notes.append(f"💶 Bet now at {' / '.join(real.get('bookmakers') or [real['bookmaker']])} ({len(tips)} pick{'s' if len(tips) != 1 else ''}, open the app for stakes):\n" + "\n".join(
                     f"- **{b['pick']}** ({b['market_name']}) in {b['game']}, take it at {b['min_odds_real']:.2f} or higher"
                     f"{' (💭 gut)' if b.get('gut') else ' (🎲 wild)' if b.get('wild') else ' (⚡ pounce)' if b.get('pounce') else ''}"
                     for b in tips))
