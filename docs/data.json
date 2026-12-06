@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:30:43Z",
+  "updated": "2026-12-06T09:45:33Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -441,7 +441,7 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17826,
+  "credits_left": 17824,
   "last_scan": "2026-12-06@9",
   "strategies": {
     "quant": {
@@ -474,7 +474,7 @@
         "Winner"
       ],
       "start_fund": 500,
-      "fund": 1062.22,
+      "fund": 1070.25,
       "lessons": [
         {
           "kind": "avoid",
@@ -518,12 +518,12 @@
         }
       ],
       "bets": 380,
-      "open": 25,
-      "won": 142,
+      "open": 24,
+      "won": 143,
       "lost": 213,
-      "staked": 3190.18,
-      "profit": 562.22,
-      "roi": 0.1762,
+      "staked": 3194.77,
+      "profit": 570.25,
+      "roi": 0.1785,
       "avg_edge": 0.0252,
       "avg_clv": 0.0252,
       "beat_close": 0.6391,
@@ -1952,14 +1952,18 @@
         {
           "t": "2026-12-06T08:05:14Z",
           "fund": 1062.22
+        },
+        {
+          "t": "2026-12-06T09:45:33Z",
+          "fund": 1070.25
         }
       ],
       "by_league": [
         {
           "name": "NBA",
           "bets": 101,
-          "profit": -0.93,
-          "roi": -0.0021,
+          "profit": 7.1,
+          "roi": 0.016,
           "avg_clv": 0.0342,
           "beat_close": 0.6333,
           "clv_count": 90
@@ -1996,8 +2000,8 @@
         {
           "name": "Winner",
           "bets": 307,
-          "profit": 376.82,
-          "roi": 0.1592,
+          "profit": 384.85,
+          "roi": 0.1622,
           "avg_clv": 0.0275,
           "beat_close": 0.6441,
           "clv_count": 295
@@ -2043,8 +2047,8 @@
         {
           "name": "Basketball",
           "bets": 380,
-          "profit": 562.22,
-          "roi": 0.1762,
+          "profit": 570.25,
+          "roi": 0.1785,
           "avg_clv": 0.0252,
           "beat_close": 0.6391,
           "clv_count": 327
@@ -2057,9 +2061,9 @@
         "beat": 0.5294,
         "trust": 0.593,
         "base": 0.4,
-        "won": 21,
+        "won": 22,
         "lost": 30,
-        "profit": -0.3
+        "profit": 7.73
       },
       "wild": {
         "bets": 38,
@@ -2555,29 +2559,29 @@
           },
           {
             "conf": "solid",
-            "n": 204,
+            "n": 205,
             "z": 0,
             "text": "The market prices overs in NBA accurately.",
-            "detail": "48% happened, 50% priced, 204 games"
+            "detail": "48% happened, 50% priced, 205 games"
           },
           {
             "conf": "solid",
-            "n": 174,
+            "n": 175,
             "z": 0,
             "text": "The market prices home wins in NBA accurately.",
-            "detail": "51% happened, 54% priced, 174 games"
+            "detail": "51% happened, 54% priced, 175 games"
           },
           {
             "conf": "solid",
-            "n": 174,
+            "n": 175,
             "z": 0,
             "text": "The market prices away wins in NBA accurately.",
-            "detail": "49% happened, 46% priced, 174 games"
+            "detail": "49% happened, 46% priced, 175 games"
           }
         ],
         "rules": 0,
         "studied": 1463,
-        "resolved": 1431
+        "resolved": 1432
       }
     }
   },
@@ -3113,12 +3117,12 @@
       "fair_odds": 2.737,
       "edge": 0.0048,
       "stake": 4.59,
-      "status": "open",
+      "status": "won",
       "closing_fair_odds": 2.503,
       "clv": 0.0987,
-      "profit": 0.0,
-      "score": null,
-      "settled_at": null,
+      "profit": 8.03,
+      "score": "Portland Trail Blazers 88 - 102 Memphis Grizzlies",
+      "settled_at": "2026-12-06T09:45:33Z",
       "thoughts": [
         "I read that Portland Trail Blazers have trouble: “NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries”. The price on Memphis Grizzlies may not have caught up yet.",
         "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
@@ -10586,10 +10590,6 @@
   "log": [
     {
       "t": "2026-12-05T07:00:56Z",
-      "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats, take it at 2.15 or higher"
-    },
-    {
-      "t": "2026-12-05T07:00:56Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats (College basketball (US)) at 2.15 on BetOnline.ag, stake 15.55, edge +1.1%"
     },
     {
@@ -10703,6 +10703,10 @@
     {
       "t": "2026-12-06T08:05:14Z",
       "text": "Results:\n- Lost -8.05: South Dakota Coyotes (Winner) in San Francisco Dons vs South Dakota Coyotes (San Francisco Dons 79 - 58 South Dakota Coyotes)\n- Lost -4.76: Idaho State Bengals (Winner) in Utah Tech Trailblazers vs Idaho State Bengals (Utah Tech Trailblazers 84 - 74 Idaho State Bengals)\n- Won +27.08: Northern Arizona Lumberjacks (Winner) in Northern Arizona Lumberjacks vs Montana St Bobcats (Northern Arizona Lumberjacks 80 - 61 Montana St Bobcats)\n- Won +24.26: Cal Baptist Lancers (Winner) in UC Riverside Highlanders vs Cal Baptist Lancers (UC Riverside Highlanders 62 - 73 Cal Baptist Lancers)\n- Lost -13.73: Boise State Broncos (Winner) in Wichita St Shockers vs Boise State Broncos (Wichita St Shockers 93 - 75 Boise State Broncos)\n- Lost -4.37: Xavier Musketeers (Winner) in Cincinnati Bearcats vs Xavier Musketeers (Cincinnati Bearcats 95 - 81 Xavier Musketeers)\n- Lost -2.18: Purdue Boilermakers (Winner) in Iowa State Cyclones vs Purdue Boilermakers (Iowa State Cyclones 69 - 43 Purdue Boilermakers)\n- Lost -15.52: Villanova Wildcats -10 (Spread) in Saint Joseph's Hawks vs Villanova Wildcats (Saint Joseph's Hawks 68 - 74 Villanova Wildcats)\n- Lost -19.68: Hampton Pirates (Winner) in Howard Bison vs Hampton Pirates (Howard Bison 64 - 60 Hampton Pirates)\n- Lost -20.36: UC San Diego Tritons (Winner) in UC Irvine Anteaters vs UC San Diego Tritons (UC Irvine Anteaters 77 - 57 UC San Diego Tritons)\n- Lost -26.55: Howard Bison -7.5 (Spread) in Howard Bison vs Hampton Pirates (Howard Bison 64 - 60 Hampton Pirates)\n- Won +20.65: Northern Arizona Lumberjacks +6.5 (Spread) in Northern Arizona Lumberjacks vs Montana St Bobcats (Northern Arizona Lumberjacks 80 - 61 Montana St Bobcats)\n- Lost -10.14: Colorado St Rams (Winner) in Colorado Buffaloes vs Colorado St Rams (Colorado Buffaloes 75 - 60 Colorado St Rams)\n- Won +25.48: Army Knights (Winner) in Albany Great Danes vs Army Knights (Albany Great Danes 86 - 93 Army Knights)"
+    },
+    {
+      "t": "2026-12-06T09:45:33Z",
+      "text": "Results:\n- Won +8.03: Memphis Grizzlies (Winner) in Portland Trail Blazers vs Memphis Grizzlies (Portland Trail Blazers 88 - 102 Memphis Grizzlies)"
     }
   ]
 }
