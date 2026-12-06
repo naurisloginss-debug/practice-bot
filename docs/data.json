@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:45:31Z",
+  "updated": "2026-12-06T13:00:51Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -441,8 +441,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17804,
-  "last_scan": "2026-12-06@12",
+  "credits_left": 17798,
+  "last_scan": "2026-12-06@13",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -517,8 +517,8 @@
           "detail": "+3.2% vs the market, beat it on 71% of 146 bets"
         }
       ],
-      "bets": 382,
-      "open": 26,
+      "bets": 383,
+      "open": 27,
       "won": 143,
       "lost": 213,
       "staked": 3194.77,
@@ -1970,7 +1970,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 257,
+          "bets": 258,
           "profit": 595.12,
           "roi": 0.233,
           "avg_clv": 0.0232,
@@ -1999,7 +1999,7 @@
         },
         {
           "name": "Winner",
-          "bets": 309,
+          "bets": 310,
           "profit": 384.85,
           "roi": 0.1622,
           "avg_clv": 0.0275,
@@ -2046,7 +2046,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 382,
+          "bets": 383,
           "profit": 570.25,
           "roi": 0.1785,
           "avg_clv": 0.0252,
@@ -2130,11 +2130,11 @@
         ]
       },
       "diary": {
-        "t": "2026-12-06T12:00:52Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-06T13:00:51Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 33,
-        "placed": 0,
+        "placed": 1,
         "wild_choice": null,
         "scouts": 0,
         "passed": [
@@ -2157,15 +2157,6 @@
             "reason": "Only +0.54% edge. I need +1.0% before I move."
           },
           {
-            "game": "Tulane Green Wave vs Louisiana Ragin' Cajuns",
-            "league": "College basketball (US)",
-            "pick": "Louisiana Ragin' Cajuns",
-            "odds": 2.8,
-            "book": "BetOnline.ag",
-            "edge": 0.0048,
-            "reason": "Only +0.48% edge. I need +1.0% before I move."
-          },
-          {
             "game": "Denver Nuggets vs Sacramento Kings",
             "league": "NBA",
             "pick": "Under 229.5",
@@ -2173,6 +2164,15 @@
             "book": "Everygame",
             "edge": 0.0027,
             "reason": "I've learned to stay away from NBA total at these odds."
+          },
+          {
+            "game": "Washington St Cougars vs North Dakota St Bison",
+            "league": "College basketball (US)",
+            "pick": "Under 149.5",
+            "odds": 1.91,
+            "book": "Unibet (NL)",
+            "edge": -0.0026,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
           }
         ]
       },
@@ -2531,14 +2531,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 15542,
+            "n": 15650,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2958,
+            "n": 2982,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3090,6 +3090,48 @@
       "stake_frac": 0.01657,
       "min_odds_real": 2.02,
       "real_pick": false
+    },
+    {
+      "id": "d65fd402a9a5b279cb13ce0d1890813e-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-06T13:00:51Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "d65fd402a9a5b279cb13ce0d1890813e",
+      "game": "Tulane Green Wave vs Louisiana Ragin' Cajuns",
+      "home": "Tulane Green Wave",
+      "away": "Louisiana Ragin' Cajuns",
+      "start": "2026-12-06T19:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Louisiana Ragin' Cajuns",
+      "point": null,
+      "pick": "Louisiana Ragin' Cajuns",
+      "book": "Unibet (NL)",
+      "book_key": "unibet_nl",
+      "odds": 2.88,
+      "eff_odds": 2.88,
+      "fair_odds": 2.787,
+      "edge": 0.0335,
+      "stake": 32.22,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Louisiana Ragin' Cajuns at 35.9%. That makes the fair price 2.79.",
+        "Unibet (NL) pays 2.88. That is +3.4% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.8% of my fund. I play 1× Kelly, capped at 15%: 32.22 of my 1070.25.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.03011,
+      "min_odds_real": 2.81,
+      "real_pick": true
     },
     {
       "id": "0024754b5ee1f3f045f3cd266b6d39e3-quant-h2h",
@@ -10552,56 +10594,9 @@
         "I read 3 articles about Eastern Washington Eagles lately (bad news for them): “Recap: Wizards lose to Magic in 116-91 blowout”",
         "My choice, tiny stake: 1.14 (0.25% of my fund). Kept out of my serious record."
       ]
-    },
-    {
-      "id": "80408e77ca89916ab5ef55f35855750f-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-29T05:00:56Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "80408e77ca89916ab5ef55f35855750f",
-      "game": "New Mexico Lobos vs Utah State Aggies",
-      "home": "New Mexico Lobos",
-      "away": "Utah State Aggies",
-      "start": "2026-11-29T19:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "New Mexico Lobos",
-      "point": null,
-      "pick": "New Mexico Lobos",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 2.18,
-      "eff_odds": 2.18,
-      "fair_odds": 2.138,
-      "edge": 0.0196,
-      "stake": 11.28,
-      "status": "won",
-      "closing_fair_odds": 1.883,
-      "clv": 0.1578,
-      "profit": 13.31,
-      "score": "New Mexico Lobos 77 - 71 Utah State Aggies",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates New Mexico Lobos at 46.8%. That makes the fair price 2.14.",
-        "Unibet (NL) pays 2.18. That is +2.0% above fair. My bar is +1.5%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.7% of my fund. I play 1× Kelly, capped at 10%: 11.28 of my 454.38.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-05T08:00:57Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **Northern Arizona Lumberjacks** (Winner) in Northern Arizona Lumberjacks vs Montana St Bobcats (College basketball (US)) at 3.95 on Unibet (SE), stake 9.18, edge +1.7%"
-    },
-    {
-      "t": "2026-12-05T08:15:31Z",
-      "text": "Results:\n- Won +43.40: Hawai'i Rainbow Warriors (Winner) in Loyola Marymount Lions vs Hawai'i Rainbow Warriors (Loyola Marymount Lions 56 - 61 Hawai'i Rainbow Warriors)\n- Lost -28.94: Quinnipiac Bobcats (Winner) in Iona Gaels vs Quinnipiac Bobcats (Iona Gaels 86 - 82 Quinnipiac Bobcats)\n- Lost -41.61: Kansas St Wildcats (Winner) in Seton Hall Pirates vs Kansas St Wildcats (Seton Hall Pirates 72 - 57 Kansas St Wildcats)\n- Lost -22.95: UConn Huskies (Winner) in Illinois Fighting Illini vs UConn Huskies (Illinois Fighting Illini 90 - 68 UConn Huskies)\n- Lost -37.42: Mt. St. Mary's Mountaineers (Winner) in Niagara Purple Eagles vs Mt. St. Mary's Mountaineers (Niagara Purple Eagles 71 - 64 Mt. St. Mary's Mountaineers)\n- Lost -11.54: Manhattan Jaspers (Winner) in Fairfield Stags vs Manhattan Jaspers (Fairfield Stags 81 - 70 Manhattan Jaspers)\n- Won +45.20: Rider Broncs (Winner) in Canisius Golden Griffins vs Rider Broncs (Canisius Golden Griffins 59 - 70 Rider Broncs)"
-    },
     {
       "t": "2026-12-05T09:00:54Z",
       "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Washington Huskies** (Winner) in Utah Utes vs Washington Huskies, take it at 2.06 or higher (💭 gut)\n- **North Dakota Fighting Hawks** (Winner) in UTEP Miners vs North Dakota Fighting Hawks, take it at 7.28 or higher (🎲 wild)"
@@ -10713,6 +10708,14 @@
     {
       "t": "2026-12-06T11:00:53Z",
       "text": "Placed 1 practice bet:\n- The Quant: **Canisius Golden Griffins** (Winner) in Canisius Golden Griffins vs Mt. St. Mary's Mountaineers (College basketball (US)) at 2.8 on BetOnline.ag, stake 13.98, edge +1.4%"
+    },
+    {
+      "t": "2026-12-06T13:00:51Z",
+      "text": "💶 Bet now at Optibet / OlyBet (1 pick, open the app for stakes):\n- **Louisiana Ragin' Cajuns** (Winner) in Tulane Green Wave vs Louisiana Ragin' Cajuns, take it at 2.81 or higher"
+    },
+    {
+      "t": "2026-12-06T13:00:51Z",
+      "text": "Placed 1 practice bet:\n- The Quant: **Louisiana Ragin' Cajuns** (Winner) in Tulane Green Wave vs Louisiana Ragin' Cajuns (College basketball (US)) at 2.88 on Unibet (NL), stake 32.22, edge +3.4%"
     }
   ]
 }
