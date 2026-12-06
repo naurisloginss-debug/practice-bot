@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:59:02Z",
+  "updated": "2026-12-06T17:00:52Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -564,8 +564,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17767,
-  "last_scan": "2026-12-06@16",
+  "credits_left": 17757,
+  "last_scan": "2026-12-06@17",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -640,14 +640,14 @@
           "detail": "+3.2% vs the market, beat it on 71% of 147 bets"
         }
       ],
-      "bets": 388,
-      "open": 32,
+      "bets": 390,
+      "open": 34,
       "won": 143,
       "lost": 213,
       "staked": 3194.77,
       "profit": 570.25,
       "roi": 0.1785,
-      "avg_edge": 0.025,
+      "avg_edge": 0.0251,
       "avg_clv": 0.0252,
       "beat_close": 0.6402,
       "clv_count": 328,
@@ -2093,7 +2093,7 @@
         },
         {
           "name": "College basketball (US)",
-          "bets": 262,
+          "bets": 264,
           "profit": 595.12,
           "roi": 0.233,
           "avg_clv": 0.0233,
@@ -2122,7 +2122,7 @@
         },
         {
           "name": "Winner",
-          "bets": 313,
+          "bets": 314,
           "profit": 384.85,
           "roi": 0.1622,
           "avg_clv": 0.0275,
@@ -2149,7 +2149,7 @@
         },
         {
           "name": "Spread",
-          "bets": 29,
+          "bets": 30,
           "profit": 203.27,
           "roi": 0.5763,
           "avg_clv": 0.013,
@@ -2169,7 +2169,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 388,
+          "bets": 390,
           "profit": 570.25,
           "roi": 0.1785,
           "avg_clv": 0.0252,
@@ -2253,49 +2253,49 @@
         ]
       },
       "diary": {
-        "t": "2026-12-06T16:00:50Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-06T17:00:52Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 38,
-        "placed": 0,
+        "looked": 30,
+        "placed": 2,
         "wild_choice": null,
         "scouts": 0,
         "passed": [
           {
-            "game": "Charlotte 49ers vs North Alabama Lions",
+            "game": "Air Force Falcons vs Navy Midshipmen",
             "league": "College basketball (US)",
-            "pick": "North Alabama Lions",
-            "odds": 11.96,
-            "book": "BetOnline.ag",
-            "edge": 0.021,
-            "reason": "Odds 11.96 are outside my game (1.6–4.5)."
+            "pick": "Navy Midshipmen",
+            "odds": 4.5,
+            "book": "Unibet (NL)",
+            "edge": 0.1184,
+            "reason": "+11.8% looks too good to be true. Worth a careful pounce to find out."
           },
           {
-            "game": "Indiana St Sycamores vs Southern Indiana Screaming Eagles",
+            "game": "California Golden Bears vs Vanderbilt Commodores",
             "league": "College basketball (US)",
-            "pick": "Southern Indiana Screaming Eagles",
-            "odds": 6.0,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0175,
-            "reason": "Odds 6.00 are outside my game (1.6–4.5)."
+            "pick": "California Golden Bears",
+            "odds": 4.9,
+            "book": "Unibet (NL)",
+            "edge": 0.0219,
+            "reason": "Odds 4.90 are outside my game (1.6–4.5)."
           },
           {
             "game": "Missouri St Bears vs Tulsa Golden Hurricane",
             "league": "College basketball (US)",
             "pick": "Missouri St Bears",
             "odds": 6.0,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0146,
+            "book": "Unibet (NL)",
+            "edge": 0.019,
             "reason": "Odds 6.00 are outside my game (1.6–4.5)."
           },
           {
-            "game": "Denver Nuggets vs Sacramento Kings",
-            "league": "NBA",
-            "pick": "Over 229.5",
-            "odds": 1.93,
-            "book": "Tipico",
-            "edge": 0.0022,
-            "reason": "I've learned to stay away from NBA total at these odds."
+            "game": "Charlotte 49ers vs North Alabama Lions",
+            "league": "College basketball (US)",
+            "pick": "North Alabama Lions",
+            "odds": 11.96,
+            "book": "BetOnline.ag",
+            "edge": 0.0177,
+            "reason": "Odds 11.96 are outside my game (1.6–4.5)."
           }
         ]
       },
@@ -2654,14 +2654,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 15988,
+            "n": 16070,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 3062,
+            "n": 3090,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
@@ -3214,6 +3214,50 @@
       "real_pick": false
     },
     {
+      "id": "67f5824f8cf577542f7c69584149bbfe-quant-spreads",
+      "strategy": "quant",
+      "placed_at": "2026-12-06T17:00:52Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "67f5824f8cf577542f7c69584149bbfe",
+      "game": "Texas A&M Aggies vs Arkansas-Pine Bluff Golden Lions",
+      "home": "Texas A&M Aggies",
+      "away": "Arkansas-Pine Bluff Golden Lions",
+      "start": "2026-12-06T21:00:00Z",
+      "market": "spreads",
+      "market_name": "Spread",
+      "name": "Arkansas-Pine Bluff Golden Lions",
+      "point": 49.5,
+      "pick": "Arkansas-Pine Bluff Golden Lions +49.5",
+      "book": "888sport",
+      "book_key": "sport888",
+      "odds": 2.0,
+      "eff_odds": 2.0,
+      "fair_odds": 1.974,
+      "edge": 0.013,
+      "stake": 23.49,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Arkansas-Pine Bluff Golden Lions +49.5 at 50.6%. That makes the fair price 1.97.",
+        "888sport pays 2.00. That is +1.3% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) spread bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 1.3% of my fund. I play 1× Kelly, capped at 15%: 23.49 of my 1070.25.",
+        "I read 1 article about Texas A&M Aggies lately (nothing that changes much): “Today's top games to watch, best bets, odds: No. 2 Utah vs. No. 9 Texas Tech, NBA Cup quarterfinals and more”",
+        "I read 7 articles about Arkansas-Pine Bluff Golden Lions lately (bad news for them): “Steph Curry has returned to practice. Will he play in next Warriors game?”",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.02195,
+      "min_odds_real": 1.99,
+      "real_pick": false
+    },
+    {
       "id": "028e5ee425462599c489905e1781f155-quant-h2h-wild",
       "strategy": "quant",
       "placed_at": "2026-12-06T03:00:55Z",
@@ -3422,6 +3466,48 @@
       "stake_frac": 0.02195,
       "min_odds_real": 1.99,
       "real_pick": false
+    },
+    {
+      "id": "cd67126739aba270c411f512e4e082cb-quant-h2h",
+      "strategy": "quant",
+      "placed_at": "2026-12-06T17:00:52Z",
+      "league_key": "basketball_ncaab",
+      "league": "College basketball (US)",
+      "sport": "Basketball",
+      "event_id": "cd67126739aba270c411f512e4e082cb",
+      "game": "Air Force Falcons vs Navy Midshipmen",
+      "home": "Air Force Falcons",
+      "away": "Navy Midshipmen",
+      "start": "2026-12-06T19:00:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Navy Midshipmen",
+      "point": null,
+      "pick": "Navy Midshipmen",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 4.4,
+      "eff_odds": 4.4,
+      "fair_odds": 4.023,
+      "edge": 0.0936,
+      "stake": 49.79,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "Pinnacle, the sharpest bookmaker, rates Navy Midshipmen at 24.9%. That makes the fair price 4.02.",
+        "Unibet (SE) pays 4.40. That is +9.4% above fair. My bar is +1.0%.",
+        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
+        "I'm 👑 Mastermind: stakes ×1.3.",
+        "Full Kelly says 2.8% of my fund. I play 1× Kelly, capped at 15%: 49.79 of my 1070.25.",
+        "The numbers say yes. Partner, this one's worth it."
+      ],
+      "stake_frac": 0.04652,
+      "min_odds_real": 4.06,
+      "real_pick": true
     },
     {
       "id": "0024754b5ee1f3f045f3cd266b6d39e3-quant-h2h",
@@ -10651,97 +10737,9 @@
         "Full Kelly says 1.4% of my fund. I play 1× Kelly, capped at 10%: 9.55 of my 454.38.",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "ebe57bacdd38a77e9b672e58528b0fce-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-29T17:00:57Z",
-      "league_key": "basketball_nba",
-      "league": "NBA",
-      "sport": "Basketball",
-      "event_id": "ebe57bacdd38a77e9b672e58528b0fce",
-      "game": "San Antonio Spurs vs Boston Celtics",
-      "home": "San Antonio Spurs",
-      "away": "Boston Celtics",
-      "start": "2026-11-29T21:10:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Boston Celtics",
-      "point": null,
-      "pick": "Boston Celtics",
-      "book": "Everygame",
-      "book_key": "everygame",
-      "odds": 2.65,
-      "eff_odds": 2.65,
-      "fair_odds": 2.579,
-      "edge": 0.0277,
-      "stake": 11.54,
-      "status": "lost",
-      "closing_fair_odds": 2.575,
-      "clv": 0.0291,
-      "profit": -11.54,
-      "score": "San Antonio Spurs 126 - 105 Boston Celtics",
-      "settled_at": "2026-11-30T05:45:31Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Boston Celtics at 38.8%. That makes the fair price 2.58.",
-        "Everygame pays 2.65. That is +2.8% above fair. My bar is +1.5%.",
-        "My record on NBA winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.7% of my fund. I play 1× Kelly, capped at 10%: 11.54 of my 460.14.",
-        "I read 9 articles about San Antonio Spurs lately (good news for them): “Open Thread: Luka Doncic’s postgame altercation”",
-        "I read 3 articles about Boston Celtics lately (nothing that changes much): “NBA Cup 2026 Update: Eight teams for knockout rounds set, including Spurs, 76ers, Celtics”",
-        "The numbers don't lie. Betting it."
-      ]
-    },
-    {
-      "id": "b50b4b6fc34355bb725646e8c72864ba-quant-h2h",
-      "strategy": "quant",
-      "placed_at": "2026-11-29T17:00:57Z",
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "b50b4b6fc34355bb725646e8c72864ba",
-      "game": "American Eagles vs Hampton Pirates",
-      "home": "American Eagles",
-      "away": "Hampton Pirates",
-      "start": "2026-11-29T21:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Hampton Pirates",
-      "point": null,
-      "pick": "Hampton Pirates",
-      "book": "Unibet (NL)",
-      "book_key": "unibet_nl",
-      "odds": 4.2,
-      "eff_odds": 4.2,
-      "fair_odds": 4.047,
-      "edge": 0.0378,
-      "stake": 8.13,
-      "status": "lost",
-      "closing_fair_odds": 3.922,
-      "clv": 0.0708,
-      "profit": -8.13,
-      "score": "American Eagles 78 - 61 Hampton Pirates",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Pinnacle, the sharpest bookmaker, rates Hampton Pirates at 24.7%. That makes the fair price 4.05.",
-        "Unibet (NL) pays 4.20. That is +3.8% above fair. My bar is +1.5%.",
-        "My record on College basketball (US) winner bets beats the market, so I'm pressing a little harder here.",
-        "I'm ⚡ Sharp: stakes ×1.15.",
-        "Full Kelly says 1.2% of my fund. I play 1× Kelly, capped at 10%: 8.13 of my 460.14.",
-        "The numbers don't lie. Betting it."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-05T10:00:56Z",
-      "text": "💶 Bet now at Optibet (2 picks, open the app for stakes):\n- **Cal Baptist Lancers** (Winner) in UC Riverside Highlanders vs Cal Baptist Lancers, take it at 3.73 or higher\n- **Memphis Tigers** (Winner) in Baylor Bears vs Memphis Tigers, take it at 5.47 or higher (🎲 wild)"
-    },
-    {
-      "t": "2026-12-05T10:00:56Z",
-      "text": "Placed 2 practice bets:\n- The Quant: **Cal Baptist Lancers** (Winner) in UC Riverside Highlanders vs Cal Baptist Lancers (College basketball (US)) at 3.75 on LeoVegas (SE), stake 8.82, edge +1.6%\n- The Quant 🎲 wild: **Memphis Tigers** (Winner) in Baylor Bears vs Memphis Tigers (College basketball (US)) at 5.7 on Betfair, stake 2.18, edge +-0.2%"
-    },
     {
       "t": "2026-12-05T11:00:57Z",
       "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Northwestern Wildcats** (Winner) in BYU Cougars vs Northwestern Wildcats, take it at 9.29 or higher (🎲 wild)"
@@ -10853,6 +10851,14 @@
     {
       "t": "2026-12-06T15:01:00Z",
       "text": "Placed 4 practice bets:\n- The Quant: **Maryland Terrapins** (Winner) in Ohio State Buckeyes vs Maryland Terrapins (College basketball (US)) at 3.8 on Unibet (SE), stake 22.11, edge +3.4%\n- The Quant: **Louisiana Ragin' Cajuns +4.5** (Spread) in Tulane Green Wave vs Louisiana Ragin' Cajuns (College basketball (US)) at 2.0 on 888sport, stake 23.49, edge +1.3%\n- The Quant: **NC State Wolfpack** (Winner) in Tennessee Volunteers vs NC State Wolfpack (College basketball (US)) at 2.83 on BetOnline.ag, stake 12.97, edge +1.3%\n- The Quant 🧭 scout: **Minnesota Timberwolves -8.5** (Spread) in Minnesota Timberwolves vs Los Angeles Clippers (NBA) at 1.95 on Unibet (NL), stake 5.35, edge +0.7%"
+    },
+    {
+      "t": "2026-12-06T17:00:52Z",
+      "text": "💶 Bet now at Optibet / 11.lv (1 pick, open the app for stakes):\n- **Navy Midshipmen** (Winner) in Air Force Falcons vs Navy Midshipmen, take it at 4.06 or higher"
+    },
+    {
+      "t": "2026-12-06T17:00:52Z",
+      "text": "Placed 2 practice bets:\n- The Quant: **Navy Midshipmen** (Winner) in Air Force Falcons vs Navy Midshipmen (College basketball (US)) at 4.4 on Unibet (SE), stake 49.79, edge +9.4%\n- The Quant: **Arkansas-Pine Bluff Golden Lions +49.5** (Spread) in Texas A&M Aggies vs Arkansas-Pine Bluff Golden Lions (College basketball (US)) at 2.0 on 888sport, stake 23.49, edge +1.3%"
     }
   ]
 }
