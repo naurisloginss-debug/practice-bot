@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:45:32Z",
+  "updated": "2026-12-06T01:00:50Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -191,7 +191,7 @@
       "quant": {
         "iq": 169,
         "iq_gain": 11,
-        "streak": 0,
+        "streak": 1,
         "best_streak": 9,
         "achievements": [
           {
@@ -302,12 +302,12 @@
           {
             "text": "Bets checked against the market",
             "target": 104,
-            "now": 153
+            "now": 154
           },
           {
             "text": "Beat the market on",
             "target": 71,
-            "now": 67,
+            "now": 68,
             "unit": "%",
             "pending": false
           }
@@ -371,14 +371,14 @@
         {
           "who": "quant",
           "eligible": true,
-          "measured": 217,
+          "measured": 218,
           "need": 0,
           "clv": 0.0288,
           "cautious": 0.0241,
-          "beat": 0.7005,
+          "beat": 0.7018,
           "challenges": 0.783,
           "traits": 3,
-          "score": 38.04
+          "score": 38.02
         }
       ],
       "ranking": [
@@ -387,8 +387,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17908,
-  "last_scan": "2026-12-06@0",
+  "credits_left": 17900,
+  "last_scan": "2026-12-06@1",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -440,7 +440,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: all leagues · winner · long shots",
-          "detail": "+4.4% vs the market, beat it on 70% of 47 bets"
+          "detail": "+4.3% vs the market, beat it on 71% of 48 bets"
         },
         {
           "kind": "favour",
@@ -460,7 +460,7 @@
         {
           "kind": "favour",
           "text": "Backing harder: College basketball (US) · winner",
-          "detail": "+3.2% vs the market, beat it on 70% of 142 bets"
+          "detail": "+3.2% vs the market, beat it on 71% of 143 bets"
         }
       ],
       "bets": 368,
@@ -472,8 +472,8 @@
       "roi": 0.1615,
       "avg_edge": 0.0259,
       "avg_clv": 0.0252,
-      "beat_close": 0.6386,
-      "clv_count": 321,
+      "beat_close": 0.6398,
+      "clv_count": 322,
       "history": [
         {
           "t": "2026-11-10T21:01:26Z",
@@ -1756,8 +1756,8 @@
           "profit": 433.51,
           "roi": 0.2262,
           "avg_clv": 0.0236,
-          "beat_close": 0.6432,
-          "clv_count": 213
+          "beat_close": 0.6449,
+          "clv_count": 214
         },
         {
           "name": "EuroLeague",
@@ -1785,8 +1785,8 @@
           "profit": 370.34,
           "roi": 0.1906,
           "avg_clv": 0.0276,
-          "beat_close": 0.6436,
-          "clv_count": 289
+          "beat_close": 0.6448,
+          "clv_count": 290
         },
         {
           "name": "Player rebounds",
@@ -1832,8 +1832,8 @@
           "profit": 410.72,
           "roi": 0.1615,
           "avg_clv": 0.0252,
-          "beat_close": 0.6386,
-          "clv_count": 321
+          "beat_close": 0.6398,
+          "clv_count": 322
         }
       ],
       "gut": {
@@ -1865,8 +1865,22 @@
         "measured": 4
       },
       "reading": {
-        "week": 251,
+        "week": 260,
         "latest": [
+          {
+            "t": "2026-12-05T23:00:00Z",
+            "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
+            "link": "https://sports.yahoo.com/nba/articles/cavs-vs-magic-preview-watch-230000298.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-05T22:38:00Z",
+            "title": "Steph Curry returning Monday against Pelicans",
+            "link": "https://sports.yahoo.com/nba/articles/steph-curry-returning-monday-against-223800947.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-12-05T21:29:11Z",
             "title": "Stephen Curry reportedly expected to return to Warriors lineup on Monday, will travel with team to New Orleans",
@@ -1875,86 +1889,72 @@
             "tone": -1
           },
           {
-            "t": "2026-12-05T06:52:34Z",
-            "title": "Mikel Brown Jr.’s strong play has given boost to Nets’ roster",
-            "link": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-strong-play-065234160.html",
+            "t": "2026-12-05T15:55:17Z",
+            "title": "Warriors star Steph Curry reveals lone positive of missing time with injury",
+            "link": "https://sports.yahoo.com/nba/articles/warriors-star-steph-curry-reveals-155517681.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-05T15:55:17Z",
+            "title": "Steph Curry breaks down rehab for ‘weird&#39; oblique injury, hopes to play Monday",
+            "link": "https://sports.yahoo.com/nba/articles/steph-curry-breaks-down-rehab-155517177.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
+          {
+            "t": "2026-12-05T14:01:35Z",
+            "title": "Warriors star Steph Curry reportedly expected to return Monday vs. Pelicans",
+            "link": "https://sports.yahoo.com/nba/articles/warriors-star-steph-curry-reportedly-140135828.html",
             "source": "sports.yahoo.com",
             "tone": 1
-          },
-          {
-            "t": "2026-12-05T04:10:20Z",
-            "title": "Struggling Knicks are starting to see signs of life from Josh Hart",
-            "link": "https://sports.yahoo.com/nba/articles/struggling-knicks-starting-see-signs-041020802.html",
-            "source": "sports.yahoo.com",
-            "tone": 1
-          },
-          {
-            "t": "2026-12-05T03:09:39Z",
-            "title": "Lakers’ second year forward, battling knee injuries, makes one thing clear: Cameron Carr is the rookie now",
-            "link": "https://sports.yahoo.com/nba/articles/lakers-second-forward-battling-knee-030939723.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-05T01:30:00Z",
-            "title": "Mavericks vs Spurs Preview and Injury Report Update: Respecting the Cup starts here",
-            "link": "https://sports.yahoo.com/nba/articles/mavericks-vs-spurs-preview-injury-013000280.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
-          },
-          {
-            "t": "2026-12-05T01:04:40Z",
-            "title": "Hawks guard Lu Dort injured during NBA Cup quarterfinal vs. 76ers",
-            "link": "https://sports.yahoo.com/nba/articles/hawks-guard-lu-dort-injured-010440546.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-06T00:01:05Z",
+        "t": "2026-12-06T01:00:50Z",
         "mood": "No edge right now, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 11,
+        "looked": 4,
         "placed": 0,
         "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
           {
-            "game": "Southern Utah Thunderbirds vs Weber State Wildcats",
-            "league": "College basketball (US)",
-            "pick": "Southern Utah Thunderbirds",
-            "odds": 1.65,
-            "book": "Everygame",
-            "edge": -0.0026,
-            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
-          },
-          {
-            "game": "Southern Utah Thunderbirds vs Weber State Wildcats",
-            "league": "College basketball (US)",
-            "pick": "Over 159.5",
-            "odds": 1.91,
-            "book": "MyBookie.ag",
-            "edge": -0.005,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
-          },
-          {
-            "game": "San José St Spartans vs Seattle Redhawks",
-            "league": "College basketball (US)",
-            "pick": "Seattle Redhawks",
-            "odds": 1.71,
-            "book": "Everygame",
-            "edge": -0.0229,
-            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
-          },
-          {
-            "game": "Oregon St Beavers vs Southern Miss Golden Eagles",
-            "league": "College basketball (US)",
-            "pick": "Over 158",
+            "game": "Portland Trail Blazers vs Memphis Grizzlies",
+            "league": "NBA",
+            "pick": "Under 223",
             "odds": 1.91,
             "book": "BetOnline.ag",
-            "edge": -0.0275,
+            "edge": -0.0278,
+            "reason": "I've learned to stay away from NBA total at these odds."
+          },
+          {
+            "game": "UC Irvine Anteaters vs UC San Diego Tritons",
+            "league": "College basketball (US)",
+            "pick": "Under 153",
+            "odds": 1.91,
+            "book": "MyBookie.ag",
+            "edge": -0.0325,
             "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "Colorado Buffaloes vs Colorado St Rams",
+            "league": "College basketball (US)",
+            "pick": "Over 150.5",
+            "odds": 1.92,
+            "book": "GTbets",
+            "edge": -0.035,
+            "reason": "I've learned to stay away from College basketball (US) total at these odds."
+          },
+          {
+            "game": "UCLA Bruins vs Gonzaga Bulldogs",
+            "league": "College basketball (US)",
+            "pick": "UCLA Bruins",
+            "odds": 1.8,
+            "book": "Everygame",
+            "edge": -0.0372,
+            "reason": "I've learned to stay away from College basketball (US) winner at these odds."
           }
         ]
       },
@@ -1964,9 +1964,9 @@
         "badge": "👑",
         "stake": 1.3,
         "perk": "Stakes +30%. Proven edge over 100+ bets.",
-        "measured": 217,
+        "measured": 218,
         "clv": 0.0288,
-        "beat": 0.7005,
+        "beat": 0.7018,
         "cold": false
       },
       "explorer": {
@@ -2311,7 +2311,7 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 14716,
+            "n": 14730,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
@@ -2339,10 +2339,10 @@
           },
           {
             "conf": "solid",
-            "n": 236,
+            "n": 237,
             "z": 0,
             "text": "When I find value, the market moves my way before kick-off 68% of the time.",
-            "detail": "236 bets measured"
+            "detail": "237 bets measured"
           },
           {
             "conf": "solid",
@@ -2603,8 +2603,8 @@
       "edge": 0.036,
       "stake": 19.68,
       "status": "open",
-      "closing_fair_odds": null,
-      "clv": null,
+      "closing_fair_odds": 3.647,
+      "clv": 0.0146,
       "profit": 0.0,
       "score": null,
       "settled_at": null,
