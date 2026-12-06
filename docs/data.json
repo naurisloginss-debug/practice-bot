@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:45:32Z",
+  "updated": "2026-12-06T07:00:52Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -387,8 +387,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17852,
-  "last_scan": "2026-12-06@6",
+  "credits_left": 17846,
+  "last_scan": "2026-12-06@7",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -1969,8 +1969,15 @@
         "measured": 4
       },
       "reading": {
-        "week": 273,
+        "week": 277,
         "latest": [
+          {
+            "t": "2026-12-06T05:13:49Z",
+            "title": "Steph Curry has returned to practice. Will he play in next Warriors game?",
+            "link": "https://sports.yahoo.com/nba/articles/steph-curry-returned-practice-play-051349123.html",
+            "source": "sports.yahoo.com",
+            "tone": 1
+          },
           {
             "t": "2026-12-06T03:25:25Z",
             "title": "Celtics oust injury-riddled Pistons in NBA Cup quarterfinals game",
@@ -2005,25 +2012,27 @@
             "link": "https://sports.yahoo.com/nba/articles/preview-wizards-play-knicks-sunday-000000676.html",
             "source": "sports.yahoo.com",
             "tone": -1
-          },
-          {
-            "t": "2026-12-05T23:00:00Z",
-            "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
-            "link": "https://sports.yahoo.com/nba/articles/cavs-vs-magic-preview-watch-230000298.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-06T06:00:51Z",
-        "mood": "The numbers say yes. Partner, this one's worth it.",
+        "t": "2026-12-06T07:00:52Z",
+        "mood": "No edge right now, partner. Protecting our money is part of the job.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
         "looked": 31,
-        "placed": 5,
-        "wild_choice": "Feeling sharp after beating the market 3 times in a row. Took a shot: Sacramento Kings at 7.80, North Dakota St Bison at 5.76, Pacific Tigers at 6.05.",
+        "placed": 0,
+        "wild_choice": "No long shot worth a look today.",
         "scouts": 0,
         "passed": [
+          {
+            "game": "Oklahoma City Thunder vs Los Angeles Lakers",
+            "league": "NBA",
+            "pick": "Oklahoma City Thunder",
+            "odds": 2.2,
+            "book": "Everygame",
+            "edge": 0.0072,
+            "reason": "Only +0.72% edge. I need +1.0% before I move."
+          },
           {
             "game": "Tulane Green Wave vs Louisiana Ragin' Cajuns",
             "league": "College basketball (US)",
@@ -2034,6 +2043,15 @@
             "reason": "Only +0.48% edge. I need +1.0% before I move."
           },
           {
+            "game": "Denver Nuggets vs Sacramento Kings",
+            "league": "NBA",
+            "pick": "Under 229.5",
+            "odds": 1.95,
+            "book": "Everygame",
+            "edge": 0.0027,
+            "reason": "I've learned to stay away from NBA total at these odds."
+          },
+          {
             "game": "Washington St Cougars vs North Dakota St Bison",
             "league": "College basketball (US)",
             "pick": "North Dakota St Bison +10.5",
@@ -2041,24 +2059,6 @@
             "book": "888sport",
             "edge": 0.0026,
             "reason": "Only +0.26% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Georgia Tech Yellow Jackets vs Murray St Racers",
-            "league": "College basketball (US)",
-            "pick": "Georgia Tech Yellow Jackets",
-            "odds": 3.95,
-            "book": "LeoVegas (SE)",
-            "edge": 0.0011,
-            "reason": "Only +0.11% edge. I need +1.0% before I move."
-          },
-          {
-            "game": "Saint Louis Billikens vs SE Missouri St Redhawks",
-            "league": "College basketball (US)",
-            "pick": "Over 160.5",
-            "odds": 1.92,
-            "book": "GTbets",
-            "edge": 0.0002,
-            "reason": "I've learned to stay away from College basketball (US) total at these odds."
           }
         ]
       },
@@ -2417,14 +2417,14 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 14924,
+            "n": 15016,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2750,
+            "n": 2786,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
             "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
