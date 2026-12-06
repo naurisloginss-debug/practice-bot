@@ -494,10 +494,29 @@
     ],
     "bookmakers": [
       "Optibet",
-      "OlyBet"
+      "11.lv"
     ],
     "mode": "hunter",
-    "fund_note": "The fund is the total across all bookmakers. Add any deposit at OlyBet or another bookmaker to it."
+    "fund_note": "The fund is the total across all bookmakers. Add any deposit at OlyBet or another bookmaker to it.",
+    "price_checks": [
+      {
+        "date": "2026-12-06",
+        "pick": "Fairfield to win",
+        "min": 3.63,
+        "Optibet": 3.4,
+        "11.lv": 3.45,
+        "TonyBet": 3.25,
+        "OlyBet": 3.0
+      },
+      {
+        "date": "2026-12-06",
+        "pick": "Louisiana to win",
+        "min": 2.81,
+        "Optibet": 2.7,
+        "11.lv": 2.88,
+        "TonyBet": 2.7
+      }
+    ]
   },
   "props": {
     "sport": "basketball_nba",
