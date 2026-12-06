@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:45:33Z",
+  "updated": "2026-12-06T10:00:52Z",
   "start_fund": 500,
   "order": [
     "quant"
@@ -351,7 +351,7 @@
           {
             "text": "Games studied",
             "target": 434,
-            "now": 349
+            "now": 350
           },
           {
             "text": "Bets checked against the market",
@@ -441,8 +441,8 @@
       "leader": "quant"
     }
   },
-  "credits_left": 17824,
-  "last_scan": "2026-12-06@9",
+  "credits_left": 17818,
+  "last_scan": "2026-12-06@10",
   "strategies": {
     "quant": {
       "name": "The Quant",
@@ -517,14 +517,14 @@
           "detail": "+3.2% vs the market, beat it on 71% of 146 bets"
         }
       ],
-      "bets": 380,
-      "open": 24,
+      "bets": 381,
+      "open": 25,
       "won": 143,
       "lost": 213,
       "staked": 3194.77,
       "profit": 570.25,
       "roi": 0.1785,
-      "avg_edge": 0.0252,
+      "avg_edge": 0.0251,
       "avg_clv": 0.0252,
       "beat_close": 0.6391,
       "clv_count": 327,
@@ -1961,7 +1961,7 @@
       "by_league": [
         {
           "name": "NBA",
-          "bets": 101,
+          "bets": 102,
           "profit": 7.1,
           "roi": 0.016,
           "avg_clv": 0.0342,
@@ -1999,7 +1999,7 @@
         },
         {
           "name": "Winner",
-          "bets": 307,
+          "bets": 308,
           "profit": 384.85,
           "roi": 0.1622,
           "avg_clv": 0.0275,
@@ -2046,7 +2046,7 @@
       "by_sport": [
         {
           "name": "Basketball",
-          "bets": 380,
+          "bets": 381,
           "profit": 570.25,
           "roi": 0.1785,
           "avg_clv": 0.0252,
@@ -2055,7 +2055,7 @@
         }
       ],
       "gut": {
-        "bets": 54,
+        "bets": 55,
         "measured": 51,
         "avg_clv": 0.0129,
         "beat": 0.5294,
@@ -2083,8 +2083,15 @@
         "measured": 4
       },
       "reading": {
-        "week": 277,
+        "week": 280,
         "latest": [
+          {
+            "t": "2026-12-06T07:26:55Z",
+            "title": "Utah Jazz vs Milwaukee Bucks: Preview, start time, how to watch",
+            "link": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-milwaukee-bucks-072655812.html",
+            "source": "sports.yahoo.com",
+            "tone": -1
+          },
           {
             "t": "2026-12-06T05:13:49Z",
             "title": "Steph Curry has returned to practice. Will he play in next Warriors game?",
@@ -2119,25 +2126,27 @@
             "link": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/",
             "source": "www.cbssports.com",
             "tone": -1
-          },
-          {
-            "t": "2026-12-06T00:00:00Z",
-            "title": "Preview: Wizards play Knicks on Sunday night",
-            "link": "https://sports.yahoo.com/nba/articles/preview-wizards-play-knicks-sunday-000000676.html",
-            "source": "sports.yahoo.com",
-            "tone": -1
           }
         ]
       },
       "diary": {
-        "t": "2026-12-06T09:00:53Z",
-        "mood": "No edge right now, partner. Protecting our money is part of the job.",
+        "t": "2026-12-06T10:00:52Z",
+        "mood": "The numbers say yes. Partner, this one's worth it.",
         "mindset": "Nauris chose me and treats me as his partner. I respect that. His real money is in my hands, so every pick has to earn its place: beat the market, no excuses, no ego. When I'm wrong, I learn and say so. When I'm right, we both win.",
-        "looked": 31,
-        "placed": 0,
-        "wild_choice": "No long shot worth a look today.",
+        "looked": 32,
+        "placed": 1,
+        "wild_choice": null,
         "scouts": 0,
         "passed": [
+          {
+            "game": "South Carolina Gamecocks vs Tenn-Martin Skyhawks",
+            "league": "College basketball (US)",
+            "pick": "Tenn-Martin Skyhawks",
+            "odds": 9.5,
+            "book": "GTbets",
+            "edge": 0.025,
+            "reason": "Odds 9.50 are outside my game (1.6–4.5)."
+          },
           {
             "game": "Merrimack Warriors vs Fairfield Stags",
             "league": "College basketball (US)",
@@ -2164,15 +2173,6 @@
             "book": "Everygame",
             "edge": 0.0027,
             "reason": "I've learned to stay away from NBA total at these odds."
-          },
-          {
-            "game": "Utah Jazz vs Milwaukee Bucks",
-            "league": "NBA",
-            "pick": "Milwaukee Bucks",
-            "odds": 2.3,
-            "book": "Coolbet",
-            "edge": 0.0015,
-            "reason": "Only +0.15% edge. I need +1.0% before I move."
           }
         ]
       },
@@ -2531,17 +2531,17 @@
         "facts": [
           {
             "conf": "solid",
-            "n": 15216,
+            "n": 15320,
             "z": 0,
             "text": "Unibet (NL) is the softest bookmaker in College basketball (US).",
             "detail": "beats fair by 2%+ on 1% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
-            "n": 2854,
+            "n": 2890,
             "z": 0,
             "text": "Matchbook is the softest bookmaker in NBA.",
-            "detail": "beats fair by 2%+ on 4% of its prices vs 1% across all bookmakers"
+            "detail": "beats fair by 2%+ on 3% of its prices vs 1% across all bookmakers"
           },
           {
             "conf": "solid",
@@ -2580,7 +2580,7 @@
           }
         ],
         "rules": 0,
-        "studied": 1463,
+        "studied": 1464,
         "resolved": 1432
       }
     }
@@ -2795,6 +2795,48 @@
       ],
       "stake_frac": 0.005,
       "min_odds_real": 2.18,
+      "real_pick": false
+    },
+    {
+      "id": "98ce6561f79a35dda6053e2004aa78fc-quant-h2h-gut",
+      "strategy": "quant",
+      "placed_at": "2026-12-06T10:00:52Z",
+      "gut": true,
+      "league_key": "basketball_nba",
+      "league": "NBA",
+      "sport": "Basketball",
+      "event_id": "98ce6561f79a35dda6053e2004aa78fc",
+      "game": "Utah Jazz vs Milwaukee Bucks",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "start": "2026-12-06T22:10:00Z",
+      "market": "h2h",
+      "market_name": "Winner",
+      "name": "Milwaukee Bucks",
+      "point": null,
+      "pick": "Milwaukee Bucks",
+      "book": "Unibet (SE)",
+      "book_key": "unibet_se",
+      "odds": 2.3,
+      "eff_odds": 2.3,
+      "fair_odds": 2.297,
+      "edge": 0.0015,
+      "stake": 5.35,
+      "status": "open",
+      "closing_fair_odds": null,
+      "clv": null,
+      "profit": 0.0,
+      "score": null,
+      "settled_at": null,
+      "thoughts": [
+        "I read that Utah Jazz have trouble: “Utah Jazz vs Milwaukee Bucks: Preview, start time, how to watch”. The price on Milwaukee Bucks may not have caught up yet.",
+        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
+        "I read 2 articles about Utah Jazz lately (bad news for them): “Utah Jazz vs Milwaukee Bucks: Preview, start time, how to watch”",
+        "I read 2 articles about Milwaukee Bucks lately (bad news for them): “Utah Jazz vs Milwaukee Bucks: Preview, start time, how to watch”",
+        "A hunch gets a small stake: 5.35 (0.5% of my fund). My gut is trusted 59% right now, and every hunch is graded against the market."
+      ],
+      "stake_frac": 0.005,
+      "min_odds_real": 2.32,
       "real_pick": false
     },
     {
@@ -10547,51 +10589,9 @@
         "I read 4 articles about North Dakota Fighting Hawks lately (nothing that changes much): “Hawks, Blazers would have Dec. 12 game in Portland rescheduled if both teams make NBA Cup final”",
         "The numbers don't lie. Betting it."
       ]
-    },
-    {
-      "id": "1d2966e3aefcf699170091faaea6c2f2-quant-h2h-gut",
-      "strategy": "quant",
-      "placed_at": "2026-11-29T13:00:56Z",
-      "gut": true,
-      "league_key": "basketball_ncaab",
-      "league": "College basketball (US)",
-      "sport": "Basketball",
-      "event_id": "1d2966e3aefcf699170091faaea6c2f2",
-      "game": "Arkansas St Red Wolves vs Rice Owls",
-      "home": "Arkansas St Red Wolves",
-      "away": "Rice Owls",
-      "start": "2026-11-29T19:00:00Z",
-      "market": "h2h",
-      "market_name": "Winner",
-      "name": "Rice Owls",
-      "point": null,
-      "pick": "Rice Owls",
-      "book": "BetOnline.ag",
-      "book_key": "betonlineag",
-      "odds": 3.34,
-      "eff_odds": 3.34,
-      "fair_odds": 3.312,
-      "edge": 0.0086,
-      "stake": 2.3,
-      "status": "lost",
-      "closing_fair_odds": 3.07,
-      "clv": 0.088,
-      "profit": -2.3,
-      "score": "Arkansas St Red Wolves 118 - 115 Rice Owls",
-      "settled_at": "2026-11-30T03:01:06Z",
-      "thoughts": [
-        "Only +0.86% edge, just under my +1.5% bar. Can't prove it, but I like it.",
-        "My rules say no. The model says no. The 2% of me that isn't a model says try it.",
-        "I read 1 article about Arkansas St Red Wolves lately (nothing that changes much): “Game Preview #21: Wolves at Kings Thread”",
-        "A hunch gets a small stake: 2.30 (0.5% of my fund). My gut is trusted 72% right now, and every hunch is graded against the market."
-      ]
     }
   ],
   "log": [
-    {
-      "t": "2026-12-05T07:00:56Z",
-      "text": "Placed 1 practice bet:\n- The Quant: **Central Michigan Chippewas** (Winner) in Central Michigan Chippewas vs Ohio Bobcats (College basketball (US)) at 2.15 on BetOnline.ag, stake 15.55, edge +1.1%"
-    },
     {
       "t": "2026-12-05T08:00:57Z",
       "text": "💶 Bet now at Optibet (1 pick, open the app for stakes):\n- **Northern Arizona Lumberjacks** (Winner) in Northern Arizona Lumberjacks vs Montana St Bobcats, take it at 3.92 or higher"
@@ -10707,6 +10707,10 @@
     {
       "t": "2026-12-06T09:45:33Z",
       "text": "Results:\n- Won +8.03: Memphis Grizzlies (Winner) in Portland Trail Blazers vs Memphis Grizzlies (Portland Trail Blazers 88 - 102 Memphis Grizzlies)"
+    },
+    {
+      "t": "2026-12-06T10:00:52Z",
+      "text": "Placed 1 practice bet:\n- The Quant 💭 gut: **Milwaukee Bucks** (Winner) in Utah Jazz vs Milwaukee Bucks (NBA) at 2.3 on Unibet (SE), stake 5.35, edge +0.1%"
     }
   ]
 }
